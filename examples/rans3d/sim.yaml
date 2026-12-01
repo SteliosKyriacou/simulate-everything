@@ -1,0 +1,18 @@
+name: rans3d
+description: >-
+  General steady 3-D compressible RANS solver (Menter SST-2003 k-omega) on structured hexahedral blocks:
+  cell-centred finite volumes (Roe + MUSCL/van Albada, Green-Gauss viscous gradients), GPU (PyTorch fp64)
+  pseudo-transient Newton-Krylov with exact AD Jacobian-vector products and an agglomeration-multigrid /
+  line-implicit preconditioner, and exact discrete-adjoint gradients. Example application: the ONERA M6 wing
+  as a NURBS surface (cubic x cubic, 24 x 5 control points, rational weights) with a differentiable O-H mesh;
+  gradients of CL, CD, CM w.r.t. every control-point coordinate and weight.
+domain: cfd
+tags: [cfd, rans, sst, k-omega, turbulence, compressible, transonic, wing, onera-m6, nurbs, adjoint, discrete-adjoint,
+       newton-krylov, gmres, multigrid, gpu, finite-volume, roe, shape-optimization, 3d]
+outputs: [CL, CD, CM, CD_p, CD_f]
+params: [cp, weights]
+gradient_method: exact discrete adjoint (GMRES on the transposed Jacobian by reverse-mode AD, multigrid preconditioner)
+check_outputs: [CL, CD]
+check_wrt: [cp, weights]
+difftest: python difftest.py      # case producer for the Lean <-> solver differential test
+validation: python validate.py    # compares cached results (results/*.csv, *.json) with data/ -> results/VALIDATION.json

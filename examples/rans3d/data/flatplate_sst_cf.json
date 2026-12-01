@@ -1,0 +1,128 @@
+{
+  "case": "NASA TMR 2DZP flat plate, M=0.2, Re=5e6 per unit length, Tref=540 R, plate 0<=x<=2",
+  "model": "SST-Vm (TMR notes SST-V and standard SST give nearly identical results for this case)",
+  "x_station": 0.970084071,
+  "Cf_x0.97_by_grid": {
+    "CFL3D": [
+      {
+        "N_cells": 208896,
+        "h": 0.00218794,
+        "Cf": 0.00269085355
+      },
+      {
+        "N_cells": 52224,
+        "h": 0.00437588,
+        "Cf": 0.00268299226
+      },
+      {
+        "N_cells": 13056,
+        "h": 0.00875175,
+        "Cf": 0.00266477116
+      },
+      {
+        "N_cells": 3264,
+        "h": 0.0175035,
+        "Cf": 0.00262624887
+      },
+      {
+        "N_cells": 816,
+        "h": 0.035007,
+        "Cf": 0.00255183387
+      }
+    ],
+    "FUN3D": [
+      {
+        "N_cells": 208896,
+        "h": 0.00218794,
+        "Cf": 0.00269054633489452
+      },
+      {
+        "N_cells": 52224,
+        "h": 0.00437588,
+        "Cf": 0.00268166367933517
+      },
+      {
+        "N_cells": 13056,
+        "h": 0.00875175,
+        "Cf": 0.00265845195545244
+      },
+      {
+        "N_cells": 3264,
+        "h": 0.0175035,
+        "Cf": 0.00260951403464322
+      },
+      {
+        "N_cells": 816,
+        "h": 0.035007,
+        "Cf": 0.00251561562813413
+      }
+    ]
+  },
+  "Cf_x0.97_finest_545x385": {
+    "CFL3D": 0.00269085355,
+    "FUN3D": 0.00269054633489452
+  },
+  "CD_plate_by_grid": {
+    "CFL3D": [
+      {
+        "N_cells": 208896,
+        "h": 0.00218794,
+        "CD": 0.00285332397
+      },
+      {
+        "N_cells": 52224,
+        "h": 0.00437588,
+        "CD": 0.00284557154
+      },
+      {
+        "N_cells": 13056,
+        "h": 0.00875175,
+        "CD": 0.0028259696
+      },
+      {
+        "N_cells": 3264,
+        "h": 0.0175035,
+        "CD": 0.00278506994
+      },
+      {
+        "N_cells": 816,
+        "h": 0.035007,
+        "CD": 0.00270623102
+      }
+    ],
+    "FUN3D": [
+      {
+        "N_cells": 208896,
+        "h": 0.00218794,
+        "CD": 0.002844174
+      },
+      {
+        "N_cells": 52224,
+        "h": 0.00437588,
+        "CD": 0.002821307
+      },
+      {
+        "N_cells": 13056,
+        "h": 0.00875175,
+        "CD": 0.00277329
+      },
+      {
+        "N_cells": 3264,
+        "h": 0.0175035,
+        "CD": 0.002678684
+      },
+      {
+        "N_cells": 816,
+        "h": 0.035007,
+        "CD": 0.002511992
+      }
+    ]
+  },
+  "Cf_curve_csv": "data/flatplate_sst_cf.csv (finest 545x385 grid, columns code,x,cf; x<0 is symmetry plane upstream of plate with cf=0)",
+  "sources": {
+    "page": "https://tmbwg.github.io/turbmodels/flatplate_sst.html",
+    "cf_convergence": "https://tmbwg.github.io/turbmodels/FlatPlate/SST/cf_convergence_sstv.dat",
+    "drag_convergence": "https://tmbwg.github.io/turbmodels/FlatPlate/SST/drag_convergence_sstv.dat",
+    "cf_curve": "https://tmbwg.github.io/turbmodels/FlatPlate/SST/cf_plate_sstv.dat"
+  }
+}

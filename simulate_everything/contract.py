@@ -66,7 +66,8 @@ def taylor_test(mod, outputs=None, wrt=None, cfg=None, seed: int = 0,
     """Directional check of the solver's gradients against central finite differences.
 
     For a random direction d (scaled per parameter), compare g.d with [f(p+hd) - f(p-hd)] / 2h over a range
-    of h: the error must fall like h^2 until round-off, and its minimum must be small."""
+    of h: the error must fall like h^2 until round-off, and its minimum must be small. If simulate() returns
+    converged=False for a perturbed design, that step is reported but not counted."""
     p0 = {k: as_array(v) for k, v in mod.default_params().items()}
     wrt = list(wrt or [k for k in p0])
     rng = np.random.default_rng(seed)
@@ -84,11 +85,13 @@ def taylor_test(mod, outputs=None, wrt=None, cfg=None, seed: int = 0,
             for k in wrt:
                 pp[k] = pp[k] + s * h * d[k]
             vals.append(mod.simulate(pp, cfg))
+        converged = all(v.get("converged", True) is not False for v in vals)   # never trust an unconverged FD
         for o in outputs:
             fd = (float(vals[0][o]) - float(vals[1][o])) / (2 * h)
             ad = res[o]["directional_adjoint"]
-            res[o]["fd"].append({"h": h, "fd": fd, "rel_err": abs(fd - ad) / max(abs(ad), abs(fd), 1e-12)})
+            res[o]["fd"].append({"h": h, "fd": fd, "rel_err": abs(fd - ad) / max(abs(ad), abs(fd), 1e-12),
+                                 "converged": converged})
     for o in outputs:
-        errs = [r["rel_err"] for r in res[o]["fd"]]
-        res[o]["min_rel_err"] = min(errs)
+        errs = [r["rel_err"] for r in res[o]["fd"] if r["converged"]]
+        res[o]["min_rel_err"] = min(errs) if errs else float("inf")
     return {"outputs": outputs, "wrt": wrt, "results": res}

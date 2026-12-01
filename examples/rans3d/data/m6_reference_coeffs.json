@@ -1,0 +1,235 @@
+{
+  "case": "ONERA M6, test 2308, alpha=3.06 deg",
+  "IMPORTANT_differences_from_your_case": [
+    "TMR computations use M=0.84 (not 0.8395), Re=14.6e6 based on ROOT chord (approx. Re_MAC=11.72e6), Tinf=540 R",
+    "TMR uses the SHARP trailing-edge CAD geometry (TE extended 0.55% chord), not the original blunt TE",
+    "Turbulence model is SA-neg, NOT SST: TMR has no published SST results for this wing (only SA-neg page exists)",
+    "Nondimensionalization: root chord=1, Sref=1.15315084119231, cref=0.801672958512342, moment center (0,0,0) = root LE, CM is about y-axis (pitch)"
+  ],
+  "experiment": "AGARD AR-138 contains only Cp distributions -- no measured CL, CD or CM exist for this case",
+  "source_page": "https://tmbwg.github.io/turbmodels/onerawingnumerics_val_sa.html",
+  "source_data_file": "https://tmbwg.github.io/turbmodels/Onerawingnumerics_val/SA/combined_forces_pitchmom_maxmut.dat",
+  "paper": "AIAA 2018-1102, https://doi.org/10.2514/6.2018-1102",
+  "model": "SA-neg",
+  "results_by_code_finest_first": {
+    "USM3D SA-neg, FO turb, Prism_Hex": [
+      {
+        "N_points": 69206016,
+        "h": 0.0024357,
+        "CL": 0.2693477,
+        "CD": 0.01698167,
+        "CDp": 0.011680187,
+        "CDv": 0.005301483,
+        "CMy": -0.1897961
+      },
+      {
+        "N_points": 8650752,
+        "h": 0.0048713,
+        "CL": 0.2673999,
+        "CD": 0.01703294,
+        "CDp": 0.011701769,
+        "CDv": 0.005331171,
+        "CMy": -0.1877011
+      },
+      {
+        "N_points": 1081344,
+        "h": 0.0097427,
+        "CL": 0.266964,
+        "CD": 0.01774529,
+        "CDp": 0.012198916,
+        "CDv": 0.005546374,
+        "CMy": -0.1877909
+      },
+      {
+        "N_points": 135168,
+        "h": 0.019485,
+        "CL": 0.261274,
+        "CD": 0.02126384,
+        "CDp": 0.015081715,
+        "CDv": 0.006182125,
+        "CMy": -0.1853449
+      }
+    ],
+    "USM3D SA-neg, FO turb, Tetrahedral": [
+      {
+        "N_points": 363331584,
+        "h": 0.0014014,
+        "CL": 0.2706238,
+        "CD": 0.0170497,
+        "CDp": 0.01174045,
+        "CDv": 0.005309252,
+        "CMy": -0.1912035
+      },
+      {
+        "N_points": 45416448,
+        "h": 0.0028028,
+        "CL": 0.2690708,
+        "CD": 0.01706643,
+        "CDp": 0.01178316,
+        "CDv": 0.005283275,
+        "CMy": -0.1895223
+      },
+      {
+        "N_points": 5677056,
+        "h": 0.0056056,
+        "CL": 0.2673551,
+        "CD": 0.0173824,
+        "CDp": 0.01209829,
+        "CDv": 0.005284108,
+        "CMy": -0.1877657
+      },
+      {
+        "N_points": 709632,
+        "h": 0.011211,
+        "CL": 0.2641175,
+        "CD": 0.01904645,
+        "CDp": 0.01368016,
+        "CDv": 0.005366293,
+        "CMy": -0.1849727
+      }
+    ],
+    "FUN3D-FV": [
+      {
+        "N_points": 60777345,
+        "h": 0.002543427866292754,
+        "CL": 0.2695455123,
+        "CD": 0.0169473249,
+        "CDp": 0.01166792697,
+        "CDv": 0.005279397925,
+        "CMy": -0.1906652414
+      },
+      {
+        "N_points": 7625153,
+        "h": 0.005080625058528976,
+        "CL": 0.267878736,
+        "CD": 0.01692282997,
+        "CDp": 0.01163270616,
+        "CDv": 0.005290123807,
+        "CMy": -0.1888826645
+      },
+      {
+        "N_points": 960225,
+        "h": 0.01013621149629099,
+        "CL": 0.265852518,
+        "CD": 0.01722662628,
+        "CDp": 0.01181248629,
+        "CDv": 0.005414139993,
+        "CMy": -0.1868346784
+      },
+      {
+        "N_points": 121841,
+        "h": 0.02017137554696039,
+        "CL": 0.2586287254,
+        "CD": 0.02007509074,
+        "CDp": 0.01390166551,
+        "CDv": 0.006173425231,
+        "CMy": -0.1812201134
+      },
+      {
+        "N_points": 15705,
+        "h": 0.03993196542623886,
+        "CL": 0.2489037152,
+        "CD": 0.03220872702,
+        "CDp": 0.02399877651,
+        "CDv": 0.008209950509,
+        "CMy": -0.1838868433
+      },
+      {
+        "N_points": 2093,
+        "h": 0.07817662617336014,
+        "CL": 0.2289372329,
+        "CD": 0.05303840179,
+        "CDp": 0.04012950988,
+        "CDv": 0.01290889191,
+        "CMy": -0.191312751
+      },
+      {
+        "N_points": 300,
+        "h": 0.149380158218572,
+        "CL": 0.185943039,
+        "CD": 0.07794936472,
+        "CDp": 0.0619400761,
+        "CDv": 0.01600928862,
+        "CMy": -0.183210354
+      }
+    ],
+    "CFL3D": [
+      {
+        "N_points": 69206016,
+        "h": 0.00243567,
+        "CL": 0.26931537285,
+        "CD": 0.016956187479,
+        "CDp": 0.011653579245,
+        "CDv": 0.0053026082347,
+        "CMy": -0.18976033843
+      },
+      {
+        "N_points": 8650752,
+        "h": 0.00487134,
+        "CL": 0.26640961894,
+        "CD": 0.01691723634,
+        "CDp": 0.011598066822,
+        "CDv": 0.005319169518,
+        "CMy": -0.18659408513
+      },
+      {
+        "N_points": 1081344,
+        "h": 0.00974269,
+        "CL": 0.26603316292,
+        "CD": 0.017352083618,
+        "CDp": 0.011807385839,
+        "CDv": 0.0055446977787,
+        "CMy": -0.1866081553
+      },
+      {
+        "N_points": 135168,
+        "h": 0.0194854,
+        "CL": 0.26119832517,
+        "CD": 0.019046087197,
+        "CDp": 0.012838951449,
+        "CDv": 0.0062071357479,
+        "CMy": -0.1843318797
+      }
+    ],
+    "FUN3D-FE": [
+      {
+        "N_points": 7625153,
+        "h": 0.005080625058528976,
+        "CL": 0.271195,
+        "CD": 0.016979,
+        "CDp": 0.011747,
+        "CDv": 0.0052317,
+        "CMy": -0.19187
+      },
+      {
+        "N_points": 960225,
+        "h": 0.01013621149629099,
+        "CL": 0.270826,
+        "CD": 0.017088,
+        "CDp": 0.011849,
+        "CDv": 0.0052393,
+        "CMy": -0.19169
+      },
+      {
+        "N_points": 121841,
+        "h": 0.02017137554696039,
+        "CL": 0.263215,
+        "CD": 0.01833,
+        "CDp": 0.01327,
+        "CDv": 0.0050567,
+        "CMy": -0.18518
+      },
+      {
+        "N_points": 15705,
+        "h": 0.03993196542623886,
+        "CL": 0.244181,
+        "CD": 0.025362,
+        "CDp": 0.02273,
+        "CDv": 0.0026322,
+        "CMy": -0.172697
+      }
+    ]
+  },
+  "SST_reference": "NOT FOUND on NASA TMR (only SA-neg results for ONERA M6). Not fabricated.",
+  "not_used": "NPARC WIND m6wing01 forces.lis (raw/m6wing01_forces.lis) uses reference area 1 ft^2, ref length 1 ft, SA + wall functions, partial surfaces -- not a usable coefficient reference"
+}

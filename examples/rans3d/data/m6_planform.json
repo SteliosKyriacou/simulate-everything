@@ -1,0 +1,69 @@
+{
+  "description": "ONERA M6 semispan wing planform (original AGARD AR-138 geometry, blunt TE). Units: m, deg.",
+  "source_values": {
+    "root_chord_m": 0.8059,
+    "semispan_b_m": 1.1963,
+    "apex_of_prolonged_trapezoid_C_xy_m": [
+      1.5787,
+      2.7345
+    ],
+    "LE_sweep_deg": 30.0,
+    "TE_sweep_deg": 15.8,
+    "taper_ratio": 0.562,
+    "aspect_ratio": 3.8,
+    "MAC_m": 0.64607,
+    "reference_area_m2": 0.7532,
+    "TE_base_thickness_pct_chord": 0.14104,
+    "twist": "none; conical generation, all sections homothetic to the root section",
+    "tip": "truncation parallel to root + half body of revolution (rounded tip semispan 1.218535 m in TMR CAD)",
+    "sources": [
+      "https://www.grc.nasa.gov/WWW/wind/valid/m6wing/m6wing.html (Table 2: span, MAC, AR, taper, sweeps)",
+      "https://tmbwg.github.io/turbmodels/Onerawingnumerics_val/ONERA_M6_Test_Case_TMR.pdf (sec 2.1-2.2: A=(0,0), B=(0.8059,0), C=(1.5787,2.7345), Aref=0.7532 m^2, C=0.64607 m)"
+    ]
+  },
+  "derived_from_trapezoid": {
+    "note": "computed here from points A, B, C and b (not a published number)",
+    "tip_chord_m": 0.45333,
+    "taper_ratio": 0.5625,
+    "LE_sweep_deg": 29.999,
+    "TE_sweep_deg": 15.781,
+    "MAC_m": 0.64607,
+    "y_MAC_m": 0.54233,
+    "x_LE_at_MAC_m": 0.3131,
+    "area_m2": 0.75321
+  },
+  "tmr_sharp_TE_CAD_values": {
+    "note": "NASA TMR sharp-TE CAD model (TE extended 0.55% local chord); TMR grids are normalized by root chord = 1",
+    "root_chord_mm": 810.491484086,
+    "semispan_last_section_mm": 1196.300000084,
+    "tip_chord_last_section_mm": 455.914415721,
+    "LE_sweep_deg": 29.999,
+    "TE_sweep_deg": 15.6918,
+    "rounded_tip_semispan_mm": 1218.535,
+    "ref_MAC_mm": 646.07,
+    "ref_area_mm2": 753200,
+    "normalized_grid_ref_area": 1.15315084119231,
+    "normalized_grid_ref_MAC": 0.801672958512342,
+    "normalized_grid_ref_semispan": 1.4760179762198,
+    "moment_center_normalized": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Re_root_for_TMR_exercise": 14600000.0,
+    "Mach_for_TMR_exercise": 0.84,
+    "source": "https://tmbwg.github.io/turbmodels/onerawingnumerics_val.html"
+  },
+  "moment_reference_point": {
+    "note": "AGARD AR-138 gives no force/moment data and no moment reference point. Conventions in use differ:",
+    "NASA_TMR": "x=y=z=0 (root leading edge), pitching moment about y-axis, normalized by MAC (TMR page)",
+    "SU2_tutorial": "REF_ORIGIN_MOMENT = (0.25, 0, 0) m, REF_LENGTH=0.64607, REF_AREA=0 (=projected area computed by SU2); https://raw.githubusercontent.com/su2code/Tutorials/master/compressible_flow/Turbulent_ONERAM6/turb_ONERAM6.cfg"
+  },
+  "flow_conditions_test_2308": {
+    "Mach": 0.8395,
+    "alpha_deg": 3.06,
+    "Re_MAC": 11720000.0,
+    "note": "TMR/ONERA recommend M=0.84 by tradition"
+  },
+  "airfoil": "data/onera_d.csv = streamwise section at y=0 (root), upper half, 72 pts, blunt TE z/c=0.0007052; symmetric. Raw also: raw/tmr_profile_ONERA-D.dat (section normal to 40.18% generator line)."
+}

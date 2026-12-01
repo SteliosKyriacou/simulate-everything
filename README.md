@@ -48,18 +48,20 @@ simulate grad path/to/solver --of CL,CD --wrt shape    # gradients of any solver
 
 ## Examples
 
-Each folder's README covers the results, how to run it, and the limits.
+Each folder's README covers the results, how to run it, and the limits. Two examples are published
+**not verified** on purpose: the gate reports what failed, and the tolerances set beforehand are kept.
 
 | solver | example application | validated against (measured data) | gradients | gate |
 |---|---|---|---|---|
 | [`euler2d`](examples/euler2d) — 2-D incompressible Euler, finite volumes, Newton | NACA 4412 hydrofoil, Bézier shape | NACA wind-tunnel pressures and lift (Reports 563, 824): 7/7 cases | discrete adjoint: CL, CD, CM w.r.t. shape and angle | ✅ VERIFIED |
 | [`md`](examples/md) — Lennard-Jones molecular dynamics | liquid argon at 85 K | neutron-scattering S(Q) (Yarnell 1973), self-diffusion, NIST data: 9/9 cases | trajectory adjoint + fluctuation formula w.r.t. ε, σ | ✅ VERIFIED |
 | [`fdtd`](examples/fdtd) — 3-D Maxwell FDTD, GPU | topology-optimised capacitor; Sheen 1990 microstrip filter | measured filter S-parameters: 7/11 cases | discrete adjoint + reciprocity w.r.t. 16,000 cell densities | ⚠️ NOT VERIFIED: an honest miss, with the audit and a plan |
-| `rans3d` — 3-D compressible RANS-SST, GPU | ONERA M6 transonic wing, NURBS shape | AGARD AR-138 wind-tunnel pressures | discrete adjoint w.r.t. 480 NURBS parameters | in progress |
+| [`rans3d`](examples/rans3d) — 3-D compressible RANS-SST, GPU | ONERA M6 transonic wing, NURBS shape | AGARD AR-138 wind-tunnel pressures, NASA TMR: 10/11 cases | discrete adjoint w.r.t. 480 NURBS parameters | ⚠️ NOT VERIFIED: 1 pressure station misses; audit and plan included |
 
-| | | |
-|---|---|---|
-| ![euler2d](examples/euler2d/results/validation_cp.png) | ![md](examples/md/results/overview.png) | ![fdtd](examples/fdtd/results/validation_lowpass.png) |
+| | |
+|---|---|
+| ![rans3d](examples/rans3d/results/coarse_cp_stations.png) | ![euler2d](examples/euler2d/results/validation_cp.png) |
+| ![md](examples/md/results/overview.png) | ![fdtd](examples/fdtd/results/validation_lowpass.png) |
 
 ## Learn more
 
