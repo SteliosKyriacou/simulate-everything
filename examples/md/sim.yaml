@@ -1,0 +1,22 @@
+name: md-lj
+description: >-
+  Classical molecular dynamics of a Lennard-Jones fluid (liquid argon), PyTorch float64: periodic cubic box,
+  minimum image, truncated-and-shifted (or C² switched) cutoff, cell-built Verlet neighbour list, velocity
+  Verlet (NVE) and BAOAB Langevin (NVT). Outputs: energy, temperature, virial pressure with tail corrections,
+  g(r), S(Q), mean-square displacement and self-diffusion. Gradients w.r.t. the force-field parameters
+  (epsilon, sigma) by the exact discrete adjoint of the Verlet trajectory (finite horizon) and by the
+  equilibrium fluctuation formula (ensemble averages). Validated against neutron-scattering S(Q) of liquid
+  argon at 85 K, measured self-diffusion, the NIST argon reference EOS and NIST LJ benchmark simulations.
+domain: molecular-dynamics
+tags: [molecular-dynamics, md, lennard-jones, argon, liquid, velocity-verlet, langevin, neighbour-list,
+       radial-distribution-function, structure-factor, diffusion, virial, pressure, adjoint, discrete-adjoint,
+       unsteady-adjoint, fluctuation-formula, force-field-fitting, chaos, lyapunov]
+outputs: [U_avg, P_avg, msd_final, E_conf, P_MPa]
+params: [eps_K, sigma_A]
+gradient_method: >-
+  exact discrete adjoint of the velocity-Verlet trajectory (reverse sweep with checkpointing) for trajectory
+  observables; equilibrium fluctuation formula for canonical ensemble averages
+check_outputs: [U_avg, P_avg, msd_final]
+check_wrt: [eps_K, sigma_A]
+difftest: python difftest.py
+validation: python validate.py

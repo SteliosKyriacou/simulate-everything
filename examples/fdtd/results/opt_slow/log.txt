@@ -1,0 +1,400 @@
+it    0 beta   1.0 C -1464.3256 fF [  -80.31 -1464.33] Cblue -323.59 vol 0.5014 Q    -0.4627 lam 1e+12 |dC| 8.39 3.1s
+it    1 beta   1.0 C    -2.7559 fF [ 0.04 -0.87] Cblue nan vol 0.3091 Q        nan lam 0 |dC| 0.0111 2.1s
+it    2 beta   1.0 C    -2.2627 fF [0.05 0.05] Cblue nan vol 0.2115 Q        nan lam 0 |dC| 0.000438 2.1s
+it    3 beta   1.0 C    -2.2622 fF [0.05 0.05] Cblue nan vol 0.2115 Q        nan lam 0 |dC| 0.000551 2.1s
+it    4 beta   1.0 C    -2.2616 fF [0.05 0.05] Cblue nan vol 0.2115 Q        nan lam 0 |dC| 0.000642 2.1s
+it    5 beta   1.0 C    -2.2606 fF [0.05 0.05] Cblue nan vol 0.2116 Q        nan lam 0 |dC| 0.000581 2.1s
+it    6 beta   1.0 C    -2.2593 fF [0.05 0.05] Cblue nan vol 0.2117 Q        nan lam 0 |dC| 0.000665 2.1s
+it    7 beta   1.0 C    -2.2575 fF [0.05 0.06] Cblue nan vol 0.2119 Q        nan lam 0 |dC| 0.000544 2.1s
+it    8 beta   1.0 C    -2.2549 fF [0.05 0.06] Cblue nan vol 0.2123 Q        nan lam 0 |dC| 0.000684 2.1s
+it    9 beta   1.0 C    -2.2508 fF [0.06 0.06] Cblue nan vol 0.2131 Q        nan lam 0 |dC| 0.000695 2.1s
+it   10 beta   1.0 C    -2.2443 fF [0.06 0.07] Cblue 0.07 vol 0.2145 Q      5.167 lam 0 |dC| 0.000805 2.9s
+it   11 beta   1.0 C    -2.2336 fF [0.07 0.08] Cblue nan vol 0.2169 Q        nan lam 0 |dC| 0.00111 2.1s
+it   12 beta   1.0 C    -2.2113 fF [0.09 0.11] Cblue nan vol 0.2210 Q        nan lam 0 |dC| 0.00151 2.1s
+it   13 beta   1.0 C    -2.1563 fF [0.13 0.18] Cblue nan vol 0.2292 Q        nan lam 0 |dC| 0.00268 2.1s
+it   14 beta   1.0 C    -2.0151 fF [0.24 0.35] Cblue nan vol 0.2446 Q        nan lam 0 |dC| 0.00441 2.1s
+it   15 beta   1.0 C    -1.4914 fF [0.57 1.09] Cblue nan vol 0.2724 Q        nan lam 0 |dC| 0.021 2.1s
+it   16 beta   1.0 C     1.4757 fF [2.29 6.58] Cblue nan vol 0.3150 Q        nan lam 0.00326 |dC| 0.18 2.1s
+it   17 beta   1.0 C    30.3505 fF [30.4  44.45] Cblue nan vol 0.3408 Q        nan lam 0.0511 |dC| 1.03 2.1s
+it   18 beta   1.0 C  -158.5516 fF [  48.62 -158.55] Cblue nan vol 0.3374 Q        nan lam 0.15 |dC| 83.6 2.1s
+it   19 beta   1.0 C    11.2591 fF [11.41 21.66] Cblue nan vol 0.3366 Q        nan lam 0.0143 |dC| 0.562 2.1s
+it   20 beta   1.0 C    49.6790 fF [100.88  49.68] Cblue 108.83 vol 0.3392 Q     0.9225 lam 0.516 |dC| 38 2.9s
+it   21 beta   1.0 C    97.2994 fF [ 97.3  131.05] Cblue nan vol 0.3381 Q        nan lam 0.0782 |dC| 0.252 2.1s
+it   22 beta   1.0 C -1113.7729 fF [   86.55 -1113.77] Cblue nan vol 0.3292 Q        nan lam 0 |dC| 113 2.1s
+it   23 beta   1.0 C     2.0370 fF [ 2.09 15.75] Cblue nan vol 0.2195 Q        nan lam 0 |dC| 0.808 2.1s
+it   24 beta   1.0 C    11.4391 fF [12.67 15.36] Cblue nan vol 0.2558 Q        nan lam 0 |dC| 0.116 2.1s
+it   25 beta   1.0 C    22.4236 fF [22.44 41.25] Cblue nan vol 0.2822 Q        nan lam 0 |dC| 0.639 2.1s
+it   26 beta   1.0 C    62.8386 fF [62.98 73.43] Cblue nan vol 0.3251 Q        nan lam 0.00685 |dC| 0.892 2.1s
+it   27 beta   1.0 C -1332.7721 fF [ -611.16 -1332.77] Cblue nan vol 0.3345 Q        nan lam 0 |dC| 9.89 2.1s
+it   28 beta   1.0 C    26.5159 fF [26.52 73.46] Cblue nan vol 0.2265 Q        nan lam 0 |dC| 7.05 2.1s
+it   29 beta   1.0 C    84.0813 fF [84.28 93.52] Cblue nan vol 0.2647 Q        nan lam 0 |dC| 0.855 2.1s
+it   30 beta   1.0 C  -814.5512 fF [  -9.87 -814.55] Cblue -335.42 vol 0.2877 Q    -0.7091 lam 0 |dC| 58.6 2.9s
+it   31 beta   1.0 C     0.3985 fF [ 0.41 20.77] Cblue nan vol 0.2183 Q        nan lam 0 |dC| 0.211 2.1s
+it   32 beta   1.0 C     0.7671 fF [2.29 4.12] Cblue nan vol 0.2401 Q        nan lam 0 |dC| 0.148 2.3s
+it   33 beta   1.0 C     7.3968 fF [ 7.9  13.96] Cblue nan vol 0.2916 Q        nan lam 0.00883 |dC| 0.285 3.0s
+it   34 beta   1.0 C    96.9012 fF [ 96.9  134.37] Cblue nan vol 0.3297 Q        nan lam 0.0909 |dC| 4.19 3.1s
+it   35 beta   1.0 C -1202.9633 fF [ -393.1  -1202.96] Cblue nan vol 0.3220 Q        nan lam 0 |dC| 33.8 2.9s
+it   36 beta   1.0 C     8.4281 fF [  8.43 105.5 ] Cblue nan vol 0.2255 Q        nan lam 0 |dC| 11.6 3.0s
+it   37 beta   1.0 C  -100.8816 fF [  95.09 -100.88] Cblue nan vol 0.2589 Q        nan lam 0.000523 |dC| 346 3.1s
+it   38 beta   1.0 C   114.4655 fF [114.48 132.65] Cblue nan vol 0.3022 Q        nan lam 0.00716 |dC| 1.87 2.9s
+it   39 beta   1.0 C -1248.9685 fF [ -370.14 -1248.97] Cblue nan vol 0.3189 Q        nan lam 0 |dC| 11.6 2.9s
+it   40 beta   1.0 C    11.4330 fF [ 11.43 107.64] Cblue 50.14 vol 0.2215 Q      0.701 lam 0 |dC| 8.63 4.3s
+it   41 beta   1.0 C  -111.8271 fF [ 120.32 -111.83] Cblue nan vol 0.2672 Q        nan lam 0.0151 |dC| 254 3.0s
+it   42 beta   1.0 C   115.5224 fF [115.52 148.05] Cblue nan vol 0.3074 Q        nan lam 0.00633 |dC| 1.66 2.8s
+it   43 beta   1.0 C -1111.8380 fF [ -291.94 -1111.84] Cblue nan vol 0.3175 Q        nan lam 0 |dC| 15.3 3.0s
+it   44 beta   1.0 C    19.8969 fF [ 19.9  117.09] Cblue nan vol 0.2323 Q        nan lam 0 |dC| 18.3 3.1s
+it   45 beta   1.0 C    99.5662 fF [120.18  99.57] Cblue nan vol 0.2746 Q        nan lam 0.00199 |dC| 59.1 3.0s
+it   46 beta   1.0 C   145.2076 fF [146.27 149.53] Cblue nan vol 0.3125 Q        nan lam 0.0117 |dC| 7.22 2.4s
+it   47 beta   1.0 C  -350.6296 fF [ 176.35 -350.63] Cblue nan vol 0.3241 Q        nan lam 0.138 |dC| 296 2.6s
+it   48 beta   1.0 C   135.2674 fF [135.27 178.1 ] Cblue nan vol 0.3253 Q        nan lam 0.0599 |dC| 1.3 3.0s
+it   49 beta   1.0 C  -536.6467 fF [ 171.73 -536.65] Cblue nan vol 0.3182 Q        nan lam 0.0186 |dC| 165 3.1s
+it   50 beta   1.0 C    52.0327 fF [ 52.03 166.1 ] Cblue 120.11 vol 0.3073 Q      1.456 lam 0.127 |dC| 10.8 4.3s
+it   51 beta   1.0 C   154.0146 fF [154.01 192.71] Cblue nan vol 0.3177 Q        nan lam 0.0721 |dC| 1.7 2.8s
+it   52 beta   1.0 C  -649.8665 fF [ 149.43 -649.87] Cblue nan vol 0.3172 Q        nan lam 0 |dC| 58.1 2.1s
+it   53 beta   1.0 C   126.8281 fF [126.83 180.83] Cblue nan vol 0.2889 Q        nan lam 0.285 |dC| 6.17 2.1s
+it   54 beta   1.0 C  -303.4992 fF [ 193.62 -303.5 ] Cblue nan vol 0.3115 Q        nan lam 0.0655 |dC| 159 2.1s
+it   55 beta   1.0 C   155.1621 fF [155.16 204.5 ] Cblue nan vol 0.3086 Q        nan lam 0.121 |dC| 1.76 2.1s
+it   56 beta   1.0 C   -16.4372 fF [210.   -16.44] Cblue nan vol 0.3146 Q        nan lam 0.121 |dC| 94.5 2.5s
+it   57 beta   1.0 C   165.6383 fF [165.64 215.62] Cblue nan vol 0.3172 Q        nan lam 0.0968 |dC| 1.98 3.1s
+it   58 beta   1.0 C   201.3592 fF [214.44 201.43] Cblue nan vol 0.3174 Q        nan lam 0.0689 |dC| 20 2.9s
+it   59 beta   1.0 C   187.3242 fF [187.32 241.38] Cblue nan vol 0.3239 Q        nan lam 0.129 |dC| 1.85 2.8s
+it   60 beta   1.0 C  -626.5089 fF [ 189.15 -626.51] Cblue -8.98 vol 0.3239 Q   -0.01715 lam 0.0137 |dC| 833 4.3s
+it   61 beta   1.0 C   181.5613 fF [181.56 238.05] Cblue nan vol 0.3167 Q        nan lam 0.24 |dC| 1.88 2.9s
+it   62 beta   1.0 C  -660.3874 fF [ 159.42 -660.39] Cblue nan vol 0.3219 Q        nan lam 0.00401 |dC| 742 2.9s
+it   63 beta   1.0 C   195.9531 fF [195.95 253.32] Cblue nan vol 0.3196 Q        nan lam 0.182 |dC| 1.84 2.8s
+it   64 beta   1.0 C  -549.1949 fF [ 178.31 -549.19] Cblue nan vol 0.3253 Q        nan lam 0.0148 |dC| 894 2.8s
+it   65 beta   1.0 C   209.2044 fF [209.2  261.81] Cblue nan vol 0.3251 Q        nan lam 0.181 |dC| 1.99 3.1s
+it   66 beta   1.0 C    99.3004 fF [232.54  99.3 ] Cblue nan vol 0.3308 Q        nan lam 0.128 |dC| 437 3.0s
+it   67 beta   1.0 C   225.5015 fF [225.5  284.03] Cblue nan vol 0.3341 Q        nan lam 0.222 |dC| 2.45 3.1s
+it   68 beta   1.0 C   119.9962 fF [245.85 120.  ] Cblue nan vol 0.3365 Q        nan lam 0.172 |dC| 512 3.1s
+it   69 beta   1.0 C   236.1796 fF [236.18 294.99] Cblue nan vol 0.3374 Q        nan lam 0.351 |dC| 2.54 2.9s
+it   70 beta   1.0 C   200.4482 fF [258.84 200.45] Cblue 284.83 vol 0.3385 Q      1.471 lam 0.111 |dC| 315 4.2s
+it   71 beta   1.0 C   246.0514 fF [246.05 305.49] Cblue nan vol 0.3388 Q        nan lam 0.295 |dC| 2.59 2.8s
+it   72 beta   1.0 C   264.0343 fF [267.58 265.44] Cblue nan vol 0.3391 Q        nan lam 0.111 |dC| 105 2.8s
+it   73 beta   1.0 C   270.4277 fF [270.43 320.96] Cblue nan vol 0.3401 Q        nan lam 0.336 |dC| 2.31 2.5s
+it   74 beta   1.0 C   132.3530 fF [289.4  132.35] Cblue nan vol 0.3391 Q        nan lam 0.0499 |dC| 323 2.6s
+it   75 beta   1.0 C   253.8955 fF [253.9  312.52] Cblue nan vol 0.3360 Q        nan lam 0.39 |dC| 2.58 3.1s
+it   76 beta   1.0 C   281.1670 fF [284.77 282.55] Cblue nan vol 0.3371 Q        nan lam 0.0413 |dC| 52.9 3.1s
+it   77 beta   1.0 C   284.6504 fF [284.65 337.96] Cblue nan vol 0.3401 Q        nan lam 0.245 |dC| 2.03 3.1s
+it   78 beta   1.0 C   224.8424 fF [301.8  224.84] Cblue nan vol 0.3395 Q        nan lam 0.00813 |dC| 121 3.1s
+it   79 beta   1.0 C   271.7439 fF [271.74 332.89] Cblue nan vol 0.3377 Q        nan lam 0.346 |dC| 2.35 3.1s
+it   80 beta   1.0 C   295.8473 fF [298.39 297.94] Cblue 333.91 vol 0.3380 Q      1.967 lam 0.00409 |dC| 26.9 4.3s
+it   81 beta   1.0 C   296.3043 fF [296.3  348.12] Cblue nan vol 0.3406 Q        nan lam 0.185 |dC| 2.38 3.0s
+it   82 beta   1.0 C   311.5541 fF [311.69 322.23] Cblue nan vol 0.3398 Q        nan lam 0.112 |dC| 2.52 3.1s
+it   83 beta   1.0 C   311.2616 fF [323.83 311.34] Cblue nan vol 0.3400 Q        nan lam 0 |dC| 38.6 2.8s
+it   84 beta   1.0 C   295.4811 fF [295.48 343.95] Cblue nan vol 0.3372 Q        nan lam 0.269 |dC| 2.58 2.9s
+it   85 beta   1.0 C   317.8948 fF [317.99 329.67] Cblue nan vol 0.3372 Q        nan lam 0.0618 |dC| 2.09 3.1s
+it   86 beta   1.0 C   295.1981 fF [329.61 295.2 ] Cblue nan vol 0.3395 Q        nan lam 0 |dC| 38.5 3.1s
+it   87 beta   1.0 C   304.8038 fF [304.8  340.87] Cblue nan vol 0.3360 Q        nan lam 0.19 |dC| 2.42 2.1s
+it   88 beta   1.0 C   317.1127 fF [323.63 317.62] Cblue nan vol 0.3370 Q        nan lam 0 |dC| 29.4 2.1s
+it   89 beta   1.0 C   310.5937 fF [310.59 347.53] Cblue nan vol 0.3366 Q        nan lam 0.0705 |dC| 2.41 2.1s
+it   90 beta   1.0 C   321.3845 fF [323.42 323.99] Cblue 355.19 vol 0.3377 Q      2.107 lam 0 |dC| 15.3 2.9s
+it   91 beta   1.0 C   319.5265 fF [319.53 349.17] Cblue nan vol 0.3387 Q        nan lam 0.0729 |dC| 2.25 2.1s
+it   92 beta   1.0 C   323.5658 fF [330.09 324.07] Cblue nan vol 0.3393 Q        nan lam 0 |dC| 26.2 2.1s
+it   93 beta   1.0 C   317.8249 fF [317.83 352.02] Cblue nan vol 0.3390 Q        nan lam 0.0974 |dC| 2.29 2.1s
+it   94 beta   1.0 C   326.7717 fF [329.26 328.91] Cblue nan vol 0.3395 Q        nan lam 0 |dC| 15.6 2.1s
+it   95 beta   1.0 C   323.2826 fF [323.28 354.18] Cblue nan vol 0.3409 Q        nan lam 0.0768 |dC| 2.25 2.1s
+it   96 beta   1.0 C   329.3008 fF [332.42 330.96] Cblue nan vol 0.3406 Q        nan lam 0 |dC| 16.6 2.1s
+it   97 beta   1.0 C   324.7105 fF [324.71 357.55] Cblue nan vol 0.3424 Q        nan lam 0.12 |dC| 2.27 2.1s
+it   98 beta   1.0 C   332.1847 fF [334.07 334.98] Cblue nan vol 0.3417 Q        nan lam 0.00171 |dC| 10.8 2.1s
+it   99 beta   1.0 C   329.9253 fF [329.93 360.15] Cblue nan vol 0.3445 Q        nan lam 0.19 |dC| 2.14 2.1s
+it  100 beta   2.0 C  -542.6064 fF [ 197.27 -542.61] Cblue 367.54 vol 0.3381 Q      3.578 lam 0.113 |dC| 244 2.9s
+it  101 beta   2.0 C   -94.2002 fF [181.82 -94.2 ] Cblue nan vol 0.3323 Q        nan lam 0.0811 |dC| 206 2.1s
+it  102 beta   2.0 C   151.4412 fF [169.9  151.45] Cblue nan vol 0.3313 Q        nan lam 0.0691 |dC| 140 2.1s
+it  103 beta   2.0 C   161.8771 fF [161.88 276.35] Cblue nan vol 0.3337 Q        nan lam 0.215 |dC| 0.943 2.1s
+it  104 beta   2.0 C   137.2075 fF [175.25 137.21] Cblue nan vol 0.3362 Q        nan lam 0.096 |dC| 245 2.1s
+it  105 beta   2.0 C   166.2321 fF [166.23 284.18] Cblue nan vol 0.3360 Q        nan lam 0.106 |dC| 0.932 2.1s
+it  106 beta   2.0 C   174.0790 fF [174.08 196.07] Cblue nan vol 0.3390 Q        nan lam 0.104 |dC| 1.26 2.1s
+it  107 beta   2.0 C    94.4385 fF [180.92  94.44] Cblue nan vol 0.3410 Q        nan lam 0.125 |dC| 144 2.1s
+it  108 beta   2.0 C   171.0089 fF [171.01 266.05] Cblue nan vol 0.3386 Q        nan lam 0.111 |dC| 1.16 2.1s
+it  109 beta   2.0 C   164.3796 fF [178.34 164.43] Cblue nan vol 0.3407 Q        nan lam 0.0766 |dC| 139 2.1s
+it  110 beta   2.0 C   172.3364 fF [172.34 283.02] Cblue 296.71 vol 0.3411 Q      3.863 lam 0.0769 |dC| 1.13 3.0s
+it  111 beta   2.0 C   177.6666 fF [177.67 199.25] Cblue nan vol 0.3417 Q        nan lam 0.0909 |dC| 1.61 2.1s
+it  112 beta   2.0 C    88.5966 fF [182.87  88.6 ] Cblue nan vol 0.3429 Q        nan lam 0.132 |dC| 119 2.1s
+it  113 beta   2.0 C   175.3805 fF [175.38 257.14] Cblue nan vol 0.3415 Q        nan lam 0.0966 |dC| 1.51 2.3s
+it  114 beta   2.0 C   155.5535 fF [181.02 155.56] Cblue nan vol 0.3421 Q        nan lam 0.0916 |dC| 100 3.0s
+it  115 beta   2.0 C   176.1274 fF [176.13 273.13] Cblue nan vol 0.3430 Q        nan lam 0.0646 |dC| 1.5 3.1s
+it  116 beta   2.0 C   179.2489 fF [180.66 182.79] Cblue nan vol 0.3427 Q        nan lam 0.0136 |dC| 31.7 3.0s
+it  117 beta   2.0 C   177.1153 fF [177.12 284.95] Cblue nan vol 0.3443 Q        nan lam 0.0633 |dC| 1.5 3.1s
+it  118 beta   2.0 C   181.2603 fF [181.26 203.55] Cblue nan vol 0.3434 Q        nan lam 0.0805 |dC| 2.02 3.1s
+it  119 beta   2.0 C    80.0300 fF [186.19  80.03] Cblue nan vol 0.3437 Q        nan lam 0.0946 |dC| 123 2.9s
+it  120 beta   2.0 C   179.3020 fF [179.3  250.55] Cblue 299.77 vol 0.3432 Q      3.771 lam 0.0841 |dC| 1.93 4.2s
+it  121 beta   2.0 C   145.2603 fF [184.47 145.26] Cblue nan vol 0.3430 Q        nan lam 0.0508 |dC| 101 3.0s
+it  122 beta   2.0 C   179.5204 fF [179.52 265.75] Cblue nan vol 0.3442 Q        nan lam 0.0788 |dC| 1.93 3.0s
+it  123 beta   2.0 C   170.8881 fF [184.04 170.95] Cblue nan vol 0.3438 Q        nan lam 0.0466 |dC| 90.9 2.7s
+it  124 beta   2.0 C   179.4203 fF [179.42 278.23] Cblue nan vol 0.3448 Q        nan lam 0.0883 |dC| 1.93 3.1s
+it  125 beta   2.0 C   183.5117 fF [183.67 193.73] Cblue nan vol 0.3444 Q        nan lam 0.0149 |dC| 3.83 3.1s
+it  126 beta   2.0 C   184.7680 fF [184.77 250.3 ] Cblue nan vol 0.3452 Q        nan lam 0.114 |dC| 2.57 3.0s
+it  127 beta   2.0 C   136.3821 fF [190.39 136.38] Cblue nan vol 0.3442 Q        nan lam 0.0852 |dC| 96.1 2.3s
+it  128 beta   2.0 C   183.3166 fF [183.32 270.23] Cblue nan vol 0.3445 Q        nan lam 0.0947 |dC| 2.48 2.1s
+it  129 beta   2.0 C   175.7201 fF [188.41 175.79] Cblue nan vol 0.3441 Q        nan lam 0.0416 |dC| 84.4 2.1s
+it  130 beta   2.0 C   183.1679 fF [183.17 281.33] Cblue 295.02 vol 0.3450 Q      3.763 lam 0.0934 |dC| 2.49 3.0s
+it  131 beta   2.0 C   187.6937 fF [188.04 195.44] Cblue nan vol 0.3443 Q        nan lam 0 |dC| 6.84 2.1s
+it  132 beta   2.0 C   185.9422 fF [185.94 282.57] Cblue nan vol 0.3452 Q        nan lam 0.0986 |dC| 2.68 2.1s
+it  133 beta   2.0 C   190.0492 fF [191.24 194.05] Cblue nan vol 0.3443 Q        nan lam 0 |dC| 24.8 2.1s
+it  134 beta   2.0 C   185.8911 fF [185.89 294.25] Cblue nan vol 0.3452 Q        nan lam 0.111 |dC| 2.66 2.1s
+it  135 beta   2.0 C   191.0498 fF [191.05 214.95] Cblue nan vol 0.3445 Q        nan lam 0.126 |dC| 2.96 2.1s
+it  136 beta   2.0 C    82.5531 fF [196.97  82.55] Cblue nan vol 0.3446 Q        nan lam 0.084 |dC| 140 2.1s
+it  137 beta   2.0 C   188.6827 fF [188.68 256.1 ] Cblue nan vol 0.3439 Q        nan lam 0.126 |dC| 2.94 2.1s
+it  138 beta   2.0 C   147.6146 fF [194.85 147.61] Cblue nan vol 0.3441 Q        nan lam 0.044 |dC| 122 2.1s
+it  139 beta   2.0 C   188.6756 fF [188.68 269.53] Cblue nan vol 0.3447 Q        nan lam 0.112 |dC| 2.94 2.1s
+it  140 beta   2.0 C   168.4979 fF [194.35 168.5 ] Cblue 300.74 vol 0.3446 Q      3.505 lam 0.0446 |dC| 119 3.0s
+it  141 beta   2.0 C   188.3382 fF [188.34 279.32] Cblue nan vol 0.3451 Q        nan lam 0.121 |dC| 2.94 2.1s
+it  142 beta   2.0 C   185.6404 fF [193.9  185.93] Cblue nan vol 0.3448 Q        nan lam 0.0441 |dC| 106 2.1s
+it  143 beta   2.0 C   188.1469 fF [188.15 287.77] Cblue nan vol 0.3455 Q        nan lam 0.127 |dC| 2.95 2.1s
+it  144 beta   2.0 C   193.2523 fF [193.58 201.17] Cblue nan vol 0.3449 Q        nan lam 0.00701 |dC| 8.39 2.1s
+it  145 beta   2.0 C   191.4317 fF [191.43 284.77] Cblue nan vol 0.3456 Q        nan lam 0.133 |dC| 3.02 2.1s
+it  146 beta   2.0 C   191.9154 fF [197.26 192.66] Cblue nan vol 0.3448 Q        nan lam 0.0519 |dC| 93.1 2.1s
+it  147 beta   2.0 C   190.5237 fF [190.52 294.68] Cblue nan vol 0.3453 Q        nan lam 0.143 |dC| 3.01 2.1s
+it  148 beta   2.0 C   196.3028 fF [196.34 211.47] Cblue nan vol 0.3450 Q        nan lam 0.117 |dC| 2.53 2.1s
+it  149 beta   2.0 C    93.3646 fF [202.43  93.36] Cblue nan vol 0.3454 Q        nan lam 0.0888 |dC| 185 2.1s
+it  150 beta   2.0 C   193.6620 fF [193.66 258.71] Cblue 290.30 vol 0.3447 Q      3.568 lam 0.154 |dC| 3.13 4.8s
+it  151 beta   2.0 C   146.5490 fF [200.48 146.55] Cblue nan vol 0.3447 Q        nan lam 0.0489 |dC| 163 2.7s
+it  152 beta   2.0 C   193.6370 fF [193.64 267.93] Cblue nan vol 0.3451 Q        nan lam 0.142 |dC| 3.13 2.7s
+it  153 beta   2.0 C   162.8318 fF [200.16 162.83] Cblue nan vol 0.3448 Q        nan lam 0.0424 |dC| 159 2.4s
+it  154 beta   2.0 C   193.4396 fF [193.44 275.6 ] Cblue nan vol 0.3452 Q        nan lam 0.128 |dC| 3.13 2.4s
+it  155 beta   2.0 C   175.7692 fF [199.88 175.77] Cblue nan vol 0.3446 Q        nan lam 0.0415 |dC| 156 2.7s
+it  156 beta   2.0 C   193.3099 fF [193.31 282.2 ] Cblue nan vol 0.3452 Q        nan lam 0.126 |dC| 3.14 2.4s
+it  157 beta   2.0 C   187.4133 fF [199.67 187.5 ] Cblue nan vol 0.3446 Q        nan lam 0.0377 |dC| 149 2.6s
+it  158 beta   2.0 C   193.2782 fF [193.28 288.28] Cblue nan vol 0.3453 Q        nan lam 0.119 |dC| 3.14 2.6s
+it  159 beta   2.0 C   196.0788 fF [199.55 197.53] Cblue nan vol 0.3446 Q        nan lam 0.0133 |dC| 96.3 2.9s
+it  160 beta   4.0 C -1852.3562 fF [  145.39 -1852.36] Cblue 238.13 vol 0.3378 Q      6.397 lam 0 |dC| 491 3.5s
+it  161 beta   4.0 C -1445.2281 fF [  130.49 -1445.23] Cblue nan vol 0.3243 Q        nan lam 0 |dC| 1.04e+03 2.7s
+it  162 beta   4.0 C  -699.5681 fF [ 103.86 -699.57] Cblue nan vol 0.3144 Q        nan lam 0 |dC| 1.34e+03 2.4s
+it  163 beta   4.0 C    22.5073 fF [101.66  22.51] Cblue nan vol 0.3185 Q        nan lam 0.00539 |dC| 707 2.7s
+it  164 beta   4.0 C   113.1686 fF [113.17 322.74] Cblue nan vol 0.3284 Q        nan lam 0.135 |dC| 6.33 2.4s
+it  165 beta   4.0 C    16.7461 fF [131.53  16.75] Cblue nan vol 0.3321 Q        nan lam 0.0126 |dC| 804 2.6s
+it  166 beta   4.0 C   128.7234 fF [128.72 324.05] Cblue nan vol 0.3370 Q        nan lam 0.0695 |dC| 0.906 2.4s
+it  167 beta   4.0 C   134.9193 fF [134.92 203.27] Cblue nan vol 0.3402 Q        nan lam 0.0988 |dC| 2.13 4.4s
+it  168 beta   4.0 C    -0.9163 fF [139.53  -0.92] Cblue nan vol 0.3420 Q        nan lam 0.0501 |dC| 895 2.5s
+it  169 beta   4.0 C   135.1039 fF [135.1  297.13] Cblue nan vol 0.3422 Q        nan lam 0.103 |dC| 2.02 2.5s
+it  170 beta   4.0 C   138.9724 fF [138.97 169.11] Cblue 210.73 vol 0.3435 Q      7.289 lam 0.0875 |dC| 2.04 3.8s
+it  171 beta   4.0 C    18.7355 fF [141.91  18.74] Cblue nan vol 0.3447 Q        nan lam 0.081 |dC| 915 2.5s
+it  172 beta   4.0 C   138.1584 fF [138.16 288.63] Cblue nan vol 0.3440 Q        nan lam 0.114 |dC| 2.14 2.9s
+it  173 beta   4.0 C   141.3097 fF [141.35 156.21] Cblue nan vol 0.3447 Q        nan lam 0.077 |dC| 7.91 2.4s
+it  174 beta   4.0 C   143.4719 fF [143.47 300.4 ] Cblue nan vol 0.3453 Q        nan lam 0.117 |dC| 1.23 2.7s
+it  175 beta   4.0 C   146.2126 fF [146.21 171.18] Cblue nan vol 0.3453 Q        nan lam 0.129 |dC| 0.911 2.6s
+it  176 beta   4.0 C   144.1383 fF [149.17 144.97] Cblue nan vol 0.3451 Q        nan lam 0.0866 |dC| 407 2.5s
+it  177 beta   4.0 C   145.2816 fF [145.28 339.33] Cblue nan vol 0.3439 Q        nan lam 0.115 |dC| 1 2.5s
+it  178 beta   4.0 C   148.4557 fF [148.46 233.76] Cblue nan vol 0.3441 Q        nan lam 0.08 |dC| 1.25 2.8s
+it  179 beta   4.0 C    51.6913 fF [150.78  51.69] Cblue nan vol 0.3450 Q        nan lam 0.0822 |dC| 822 2.6s
+it  180 beta   4.0 C   147.4087 fF [147.41 316.66] Cblue 215.64 vol 0.3438 Q      6.622 lam 0.0773 |dC| 1.15 3.6s
+it  181 beta   4.0 C   150.1880 fF [150.19 193.2 ] Cblue nan vol 0.3440 Q        nan lam 0.0647 |dC| 1.3 2.7s
+it  182 beta   4.0 C   -21.0940 fF [152.51 -21.09] Cblue nan vol 0.3448 Q        nan lam 0.0717 |dC| 1.01e+03 2.7s
+it  183 beta   4.0 C   149.2941 fF [149.29 291.04] Cblue nan vol 0.3437 Q        nan lam 0.0623 |dC| 1.31 3.4s
+it  184 beta   4.0 C   138.2390 fF [151.96 138.29] Cblue nan vol 0.3441 Q        nan lam 0.0428 |dC| 739 3.3s
+it  185 beta   4.0 C   149.8197 fF [149.82 321.13] Cblue nan vol 0.3447 Q        nan lam 0.0493 |dC| 1.31 2.9s
+it  186 beta   4.0 C   152.1145 fF [152.11 189.61] Cblue nan vol 0.3446 Q        nan lam 0.0541 |dC| 1.2 3.0s
+it  187 beta   4.0 C   -21.7517 fF [154.13 -21.75] Cblue nan vol 0.3453 Q        nan lam 0.0709 |dC| 1.09e+03 3.1s
+it  188 beta   4.0 C   151.2488 fF [151.25 287.25] Cblue nan vol 0.3441 Q        nan lam 0.0479 |dC| 1.25 2.4s
+it  189 beta   4.0 C   124.3872 fF [153.64 124.39] Cblue nan vol 0.3444 Q        nan lam 0.0366 |dC| 845 2.6s
+it  190 beta   4.0 C   151.5110 fF [151.51 314.44] Cblue 216.42 vol 0.3449 Q      6.236 lam 0.043 |dC| 1.24 4.2s
+it  191 beta   4.0 C   153.6390 fF [153.65 173.96] Cblue nan vol 0.3449 Q        nan lam 0.035 |dC| 1.62 3.1s
+it  192 beta   4.0 C   155.4291 fF [155.43 241.76] Cblue nan vol 0.3454 Q        nan lam 0.0588 |dC| 0.922 3.1s
+it  193 beta   4.0 C    21.1570 fF [157.71  21.16] Cblue nan vol 0.3452 Q        nan lam 0.0804 |dC| 777 2.9s
+it  194 beta   4.0 C   154.2692 fF [154.27 304.42] Cblue nan vol 0.3436 Q        nan lam 0.0644 |dC| 1.01 2.1s
+it  195 beta   4.0 C   154.7646 fF [156.76 157.42] Cblue nan vol 0.3446 Q        nan lam 0.0162 |dC| 297 2.1s
+it  196 beta   4.0 C   155.2448 fF [155.24 331.7 ] Cblue nan vol 0.3453 Q        nan lam 0.0617 |dC| 1.02 2.0s
+it  197 beta   4.0 C   157.5526 fF [157.55 208.33] Cblue nan vol 0.3452 Q        nan lam 0.0735 |dC| 0.991 2.1s
+it  198 beta   4.0 C     0.5444 fF [159.5    0.54] Cblue nan vol 0.3458 Q        nan lam 0.083 |dC| 972 2.8s
+it  199 beta   4.0 C   156.4938 fF [156.49 302.7 ] Cblue nan vol 0.3446 Q        nan lam 0.0818 |dC| 0.95 3.1s
+it  200 beta   4.0 C   157.4041 fF [159.02 160.59] Cblue 231.33 vol 0.3452 Q      5.806 lam 0.022 |dC| 271 4.4s
+it  201 beta   4.0 C   157.3980 fF [157.4  331.45] Cblue nan vol 0.3459 Q        nan lam 0.0724 |dC| 0.955 2.7s
+it  202 beta   4.0 C   159.5036 fF [159.5  210.09] Cblue nan vol 0.3457 Q        nan lam 0.0765 |dC| 1.15 2.1s
+it  203 beta   4.0 C     4.0208 fF [161.38   4.02] Cblue nan vol 0.3462 Q        nan lam 0.0846 |dC| 1.03e+03 2.1s
+it  204 beta   4.0 C   158.3855 fF [158.39 302.91] Cblue nan vol 0.3449 Q        nan lam 0.0811 |dC| 1.02 2.1s
+it  205 beta   4.0 C   157.4369 fF [160.83 158.93] Cblue nan vol 0.3455 Q        nan lam 0.0285 |dC| 477 2.1s
+it  206 beta   4.0 C   158.8509 fF [158.85 330.16] Cblue nan vol 0.3460 Q        nan lam 0.0761 |dC| 1.02 2.0s
+it  207 beta   4.0 C   160.9375 fF [160.94 208.04] Cblue nan vol 0.3459 Q        nan lam 0.0759 |dC| 1.38 2.1s
+it  208 beta   4.0 C    -0.6831 fF [162.66  -0.68] Cblue nan vol 0.3464 Q        nan lam 0.0851 |dC| 1.07e+03 2.1s
+it  209 beta   4.0 C   159.7878 fF [159.79 301.17] Cblue nan vol 0.3451 Q        nan lam 0.0817 |dC| 1.01 2.1s
+it  210 beta   4.0 C   155.0220 fF [162.08 155.45] Cblue 231.22 vol 0.3457 Q      5.524 lam 0.0367 |dC| 688 3.0s
+it  211 beta   4.0 C   159.9725 fF [159.97 328.27] Cblue nan vol 0.3459 Q        nan lam 0.078 |dC| 1.16 2.1s
+it  212 beta   4.0 C   161.9762 fF [161.98 204.5 ] Cblue nan vol 0.3459 Q        nan lam 0.08 |dC| 1.56 2.1s
+it  213 beta   4.0 C    -2.0028 fF [163.65  -2.  ] Cblue nan vol 0.3465 Q        nan lam 0.0875 |dC| 1.1e+03 2.1s
+it  214 beta   4.0 C   160.8569 fF [160.86 299.95] Cblue nan vol 0.3452 Q        nan lam 0.0874 |dC| 1.28 2.1s
+it  215 beta   4.0 C   154.5298 fF [163.08 154.8 ] Cblue nan vol 0.3459 Q        nan lam 0.0438 |dC| 737 2.1s
+it  216 beta   4.0 C   161.0342 fF [161.03 327.61] Cblue nan vol 0.3459 Q        nan lam 0.0856 |dC| 1.38 2.0s
+it  217 beta   4.0 C   163.0220 fF [163.02 204.9 ] Cblue nan vol 0.3461 Q        nan lam 0.0837 |dC| 1.61 2.1s
+it  218 beta   4.0 C     0.7036 fF [164.57   0.7 ] Cblue nan vol 0.3468 Q        nan lam 0.0874 |dC| 1.11e+03 2.1s
+it  219 beta   4.0 C   161.8511 fF [161.85 300.86] Cblue nan vol 0.3454 Q        nan lam 0.0866 |dC| 1.5 2.1s
+it  220 beta   8.0 C -1499.6384 fF [  133.74 -1499.64] Cblue 188.53 vol 0.3404 Q      14.11 lam 0 |dC| 6.22e+03 3.0s
+it  221 beta   8.0 C  -454.8880 fF [ 124.41 -454.89] Cblue nan vol 0.3328 Q        nan lam 0.0237 |dC| 7.9e+03 2.1s
+it  222 beta   8.0 C   119.1140 fF [119.11 176.89] Cblue nan vol 0.3367 Q        nan lam 0.0581 |dC| 3.6 2.1s
+it  223 beta   8.0 C  -721.7539 fF [ 130.15 -721.75] Cblue nan vol 0.3386 Q        nan lam 0 |dC| 8.51e+03 2.1s
+it  224 beta   8.0 C   123.4143 fF [123.41 172.59] Cblue nan vol 0.3381 Q        nan lam 0.0363 |dC| 2.94 2.3s
+it  225 beta   8.0 C  -585.3486 fF [ 131.66 -585.35] Cblue nan vol 0.3397 Q        nan lam 0.00962 |dC| 8.28e+03 3.0s
+it  226 beta   8.0 C   126.5812 fF [126.58 219.84] Cblue nan vol 0.3405 Q        nan lam 0.0354 |dC| 2.7 2.9s
+it  227 beta   8.0 C  -464.5167 fF [ 133.56 -464.52] Cblue nan vol 0.3414 Q        nan lam 0.0178 |dC| 7.93e+03 2.9s
+it  228 beta   8.0 C   128.7419 fF [128.74 260.22] Cblue nan vol 0.3415 Q        nan lam 0.0568 |dC| 2.53 3.1s
+it  229 beta   8.0 C  -321.0426 fF [ 133.94 -321.04] Cblue nan vol 0.3425 Q        nan lam 0.0355 |dC| 7.32e+03 3.1s
+it  230 beta   8.0 C   129.8198 fF [129.82 299.46] Cblue 179.30 vol 0.3424 Q       19.2 lam 0.0503 |dC| 2.42 4.0s
+it  231 beta   8.0 C  -214.5982 fF [ 135.61 -214.6 ] Cblue nan vol 0.3430 Q        nan lam 0.0306 |dC| 6.72e+03 3.1s
+it  232 beta   8.0 C   131.3637 fF [131.36 327.38] Cblue nan vol 0.3425 Q        nan lam 0.0622 |dC| 2.38 3.1s
+it  233 beta   8.0 C  -114.8691 fF [ 136.36 -114.87] Cblue nan vol 0.3431 Q        nan lam 0.0406 |dC| 6.06e+03 3.0s
+it  234 beta   8.0 C   132.5219 fF [132.52 353.22] Cblue nan vol 0.3429 Q        nan lam 0.0452 |dC| 2.36 2.8s
+it  235 beta   8.0 C   -47.3678 fF [137.74 -47.37] Cblue nan vol 0.3431 Q        nan lam 0.0424 |dC| 5.57e+03 3.1s
+it  236 beta   8.0 C   133.9248 fF [133.92 373.96] Cblue nan vol 0.3426 Q        nan lam 0.0483 |dC| 2.37 2.9s
+it  237 beta   8.0 C    20.3130 fF [138.83  20.31] Cblue nan vol 0.3431 Q        nan lam 0.0362 |dC| 5.01e+03 3.1s
+it  238 beta   8.0 C   135.0466 fF [135.05 388.56] Cblue nan vol 0.3429 Q        nan lam 0.04 |dC| 2.35 2.2s
+it  239 beta   8.0 C    77.0073 fF [139.78  77.01] Cblue nan vol 0.3431 Q        nan lam 0.0268 |dC| 4.5e+03 2.1s
+it  240 beta   8.0 C   136.0780 fF [136.08 402.85] Cblue 179.52 vol 0.3430 Q      18.57 lam 0.0413 |dC| 2.34 3.0s
+it  241 beta   8.0 C   127.5712 fF [140.29 127.65] Cblue nan vol 0.3432 Q        nan lam 0.0278 |dC| 3.94e+03 2.1s
+it  242 beta   8.0 C   137.0361 fF [137.04 413.75] Cblue nan vol 0.3433 Q        nan lam 0.0334 |dC| 2.28 2.1s
+it  243 beta   8.0 C   141.3631 fF [141.36 168.57] Cblue nan vol 0.3434 Q        nan lam 0.0313 |dC| 1.54 2.1s
+it  244 beta   8.0 C   144.7637 fF [144.76 335.39] Cblue nan vol 0.3438 Q        nan lam 0.047 |dC| 1.71 2.1s
+it  245 beta   8.0 C  -208.1178 fF [ 148.14 -208.12] Cblue nan vol 0.3438 Q        nan lam 0.0487 |dC| 4.89e+03 2.1s
+it  246 beta   8.0 C   142.4892 fF [142.49 380.36] Cblue nan vol 0.3408 Q        nan lam 0.0831 |dC| 1.74 2.1s
+it  247 beta   8.0 C    65.3079 fF [146.63  65.31] Cblue nan vol 0.3427 Q        nan lam 0.0257 |dC| 3.76e+03 2.1s
+it  248 beta   8.0 C   143.1314 fF [143.13 402.  ] Cblue nan vol 0.3431 Q        nan lam 0.0425 |dC| 1.75 2.1s
+it  249 beta   8.0 C   121.2268 fF [146.67 121.23] Cblue nan vol 0.3435 Q        nan lam 0.0245 |dC| 3.35e+03 2.1s
+it  250 beta   8.0 C   143.2247 fF [143.22 415.69] Cblue 184.04 vol 0.3438 Q      14.84 lam 0.0684 |dC| 1.76 3.0s
+it  251 beta   8.0 C   148.8929 fF [148.89 192.12] Cblue nan vol 0.3435 Q        nan lam 0.0527 |dC| 1.73 2.1s
+it  252 beta   8.0 C  -584.5395 fF [ 151.68 -584.54] Cblue nan vol 0.3441 Q        nan lam 0.035 |dC| 6.97e+03 2.1s
+it  253 beta   8.0 C   146.9743 fF [146.97 328.39] Cblue nan vol 0.3414 Q        nan lam 0.0707 |dC| 1.68 2.1s
+it  254 beta   8.0 C  -138.0637 fF [ 151.74 -138.06] Cblue nan vol 0.3430 Q        nan lam 0.0756 |dC| 5.14e+03 2.1s
+it  255 beta   8.0 C   148.2966 fF [148.3  366.88] Cblue nan vol 0.3429 Q        nan lam 0.0526 |dC| 1.67 2.1s
+it  256 beta   8.0 C   -24.5883 fF [151.41 -24.59] Cblue nan vol 0.3438 Q        nan lam 0.0416 |dC| 4.43e+03 2.1s
+it  257 beta   8.0 C   147.9803 fF [147.98 388.34] Cblue nan vol 0.3438 Q        nan lam 0.0489 |dC| 1.65 2.1s
+it  258 beta   8.0 C    63.6852 fF [151.87  63.69] Cblue nan vol 0.3440 Q        nan lam 0.0615 |dC| 3.78e+03 2.1s
+it  259 beta   8.0 C   148.5628 fF [148.56 407.28] Cblue nan vol 0.3443 Q        nan lam 0.0762 |dC| 1.66 2.8s
+it  260 beta   8.0 C   149.0646 fF [151.68 151.1 ] Cblue 191.84 vol 0.3446 Q      11.39 lam 0.0233 |dC| 1.68e+03 3.8s
+it  261 beta   8.0 C   150.6035 fF [150.6  421.52] Cblue nan vol 0.3453 Q        nan lam 0.0734 |dC| 3.31 4.4s
+it  262 beta   8.0 C   153.8228 fF [153.82 214.39] Cblue nan vol 0.3448 Q        nan lam 0.0672 |dC| 2.28 3.1s
+it  263 beta   8.0 C  -503.0340 fF [ 156.38 -503.03] Cblue nan vol 0.3453 Q        nan lam 0.0522 |dC| 6.66e+03 4.0s
+it  264 beta   8.0 C   152.0536 fF [152.05 346.74] Cblue nan vol 0.3428 Q        nan lam 0.0883 |dC| 2.8 6.0s
+it  265 beta   8.0 C   -57.5383 fF [155.6  -57.54] Cblue nan vol 0.3439 Q        nan lam 0.0719 |dC| 4.53e+03 2.9s
+it  266 beta   8.0 C   152.7304 fF [152.73 384.65] Cblue nan vol 0.3441 Q        nan lam 0.0629 |dC| 2.58 2.6s
+it  267 beta   8.0 C    54.6301 fF [155.71  54.63] Cblue nan vol 0.3447 Q        nan lam 0.0449 |dC| 3.75e+03 2.5s
+it  268 beta   8.0 C   152.8047 fF [152.8  403.12] Cblue nan vol 0.3444 Q        nan lam 0.0544 |dC| 2.48 2.6s
+it  269 beta   8.0 C   136.0573 fF [155.55 136.07] Cblue nan vol 0.3445 Q        nan lam 0.0599 |dC| 3.08e+03 2.5s
+it  270 beta   8.0 C   152.8193 fF [152.82 421.85] Cblue 186.70 vol 0.3444 Q      12.42 lam 0.0711 |dC| 2.34 3.9s
+it  271 beta   8.0 C   155.8463 fF [155.85 210.24] Cblue nan vol 0.3449 Q        nan lam 0.0335 |dC| 1.04 2.4s
+it  272 beta   8.0 C  -548.7423 fF [ 157.14 -548.74] Cblue nan vol 0.3451 Q        nan lam 0.029 |dC| 6.47e+03 2.8s
+it  273 beta   8.0 C   154.0410 fF [154.04 342.73] Cblue nan vol 0.3426 Q        nan lam 0.0898 |dC| 1.4 2.4s
+it  274 beta   8.0 C   -59.8298 fF [156.79 -59.83] Cblue nan vol 0.3443 Q        nan lam 0.0557 |dC| 4.3e+03 2.7s
+it  275 beta   8.0 C   154.3826 fF [154.38 386.06] Cblue nan vol 0.3444 Q        nan lam 0.0537 |dC| 1.35 2.9s
+it  276 beta   8.0 C    61.5304 fF [156.74  61.53] Cblue nan vol 0.3449 Q        nan lam 0.0384 |dC| 3.47e+03 2.5s
+it  277 beta   8.0 C   154.4042 fF [154.4  408.75] Cblue nan vol 0.3450 Q        nan lam 0.0679 |dC| 1.29 2.6s
+it  278 beta   8.0 C   156.2032 fF [156.82 162.13] Cblue nan vol 0.3454 Q        nan lam 0.0193 |dC| 454 2.5s
+it  279 beta   8.0 C   155.9765 fF [155.98 427.96] Cblue nan vol 0.3462 Q        nan lam 0.0806 |dC| 1.18 2.6s
+it  280 beta  16.0 C  -384.5387 fF [ 142.29 -384.54] Cblue 180.13 vol 0.3391 Q      29.47 lam 0.08 |dC| 1.81e+04 3.8s
+it  281 beta  16.0 C   140.4096 fF [140.41 455.92] Cblue nan vol 0.3397 Q        nan lam 0.0327 |dC| 3.94 2.8s
+it  282 beta  16.0 C  -258.9100 fF [ 150.67 -258.91] Cblue nan vol 0.3408 Q        nan lam 0.00754 |dC| 1.66e+04 2.5s
+it  283 beta  16.0 C   146.5179 fF [146.52 462.79] Cblue nan vol 0.3414 Q        nan lam 0.0271 |dC| 3.5 3.0s
+it  284 beta  16.0 C  -150.3202 fF [ 154.54 -150.32] Cblue nan vol 0.3404 Q        nan lam 0.00762 |dC| 1.49e+04 2.7s
+it  285 beta  16.0 C   151.9631 fF [151.96 468.55] Cblue nan vol 0.3421 Q        nan lam 0.0228 |dC| 3.83 3.1s
+it  286 beta  16.0 C   -46.1720 fF [150.2  -46.17] Cblue nan vol 0.3419 Q        nan lam 0.00188 |dC| 1.31e+04 3.1s
+it  287 beta  16.0 C   149.2778 fF [149.28 472.44] Cblue nan vol 0.3431 Q        nan lam 0.0304 |dC| 3.75 3.1s
+it  288 beta  16.0 C    49.1013 fF [148.59  49.1 ] Cblue nan vol 0.3420 Q        nan lam 0.000817 |dC| 1.12e+04 3.0s
+it  289 beta  16.0 C   146.8887 fF [146.89 475.8 ] Cblue nan vol 0.3435 Q        nan lam 0.0953 |dC| 41 2.4s
+it  290 beta  16.0 C   152.6811 fF [152.68 212.03] Cblue 182.55 vol 0.3415 Q      26.98 lam 0.0499 |dC| 2.17 3.9s
+it  291 beta  16.0 C -1502.7437 fF [  158.89 -1502.74] Cblue nan vol 0.3424 Q        nan lam 0 |dC| 1.72e+04 3.0s
+it  292 beta  16.0 C   155.7754 fF [155.78 424.8 ] Cblue nan vol 0.3378 Q        nan lam 0.0458 |dC| 2.16 3.1s
+it  293 beta  16.0 C  -579.0136 fF [ 157.95 -579.01] Cblue nan vol 0.3395 Q        nan lam 0.00576 |dC| 1.94e+04 3.1s
+it  294 beta  16.0 C   155.6408 fF [155.64 451.49] Cblue nan vol 0.3409 Q        nan lam 0.0162 |dC| 2.12 2.8s
+it  295 beta  16.0 C  -389.0073 fF [ 155.72 -389.01] Cblue nan vol 0.3421 Q        nan lam 0 |dC| 1.77e+04 2.1s
+it  296 beta  16.0 C   157.3267 fF [157.33 460.7 ] Cblue nan vol 0.3429 Q        nan lam 0.0139 |dC| 1.99 2.1s
+it  297 beta  16.0 C  -225.7641 fF [ 153.08 -225.76] Cblue nan vol 0.3430 Q        nan lam 0 |dC| 1.55e+04 2.1s
+it  298 beta  16.0 C   152.8252 fF [152.83 467.66] Cblue nan vol 0.3437 Q        nan lam 0.0521 |dC| 1.88 2.0s
+it  299 beta  16.0 C    -1.0804 fF [159.9   -1.08] Cblue nan vol 0.3426 Q        nan lam 0.00527 |dC| 1.17e+04 2.1s
+it  300 beta  16.0 C   157.4756 fF [157.48 474.78] Cblue 179.85 vol 0.3441 Q      29.72 lam 0.0142 |dC| 1.78 2.9s
+it  301 beta  16.0 C    85.1573 fF [153.82  85.16] Cblue nan vol 0.3440 Q        nan lam 0 |dC| 9.86e+03 2.1s
+it  302 beta  16.0 C   155.6818 fF [155.68 477.09] Cblue nan vol 0.3443 Q        nan lam 0.0442 |dC| 1.62 2.1s
+it  303 beta  16.0 C   159.7547 fF [159.75 194.62] Cblue nan vol 0.3440 Q        nan lam 0.00584 |dC| 2.16 2.1s
+it  304 beta  16.0 C  -473.2874 fF [ 155.47 -473.29] Cblue nan vol 0.3446 Q        nan lam 0 |dC| 1.41e+04 2.1s
+it  305 beta  16.0 C   155.5406 fF [155.54 464.87] Cblue nan vol 0.3440 Q        nan lam 0.0717 |dC| 2.02 2.1s
+it  306 beta  16.0 C   -37.2981 fF [161.04 -37.3 ] Cblue nan vol 0.3437 Q        nan lam 0.0136 |dC| 1.04e+04 2.1s
+it  307 beta  16.0 C   158.6455 fF [158.65 473.68] Cblue nan vol 0.3445 Q        nan lam 0.0185 |dC| 1.83 1.9s
+it  308 beta  16.0 C    78.8901 fF [154.9   78.89] Cblue nan vol 0.3447 Q        nan lam 0 |dC| 8.57e+03 1.5s
+it  309 beta  16.0 C   155.8572 fF [155.86 477.01] Cblue nan vol 0.3443 Q        nan lam 0.0448 |dC| 1.93 1.6s
+it  310 beta  16.0 C   160.9846 fF [160.98 215.79] Cblue 184.67 vol 0.3444 Q      23.59 lam 0 |dC| 1.47 2.2s
+it  311 beta  16.0 C -1505.7345 fF [  158.62 -1505.73] Cblue nan vol 0.3448 Q        nan lam 0 |dC| 1.37e+04 1.6s
+it  312 beta  16.0 C   156.4883 fF [156.49 430.48] Cblue nan vol 0.3407 Q        nan lam 0.0611 |dC| 2.12 1.5s
+it  313 beta  16.0 C  -348.5568 fF [ 161.29 -348.56] Cblue nan vol 0.3426 Q        nan lam 0.0107 |dC| 1.26e+04 1.6s
+it  314 beta  16.0 C   158.7550 fF [158.75 461.02] Cblue nan vol 0.3436 Q        nan lam 0 |dC| 1.68 1.6s
+it  315 beta  16.0 C  -212.3142 fF [ 155.26 -212.31] Cblue nan vol 0.3444 Q        nan lam 0 |dC| 1.1e+04 1.5s
+it  316 beta  16.0 C   157.5798 fF [157.58 468.01] Cblue nan vol 0.3442 Q        nan lam 0.0271 |dC| 1.56 1.5s
+it  317 beta  16.0 C    25.7244 fF [161.59  25.72] Cblue nan vol 0.3447 Q        nan lam 0 |dC| 7.77e+03 1.5s
+it  318 beta  16.0 C   158.8794 fF [158.88 475.62] Cblue nan vol 0.3458 Q        nan lam 0.0145 |dC| 1.52 1.5s
+it  319 beta  16.0 C   153.4693 fF [155.8  155.76] Cblue nan vol 0.3450 Q        nan lam 0.0021 |dC| 2.84e+03 1.6s
+it  320 beta  16.0 C   160.5675 fF [160.57 479.17] Cblue 180.41 vol 0.3458 Q      28.03 lam 0.0226 |dC| 1.97 2.3s
+it  321 beta  16.0 C   158.7648 fF [158.76 281.01] Cblue nan vol 0.3448 Q        nan lam 0.0219 |dC| 1.23 1.6s
+it  322 beta  16.0 C -1005.5099 fF [  162.7  -1005.51] Cblue nan vol 0.3459 Q        nan lam 0 |dC| 1.23e+04 1.5s
+it  323 beta  16.0 C   160.9062 fF [160.91 458.24] Cblue nan vol 0.3427 Q        nan lam 0.0241 |dC| 2.71 1.5s
+it  324 beta  16.0 C  -134.4969 fF [ 160.84 -134.5 ] Cblue nan vol 0.3433 Q        nan lam 0.0133 |dC| 9.36e+03 1.5s
+it  325 beta  16.0 C   157.9013 fF [157.9  470.58] Cblue nan vol 0.3444 Q        nan lam 0.0295 |dC| 1.36 1.6s
+it  326 beta  16.0 C    71.4473 fF [162.96  71.45] Cblue nan vol 0.3449 Q        nan lam 0 |dC| 7.43e+03 1.6s
+it  327 beta  16.0 C   161.7071 fF [161.71 476.74] Cblue nan vol 0.3451 Q        nan lam 0.0162 |dC| 1.41 1.6s
+it  328 beta  16.0 C   160.7045 fF [160.71 190.13] Cblue nan vol 0.3444 Q        nan lam 0.00277 |dC| 1.18 1.5s
+it  329 beta  16.0 C   163.3480 fF [163.35 441.21] Cblue nan vol 0.3459 Q        nan lam 0.002 |dC| 1.35 1.5s
+it  330 beta  16.0 C  -303.4163 fF [ 161.26 -303.42] Cblue 197.90 vol 0.3458 Q      11.36 lam 0 |dC| 6.3e+03 2.2s
+it  331 beta  16.0 C   161.4489 fF [161.45 476.71] Cblue nan vol 0.3444 Q        nan lam 0.0415 |dC| 0.83 1.6s
+it  332 beta  16.0 C   162.6735 fF [162.67 252.36] Cblue nan vol 0.3454 Q        nan lam 0 |dC| 0.752 1.5s
+it  333 beta  16.0 C -1061.7932 fF [  158.93 -1061.79] Cblue nan vol 0.3449 Q        nan lam 0 |dC| 9.83e+03 1.5s
+it  334 beta  16.0 C   158.7893 fF [158.79 458.95] Cblue nan vol 0.3422 Q        nan lam 0.0555 |dC| 3.29 1.5s
+it  335 beta  16.0 C   -20.3056 fF [164.29 -20.31] Cblue nan vol 0.3436 Q        nan lam 0.0292 |dC| 5.18e+03 1.5s
+it  336 beta  16.0 C   162.9771 fF [162.98 475.34] Cblue nan vol 0.3442 Q        nan lam 0.00506 |dC| 1.98 1.5s
+it  337 beta  16.0 C   131.6640 fF [161.09 131.66] Cblue nan vol 0.3446 Q        nan lam 0 |dC| 3.98e+03 1.5s
+it  338 beta  16.0 C   160.4655 fF [160.47 479.56] Cblue nan vol 0.3450 Q        nan lam 0.031 |dC| 0.698 1.5s
+it  339 beta  16.0 C   163.9927 fF [163.99 300.41] Cblue nan vol 0.3457 Q        nan lam 0 |dC| 0.945 1.5s
+it  340 beta  32.0 C -2373.2558 fF [  164.26 -2373.26] Cblue 184.28 vol 0.3410 Q      25.16 lam 0 |dC| 3.91e+03 2.2s
+it  341 beta  32.0 C   162.6006 fF [162.6  480.08] Cblue nan vol 0.3380 Q        nan lam 0.0334 |dC| 4.22 1.5s
+it  342 beta  32.0 C -1139.0527 fF [  162.48 -1139.05] Cblue nan vol 0.3395 Q        nan lam 0 |dC| 2.32e+04 1.5s
+it  343 beta  32.0 C   161.3600 fF [161.36 485.37] Cblue nan vol 0.3402 Q        nan lam 0.000445 |dC| 4.91 1.5s
+it  344 beta  32.0 C  -668.5299 fF [ 156.37 -668.53] Cblue nan vol 0.3408 Q        nan lam 0 |dC| 2.41e+04 1.6s
+it  345 beta  32.0 C   160.9554 fF [160.96 485.7 ] Cblue nan vol 0.3410 Q        nan lam 0.0268 |dC| 8.62 1.6s
+it  346 beta  32.0 C  -431.2102 fF [ 144.33 -431.21] Cblue nan vol 0.3401 Q        nan lam 0 |dC| 2.1e+04 1.5s
+it  347 beta  32.0 C   146.1076 fF [146.11 485.75] Cblue nan vol 0.3405 Q        nan lam 0.00932 |dC| 97.7 1.5s
+it  348 beta  32.0 C  -251.1761 fF [ 150.44 -251.18] Cblue nan vol 0.3406 Q        nan lam 0 |dC| 1.81e+04 1.5s
+it  349 beta  32.0 C   149.5455 fF [149.55 485.96] Cblue nan vol 0.3407 Q        nan lam 0.0285 |dC| 163 1.5s
+it  350 beta  32.0 C    92.4332 fF [147.51  92.43] Cblue 179.12 vol 0.3397 Q      70.98 lam 0 |dC| 1.08e+04 2.2s
+it  351 beta  32.0 C   152.3364 fF [152.34 486.01] Cblue nan vol 0.3397 Q        nan lam 0 |dC| 30 1.6s
+it  352 beta  32.0 C    92.8575 fF [166.54  92.86] Cblue nan vol 0.3411 Q        nan lam 0 |dC| 1.05e+04 1.5s
+it  353 beta  32.0 C   164.1087 fF [164.11 486.01] Cblue nan vol 0.3411 Q        nan lam 0 |dC| 3.79 1.5s
+it  354 beta  32.0 C   151.7186 fF [151.73 171.88] Cblue nan vol 0.3410 Q        nan lam 0.0117 |dC| 43.8 1.5s
+it  355 beta  32.0 C   165.4678 fF [165.47 486.03] Cblue nan vol 0.3408 Q        nan lam 0.0041 |dC| 2.68 1.5s
+it  356 beta  32.0 C   155.5431 fF [155.54 206.28] Cblue nan vol 0.3407 Q        nan lam 0 |dC| 10.8 1.5s
+it  357 beta  32.0 C -1376.2050 fF [  166.77 -1376.21] Cblue nan vol 0.3416 Q        nan lam 0 |dC| 3.25e+04 1.5s
+it  358 beta  32.0 C   164.0529 fF [164.05 485.41] Cblue nan vol 0.3387 Q        nan lam 0.0273 |dC| 5.29 1.5s
+it  359 beta  32.0 C  -540.7118 fF [ 165.44 -540.71] Cblue nan vol 0.3389 Q        nan lam 0 |dC| 2.99e+04 1.6s
+it  360 beta  32.0 C   165.6874 fF [165.69 485.66] Cblue 176.11 vol 0.3392 Q      82.83 lam 0.00668 |dC| 2.1 2.2s
+it  361 beta  32.0 C  -310.5689 fF [ 150.   -310.57] Cblue nan vol 0.3405 Q        nan lam 0 |dC| 2.59e+04 1.5s
+it  362 beta  32.0 C   151.2929 fF [151.29 485.91] Cblue nan vol 0.3403 Q        nan lam 0.0128 |dC| 67.6 1.5s
+it  363 beta  32.0 C  -126.2018 fF [ 166.39 -126.2 ] Cblue nan vol 0.3402 Q        nan lam 0 |dC| 2.17e+04 1.5s
+it  364 beta  32.0 C   165.3353 fF [165.34 485.98] Cblue nan vol 0.3410 Q        nan lam 0.00335 |dC| 4.32 1.5s
+it  365 beta  32.0 C     0.9659 fF [157.68   0.97] Cblue nan vol 0.3411 Q        nan lam 0 |dC| 1.79e+04 1.5s
+it  366 beta  32.0 C   160.2840 fF [160.28 486.01] Cblue nan vol 0.3413 Q        nan lam 0.049 |dC| 19.5 1.5s
+it  367 beta  32.0 C   143.8712 fF [143.87 185.57] Cblue nan vol 0.3403 Q        nan lam 0 |dC| 79.1 1.5s
+it  368 beta  32.0 C   -57.7883 fF [163.63 -57.79] Cblue nan vol 0.3414 Q        nan lam 0 |dC| 1.15e+04 1.5s
+it  369 beta  32.0 C   164.1048 fF [164.1  486.02] Cblue nan vol 0.3409 Q        nan lam 0.0246 |dC| 19.3 1.5s
+it  370 beta  32.0 C   157.0622 fF [157.06 301.19] Cblue 180.66 vol 0.3403 Q      39.24 lam 0.00138 |dC| 3.64 2.3s
+it  371 beta  32.0 C -1977.5577 fF [  165.72 -1977.56] Cblue nan vol 0.3413 Q        nan lam 0 |dC| 1.93e+04 1.5s
+it  372 beta  32.0 C   161.0036 fF [161.   484.65] Cblue nan vol 0.3380 Q        nan lam 0.0385 |dC| 21.5 1.5s
+it  373 beta  32.0 C  -409.5203 fF [ 111.42 -409.52] Cblue nan vol 0.3388 Q        nan lam 0 |dC| 2.66e+04 1.5s
+it  374 beta  32.0 C   112.9185 fF [112.92 485.85] Cblue nan vol 0.3397 Q        nan lam 0.00881 |dC| 850 1.5s
+it  375 beta  32.0 C   -48.7148 fF [144.34 -48.71] Cblue nan vol 0.3399 Q        nan lam 0 |dC| 1.82e+04 1.5s
+it  376 beta  32.0 C   155.4906 fF [155.49 485.94] Cblue nan vol 0.3398 Q        nan lam 0.0188 |dC| 13 1.5s
+it  377 beta  32.0 C   163.9869 fF [163.99 240.48] Cblue nan vol 0.3404 Q        nan lam 0 |dC| 6.71 1.5s
+it  378 beta  32.0 C -1634.6807 fF [  157.94 -1634.68] Cblue nan vol 0.3399 Q        nan lam 0 |dC| 2.89e+04 1.6s
+it  379 beta  32.0 C   161.2410 fF [161.24 484.82] Cblue nan vol 0.3374 Q        nan lam 0.0245 |dC| 14.3 1.5s
+it  380 beta  32.0 C -1031.9437 fF [  112.46 -1031.94] Cblue 180.70 vol 0.3387 Q      45.44 lam 0 |dC| 3.5e+04 2.2s
+it  381 beta  32.0 C    85.4305 fF [ 85.43 485.24] Cblue nan vol 0.3373 Q        nan lam 0.0342 |dC| 77.5 1.5s
+it  382 beta  32.0 C   140.9243 fF [140.92 207.35] Cblue nan vol 0.3388 Q        nan lam 0 |dC| 12.3 1.5s
+it  383 beta  32.0 C -2379.3729 fF [  161.04 -2379.37] Cblue nan vol 0.3387 Q        nan lam 0 |dC| 4.86e+03 1.5s
+it  384 beta  32.0 C   164.0055 fF [164.01 477.76] Cblue nan vol 0.3339 Q        nan lam 0.0146 |dC| 3.21 1.6s
+it  385 beta  32.0 C -1543.2255 fF [  148.11 -1543.23] Cblue nan vol 0.3360 Q        nan lam 0 |dC| 2.97e+04 1.5s
+it  386 beta  32.0 C   134.7671 fF [134.77 484.24] Cblue nan vol 0.3350 Q        nan lam 0.00304 |dC| 462 1.6s
+it  387 beta  32.0 C -1600.9337 fF [  161.58 -1600.93] Cblue nan vol 0.3370 Q        nan lam 0 |dC| 2.89e+04 1.6s
+it  388 beta  32.0 C   161.2025 fF [161.2  484.61] Cblue nan vol 0.3348 Q        nan lam 0 |dC| 27.4 1.5s
+it  389 beta  32.0 C -1251.2875 fF [  152.08 -1251.29] Cblue nan vol 0.3358 Q        nan lam 0 |dC| 3.35e+04 1.5s
+it  390 beta  32.0 C   158.4400 fF [158.44 485.18] Cblue 175.21 vol 0.3358 Q      107.2 lam 0.00887 |dC| 15.6 2.2s
+it  391 beta  32.0 C -1018.5505 fF [  143.36 -1018.55] Cblue nan vol 0.3369 Q        nan lam 0 |dC| 3.43e+04 1.6s
+it  392 beta  32.0 C   146.9965 fF [147.   485.85] Cblue nan vol 0.3362 Q        nan lam 0 |dC| 82.9 1.5s
+it  393 beta  32.0 C  -824.8184 fF [ 163.82 -824.82] Cblue nan vol 0.3367 Q        nan lam 0 |dC| 3.38e+04 1.5s
+it  394 beta  32.0 C   161.5255 fF [161.53 486.61] Cblue nan vol 0.3367 Q        nan lam 0 |dC| 3.55 1.5s
+it  395 beta  32.0 C  -635.1003 fF [ 142.26 -635.1 ] Cblue nan vol 0.3379 Q        nan lam 0 |dC| 3.2e+04 1.5s
+it  396 beta  32.0 C   152.2215 fF [152.22 486.38] Cblue nan vol 0.3378 Q        nan lam 0 |dC| 16.6 1.5s
+it  397 beta  32.0 C  -499.6224 fF [ 163.95 -499.62] Cblue nan vol 0.3384 Q        nan lam 0 |dC| 3.04e+04 1.5s
+it  398 beta  32.0 C   162.1095 fF [162.11 487.91] Cblue nan vol 0.3389 Q        nan lam 0 |dC| 3.11 1.5s
+it  399 beta  32.0 C  -346.4903 fF [ 144.61 -346.49] Cblue 180.36 vol 0.3396 Q       40.6 lam 0 |dC| 2.75e+04 2.2s

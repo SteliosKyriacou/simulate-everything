@@ -1,0 +1,5 @@
+# Measured self-diffusion of liquid argon. Values as stated in each paper's abstract, retrieved from the
+# Crossref API (https://api.crossref.org/works/<doi>) on 2026-12-01; the abstract sentence is quoted verbatim.
+T_K,pressure,D_cm2_per_s,D_uncertainty_cm2_per_s,method,reference,doi,abstract
+84.31,658 mmHg,2.07e-05,6e-07,capillary,"Corbett & Wang, J. Chem. Phys. 25, 422 (1956)",10.1063/1.1742938,The self-diffusion coefficient of liquid argon was measured by the capillary technique. The average value of D at 84.31∓0.13°K and 658∓12 mm of Hg is (2.07∓0.06)×10—5 cm2/sec.
+84.56,about 70 cmHg,1.53e-05,3e-07,capillary,"Cini-Castagnoli & Ricci, J. Chem. Phys. 32, 19 (1960)",10.1063/1.1700899,The self-diffusion coefficient of liquid argon has been measured by the capillary technique at 84.56±0.04 °K and at about 70 cm Hg. The average value of D(A37—A40) is (1.53±0.03) 10−5 cm2/sec.

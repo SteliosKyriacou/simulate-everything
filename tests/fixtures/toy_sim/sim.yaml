@@ -1,0 +1,8 @@
+name: toy-cubic
+description: Scalar steady 'solver' u^3 + u = p (Newton), output J = u^2, adjoint gradient dJ/dp.
+domain: test
+tags: [test, toy, adjoint]
+outputs: [J]
+params: [p]
+gradient_method: discrete adjoint (scalar)
+validation_waiver: synthetic test problem (no physical system to measure)

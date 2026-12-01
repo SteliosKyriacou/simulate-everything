@@ -1,0 +1,143 @@
+{
+ "euler2d": {
+  "description": "Steady 2-D incompressible Euler flow (artificial compressibility, cell-centred FV, JST dissipation, vortex-corrected far field) around a hydrofoil whose upper/lower surfaces are degree-6 B\u00e9zier curves; pseudo-transient Newton with an exact coloured Jacobian; exact discrete-adjoint gradients of CL, CD, CM w.r.t. the B\u00e9zier control-point ordinates and the angle of attack.",
+  "domain": "cfd",
+  "gradient_method": "exact discrete adjoint (sparse LU of the transposed Newton Jacobian)",
+  "name": "euler2d",
+  "outputs": [
+   "CL",
+   "CD",
+   "CM",
+   "Gamma"
+  ],
+  "params": [
+   "y_upper",
+   "y_lower",
+   "alpha_deg"
+  ],
+  "path": "examples/euler2d",
+  "tags": [
+   "cfd",
+   "euler",
+   "incompressible",
+   "airfoil",
+   "hydrofoil",
+   "bezier",
+   "adjoint",
+   "discrete-adjoint",
+   "newton",
+   "finite-volume",
+   "o-grid",
+   "shape-optimization"
+  ],
+  "updated": "2026-12-01 10:19",
+  "verification": {
+   "date": "2026-12-01 10:19",
+   "n_theorems": 0,
+   "ok": true,
+   "validation": true
+  }
+ },
+ "fdtd": {
+  "description": "General full-wave 3-D Maxwell solver: Yee FDTD in PyTorch float64 (GPU or CPU) with conductors (Crank-Nicolson conduction term), dielectrics, non-cubic cells (finite-integration form), PEC walls and zero-thickness PEC sheets, lumped ports, convolutional PML (CPML), on-the-fly DFT and exact z-domain network extraction. Validated on the Sheen et al. (1990) measured microstrip low-pass filter. Showcase application (the simulate contract below): topology optimisation of a two-port capacitor at 5 GHz, where every cell of a 2 x 2 x 0.5 mm design box is air or copper; outputs C = Im(-Y21)/w, G, Q, C11, C22; gradients w.r.t. every cell density by the exact discrete adjoint (reverse mode through the checkpointed time loop) or the frequency-domain reciprocity adjoint.",
+  "domain": "electromagnetics",
+  "gradient_method": "exact discrete adjoint (reverse-mode through the checkpointed FDTD time loop); optional reciprocity adjoint",
+  "name": "fdtd",
+  "outputs": [
+   "C_fF",
+   "G_uS",
+   "Q",
+   "C11_fF",
+   "C22_fF"
+  ],
+  "params": [
+   "rho"
+  ],
+  "path": "examples/fdtd",
+  "tags": [
+   "electromagnetics",
+   "maxwell",
+   "fdtd",
+   "yee",
+   "full-wave",
+   "cpml",
+   "pml",
+   "microstrip",
+   "s-parameters",
+   "dielectric",
+   "finite-integration",
+   "capacitor",
+   "rf",
+   "lumped-port",
+   "topology-optimization",
+   "density",
+   "mma",
+   "robust",
+   "adjoint",
+   "discrete-adjoint",
+   "continuous-adjoint",
+   "reciprocity",
+   "gpu",
+   "3d"
+  ],
+  "updated": "2026-12-01 09:41",
+  "verification": {
+   "date": "2026-12-01 09:34",
+   "difftest": true,
+   "gradients": true,
+   "lean": true,
+   "n_theorems": 59,
+   "ok": false,
+   "proof_doc": true,
+   "tests": true,
+   "validation": false
+  }
+ },
+ "md-lj": {
+  "description": "Classical molecular dynamics of a Lennard-Jones fluid (liquid argon), PyTorch float64: periodic cubic box, minimum image, truncated-and-shifted (or C\u00b2 switched) cutoff, cell-built Verlet neighbour list, velocity Verlet (NVE) and BAOAB Langevin (NVT). Outputs: energy, temperature, virial pressure with tail corrections, g(r), S(Q), mean-square displacement and self-diffusion. Gradients w.r.t. the force-field parameters (epsilon, sigma) by the exact discrete adjoint of the Verlet trajectory (finite horizon) and by the equilibrium fluctuation formula (ensemble averages). Validated against neutron-scattering S(Q) of liquid argon at 85 K, measured self-diffusion, the NIST argon reference EOS and NIST LJ benchmark simulations.",
+  "domain": "molecular-dynamics",
+  "gradient_method": "exact discrete adjoint of the velocity-Verlet trajectory (reverse sweep with checkpointing) for trajectory observables; equilibrium fluctuation formula for canonical ensemble averages",
+  "name": "md-lj",
+  "outputs": [
+   "U_avg",
+   "P_avg",
+   "msd_final",
+   "E_conf",
+   "P_MPa"
+  ],
+  "params": [
+   "eps_K",
+   "sigma_A"
+  ],
+  "path": "examples/md",
+  "tags": [
+   "molecular-dynamics",
+   "md",
+   "lennard-jones",
+   "argon",
+   "liquid",
+   "velocity-verlet",
+   "langevin",
+   "neighbour-list",
+   "radial-distribution-function",
+   "structure-factor",
+   "diffusion",
+   "virial",
+   "pressure",
+   "adjoint",
+   "discrete-adjoint",
+   "unsteady-adjoint",
+   "fluctuation-formula",
+   "force-field-fitting",
+   "chaos",
+   "lyapunov"
+  ],
+  "updated": "2026-12-01 10:19",
+  "verification": {
+   "date": "2026-12-01 10:19",
+   "n_theorems": 0,
+   "ok": true,
+   "validation": true
+  }
+ }
+}

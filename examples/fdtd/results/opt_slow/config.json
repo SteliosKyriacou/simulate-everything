@@ -1,0 +1,41 @@
+{
+ "args": {
+  "iters": 400,
+  "vfrac": 0.35,
+  "grad": "recip",
+  "seed": 0,
+  "out": "results/opt_slow",
+  "nsteps": 4000,
+  "rmin": 3.0,
+  "sigma_floor": 0.0001,
+  "move": 0.2,
+  "beta": "0:1,100:2,160:4,220:8,280:16,340:32",
+  "scale": 100.0,
+  "small": false,
+  "robust": "0.7,0.3",
+  "ks": 30.0
+ },
+ "cfg": {
+  "nxd": 40,
+  "nyd": 40,
+  "nzd": 10,
+  "mx": 5,
+  "my": 5,
+  "zb": 4,
+  "mt": 5,
+  "h": 5e-05,
+  "f0": 5000000000.0,
+  "nsteps": 4000,
+  "tau_ps": 15.0,
+  "sigma_metal": 58000000.0,
+  "sigma_void": 0.0,
+  "interp": "log",
+  "sigma_floor": 0.0001,
+  "p": 3.0,
+  "rmin": 3.0,
+  "beta": 1.0,
+  "eta": 0.5,
+  "checkpoint": 200,
+  "R": 50.0
+ }
+}

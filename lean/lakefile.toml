@@ -1,0 +1,16 @@
+name = "simulate"
+version = "0.1.0"
+defaultTargets = ["Simulate", "SimulateLib"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "master"
+
+# Core theorems (adjoint, conservation, Bézier, GCL, dissipation): `import Simulate`
+[[lean_lib]]
+name = "Simulate"
+
+# Proofs of verified solvers, added by `simulate promote`: `import SimulateLib.<Name>`
+[[lean_lib]]
+name = "SimulateLib"

@@ -1,0 +1,9 @@
+# NIST SRS (SRD 173), LJ fluid, NVE MD, velocity Verlet dt=0.005, N=500, rc=3 sigma truncated + standard LRC
+# parsed from nist_srs_lj_md.htm (https://mmlapps.nist.gov/srs/LJ_PURE/md.htm); (n) = standard uncertainty in last digit
+T_star,rho_star,U_star,p_star,D_star
+0.851(1),0.776,-5.517(1),0.030(6),0.061
+0.853(1),0.780,-5.533(1),0.072(5),0.063
+0.852(1),0.820,-5.803(1),0.573(5),0.048
+0.851(1),0.840,-5.909(1),0.910(6),0.042
+0.849(1),0.860,-6.027(1),1.282(5),0.035
+0.851(1),0.900,-6.234(1),2.544(6),0.027

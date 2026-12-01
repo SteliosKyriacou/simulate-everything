@@ -1,0 +1,21 @@
+name: fdtd
+description: >-
+  General full-wave 3-D Maxwell solver: Yee FDTD in PyTorch float64 (GPU or CPU) with conductors (Crank-Nicolson
+  conduction term), dielectrics, non-cubic cells (finite-integration form), PEC walls and zero-thickness PEC
+  sheets, lumped ports, convolutional PML (CPML), on-the-fly DFT and exact z-domain network extraction.
+  Validated on the Sheen et al. (1990) measured microstrip low-pass filter. Showcase application (the
+  simulate contract below): topology optimisation of a two-port capacitor at 5 GHz, where every cell of a
+  2 x 2 x 0.5 mm design box is air or copper; outputs C = Im(-Y21)/w, G, Q, C11, C22; gradients w.r.t. every
+  cell density by the exact discrete adjoint (reverse mode through the checkpointed time loop) or the
+  frequency-domain reciprocity adjoint.
+domain: electromagnetics
+tags: [electromagnetics, maxwell, fdtd, yee, full-wave, cpml, pml, microstrip, s-parameters, dielectric,
+       finite-integration, capacitor, rf, lumped-port, topology-optimization, density, mma, robust, adjoint,
+       discrete-adjoint, continuous-adjoint, reciprocity, gpu, 3d]
+outputs: [C_fF, G_uS, Q, C11_fF, C22_fF]
+params: [rho]
+gradient_method: exact discrete adjoint (reverse-mode through the checkpointed FDTD time loop); optional reciprocity adjoint
+check_outputs: [C_fF]
+check_wrt: [rho]
+difftest: python difftest.py
+validation: python validate.py

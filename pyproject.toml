@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulate-everything"
+version = "0.1.0"
+license = { text = "MIT" }
+description = "A harness that lets coding agents write simulation code for any problem, with Lean-checked proofs, verified gradients and validation against public experimental benchmarks."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Stelios Kyriacou" }]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "matplotlib>=3.5", "torch>=2.0", "pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+simulate = "simulate_everything.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["simulate_everything*"]
+
+[tool.setuptools.package-data]
+simulate_everything = ["templates/*", "templates/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running test (deselect with -m 'not slow')"]

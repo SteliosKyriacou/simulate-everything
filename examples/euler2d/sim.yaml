@@ -1,0 +1,14 @@
+name: euler2d
+description: >-
+  Steady 2-D incompressible Euler flow (artificial compressibility, cell-centred FV, JST dissipation,
+  vortex-corrected far field) around a hydrofoil whose upper/lower surfaces are degree-6 Bézier curves;
+  pseudo-transient Newton with an exact coloured Jacobian; exact discrete-adjoint gradients of CL, CD, CM
+  w.r.t. the Bézier control-point ordinates and the angle of attack.
+domain: cfd
+tags: [cfd, euler, incompressible, airfoil, hydrofoil, bezier, adjoint, discrete-adjoint, newton, finite-volume, o-grid, shape-optimization]
+outputs: [CL, CD, CM, Gamma]
+params: [y_upper, y_lower, alpha_deg]
+gradient_method: exact discrete adjoint (sparse LU of the transposed Newton Jacobian)
+check_outputs: [CL, CD]
+difftest: python difftest.py      # case producer (any language) for the Lean <-> solver differential test
+validation: python validate.py   # measured NACA 4412 data (data/SOURCES.md); reads cached runs in results/validation_runs.json

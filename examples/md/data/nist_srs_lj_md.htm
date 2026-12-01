@@ -1,0 +1,150 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html><head><title>LJ md</title>
+  
+  <link rel="stylesheet" type="text/css" href="styles.css"></head>
+<body>
+<a href="index.htm"> Lennard-Jones fluid simulation website</a>
+<h1>1. Molecular dynamics results</h1>
+NVE Molecular dynamics results at liquid-like densities along an
+isotherm of reduced temperature 0.85. Mean values and standard
+deviations of temperature, energy, pressure, and diffusion coefficient
+are reported.<br>
+<br>
+<table border="0">
+  <tbody>
+    <tr>
+      <td>
+      <table border="1">
+        <tbody>
+          <tr>
+            <td>METHOD:</td>
+            <td>NVE molecular dynamics</td>
+          </tr>
+          <tr>
+            <td>INTEGRATOR:</td>
+            <td>Velocity-Verlet</td>
+          </tr>
+          <tr>
+            <td>TIME STEP:</td>
+            <td>0.005 t*<br>
+            </td>
+          </tr>
+          <tr>
+            <td>N:</td>
+            <td>500</td>
+          </tr>
+          <tr>
+            <td>TRUNCATION:</td>
+            <td>3&#963; + standard long range corrections<span style="text-decoration: underline;"><br>
+            </span></td>
+          </tr>
+          <tr>
+            <td>EQUILIBRATION:</td>
+            <td colspan="4">&gt;50 t*<br>
+            </td>
+          </tr>
+          <tr>
+            <td>PRODUCTION:</td>
+            <td colspan="4">100 t*<br>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      </td>
+      <td rowspan="2">
+      <table id="Table1">
+        <tbody>
+          <tr>
+            <td><img style="width: 499px; height: 432px;" src="mdfigure_new.bmp" alt="plot of g(r) versus r" align="top"></td>
+          </tr>
+          <tr>
+            <td>The pair functions for the states with density 0.9
+(black), 0.84 (red), and 0.776 (green) are shown here. The pair
+functions for intermediate densities lie between these curves. </td>
+          </tr>
+        </tbody>
+      </table>
+      </td>
+    </tr>
+    <tr>
+      <td>
+      <table style="width: 340px; height: 186px;" border="1">
+        <tbody>
+          <tr>
+            <th style="font-weight: bold;">T*</th>
+            <th> &#961;*<sup></sup></th>
+            <th> U*</th>
+            <th> p*</th>
+            <th> D*</th>
+          </tr>
+          <tr>
+            <td class="num">0.851(1)</td>
+            <td class="num">0.776</td>
+            <td class="num">-5.517(1)</td>
+            <td class="num">0.030(6)</td>
+            <td class="num">0.061</td>
+          </tr>
+          <tr>
+            <td class="num">0.853(1)</td>
+            <td class="num">0.780</td>
+            <td class="num">-5.533(1)</td>
+            <td class="num">0.072(5)</td>
+            <td class="num">0.063</td>
+          </tr>
+          <tr>
+            <td class="num">0.852(1)</td>
+            <td class="num">0.820</td>
+            <td class="num">-5.803(1)</td>
+            <td class="num">0.573(5)</td>
+            <td class="num">0.048</td>
+          </tr>
+          <tr>
+            <td class="num">0.851(1)</td>
+            <td class="num">0.840</td>
+            <td class="num">-5.909(1)</td>
+            <td class="num">0.910(6)</td>
+            <td class="num">0.042</td>
+          </tr>
+          <tr>
+            <td class="num">0.849(1)</td>
+            <td class="num">0.860</td>
+            <td class="num">-6.027(1)</td>
+            <td class="num">1.282(5)</td>
+            <td class="num">0.035</td>
+          </tr>
+          <tr>
+            <td class="num">0.851(1)</td>
+            <td class="num">0.900</td>
+            <td class="num">-6.234(1)</td>
+            <td class="num">2.544(6)</td>
+            <td class="num">0.027</td>
+          </tr>
+        </tbody>
+      </table>
+      </td>
+    </tr>
+    <tr>
+    </tr>
+    <tr>
+      <td colspan="2"><span style="font-weight: bold;"><br>
+Remarks</span> <br>
+      <br>
+      <div style="text-align: justify;">
+The standard uncertainty in the last digit is in (..) and is obtained
+from block averages of length 2 to 4 time units. Uncertainties
+correspond to 67% confidence limits. An estimate of the self-diffusion
+coefficient is based on 10 independent realizations of the mean-square
+displacement as a function of time and is of order 1 or 2 in the last
+digit. Both the potential and force are truncated (no splines) at the
+above indicated value.&nbsp;<a href="index.htm%5C#LRC"></a>Standard long range corrections are included in the tabulated values of energy and
+pressure. The usual Lennard-Jones units are used where &#949; = 1, &#963; = 1, m
+= 1, and t*<sup>2</sup> = (m &#963;<sup>2</sup> / &#949; ) define the units of
+energy, mass and time, respectively. The reported pressure was
+calculated using the virial expression. <br>
+
+      </div>
+</td>
+    </tr>
+  </tbody>
+</table>
+</body></html>

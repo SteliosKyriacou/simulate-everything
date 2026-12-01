@@ -1,0 +1,25 @@
+# NACA Report 563 (Pinkerton 1936), Table II "Integrated and derived characteristics - N.A.C.A. 4412 airfoil", page 15.
+# Transcribed by hand from the scanned table (NTRS 19930091638).
+# alpha_geo: geometric angle (deg, from the mean tunnel-flow direction); cn, cc, cm_c4: midspan-section coefficients from
+# mechanically integrated pressure diagrams; cl = cn cos(alpha) - cc sin(alpha); alpha_i = 1.584 cl (deg, induced angle,
+# AR-6 wing); alpha0 = alpha_geo - alpha_i = effective 2-D angle of attack (deg).
+# Author-stated uncertainty (p. 8): alpha0 may be too large by ~0.25 deg (stream direction) or too small by ~cl/2 deg
+# (induced-angle estimate); pressures repeat within about +-3% of q (mercury runs), tetrabromoethane runs (-6..8 deg) better.
+alpha_geo,cn,cc,cm_c4,cl,alpha_i,alpha0
+-20,-0.592,0.0318,0.030,-0.545,-0.9,-19.1
+-16,-0.767,-0.0170,0.035,-0.742,-1.2,-14.8
+-12,-0.722,-0.1264,-0.092,-0.732,-1.2,-10.8
+-8,-0.372,-0.0445,-0.096,-0.374,-0.6,-7.4
+-6,-0.210,-0.0151,-0.096,-0.211,-0.3,-5.7
+-4,-0.0256,0.0043,-0.095,-0.0255,-0.0,-4.0
+-2,0.146,0.0107,-0.092,0.146,0.2,-2.2
+0,0.338,0.0098,-0.091,0.338,0.5,-0.5
+2,0.501,-0.0034,-0.087,0.501,0.8,1.2
+4,0.677,-0.0258,-0.087,0.677,1.1,2.9
+8,1.020,-0.1003,-0.084,1.024,1.6,6.4
+12,1.275,-0.2043,-0.074,1.289,2.0,10.0
+16,1.548,-0.3357,-0.068,1.579,2.5,13.5
+18,1.626,-0.4040,-0.063,1.671,2.6,15.4
+20,1.640,-0.4374,-0.080,1.690,2.7,17.3
+24,1.212,-0.1838,-0.141,1.182,1.9,22.1
+30,1.009,-0.0776,-0.146,0.913,1.4,28.6
