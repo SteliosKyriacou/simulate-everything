@@ -60,7 +60,7 @@ Each folder's README covers the results, how to run it, and the limits. Two exam
 
 | | |
 |---|---|
-| ![rans3d](examples/rans3d/results/coarse_cp_stations.png) | ![euler2d](examples/euler2d/results/validation_cp.png) |
+| ![rans3d](examples/rans3d/results/cp_stations.png) | ![euler2d](examples/euler2d/results/validation_cp.png) |
 | ![md](examples/md/results/overview.png) | ![fdtd](examples/fdtd/results/validation_lowpass.png) |
 
 ## Learn more
