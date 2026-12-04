@@ -141,17 +141,17 @@
    "shape-optimization",
    "3d"
   ],
-  "updated": "2026-12-04 14:54",
+  "updated": "2026-12-04 15:40",
   "verification": {
-   "date": "2026-12-04 14:35",
+   "date": "2026-12-04 15:21",
    "difftest": true,
    "gradients": true,
    "lean": true,
    "n_theorems": 53,
-   "ok": false,
+   "ok": true,
    "proof_doc": true,
    "tests": true,
-   "validation": false
+   "validation": true
   }
  },
  "md-lj": {

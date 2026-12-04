@@ -173,8 +173,8 @@ def analytic_cases():
     d0 = pr.port_data(m.nodes)[0]
     b_num = EigenMode(1).solve(pr, m.nodes, d0, k0)[0][2].real
     cases = [case("WR-90 empty guide: phase of S21 vs exp(-j beta L), 10 GHz", "analytic", "TE10 dispersion relation",
-                  "-", 0.0, ph, "absolute error (rad)", 0.02, f"order 2, h = 2.5 mm; |S21| = {abs(S[1,0]):.6f}"),
-             case("WR-90 TE10 port eigenvalue beta", "analytic", "beta = sqrt(k0^2 - (pi/a)^2)", "-", beta, b_num,
+                  "", 0.0, ph, "absolute error (rad)", 0.02, f"order 2, h = 2.5 mm; |S21| = {abs(S[1,0]):.6f}"),
+             case("WR-90 TE10 port eigenvalue beta", "analytic", "beta = sqrt(k0^2 - (pi/a)^2)", "", beta, b_num,
                   "relative error", 0.001)]
     # microstrip eps_eff on the Sheen substrate (shielded line, 2 GHz) vs Hammerstad-Jensen
     from geometry import microstrip_board
@@ -190,7 +190,7 @@ def analytic_cases():
     bb = 0.564 * ((er - 0.9) / (er + 3)) ** 0.053
     ee = (er + 1) / 2 + (er - 1) / 2 * (1 + 10 / u) ** (-aa * bb)
     cases.append(case("Microstrip eps_eff (w 2.413 mm, h 0.794 mm, eps 2.2) vs Hammerstad-Jensen", "analytic",
-                      "Hammerstad & Jensen, IEEE MTT-S Digest 1980 (quasi-static, zero thickness)", "-", ee,
+                      "Hammerstad & Jensen, IEEE MTT-S Digest 1980 (quasi-static, zero thickness)", "", ee,
                       (bm / k2) ** 2, "relative error", 0.02, "port eigenmode at 2 GHz in a shielded 12 x 5.8 mm box"))
     return cases
 
