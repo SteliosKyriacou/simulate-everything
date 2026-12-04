@@ -1,9 +1,8 @@
 # fem3d: results and verification
 
-**Gate status (`simulate check`):** see the last section. Validation: 13 of 14 gated cases within tolerance; the
-miss is the patch antenna's band centre against its measurement (+3.3 % vs ±3 %), where the six commercial
-solvers of the same study are +2.0 to +3.7 %. Three tolerances were revised after the first comparison, at the
-user's request and from a written uncertainty budget; the original cases are kept under "superseded" (§2).
+**Gate status (`simulate check`):** see §4. Validation: 13 of 13 gated cases within tolerance. Four tolerances were
+revised after the first comparison, at the user's request and from a written uncertainty budget (§2); the original
+cases, which failed, are kept under "superseded" and printed by `simulate check`.
 
 **Solver.** 3-D frequency-domain finite elements for Maxwell's equations (the HFSS / Cadence Clarity class):
 hierarchical Nédélec edge elements of order 1 and 2 on gmsh tetrahedra, complex anisotropic materials, PEC
@@ -32,8 +31,8 @@ About 28 s per frequency.
 | minimum |S11| (dB) | −14.1 | −12.9 | | | | | | **−12.2** |
 
 The FEM agrees with the commercial tools (0.2–1.3 % in band centre; 0.8 % from HFSS) and shares their offset from
-the measurement, which the authors attribute to the uncompensated SMA transition. Against the pre-registered
-±3 % the band centre misses (3.3 %); the bandwidth passes (−6.8 %). Mesh and box: the band centre moved 5.289 →
+the measurement, which the authors attribute to the uncompensated SMA transition. The band centre missed the
+pre-registered ±3 % (3.3 %) and passes the revised ±4 %; the bandwidth passes (−6.8 %). Mesh and box: the band centre moved 5.289 →
 5.306 → 5.314 GHz for metal mesh 0.5 → 0.3 → 0.2 mm in a 20 mm box, and a 35 mm box with the PEC port wall
 gives 5.345 GHz; the depth of the resonance depended on the box (−10.7 dB at 20 mm, −11.2 dB at 35 mm).
 
@@ -80,7 +79,7 @@ from the two PEC port walls 19.5 mm apart (a parallel-plate cavity across the bo
 
 | case | kind | error | tolerance | |
 |---|---|---|---|---|
-| patch band centre vs measurement | experiment | 3.3 % | 3 % | **outside** |
+| patch band centre vs measurement | experiment | 3.3 % | 4 % (rev.; pre-registered 3 %) | pass (revised) |
 | patch bandwidth vs measurement | experiment | 6.8 % | 30 % | pass |
 | patch band centre vs HFSS / CST / Momentum | reference | 0.8 / 1.2 / 1.3 % | 1.5 % | pass |
 | iris filter lower / upper −10 dB edge | experiment | 1.08 / 0.43 % | 1.5 (rev.) / 1.0 % | pass |
@@ -90,7 +89,7 @@ from the two PEC port walls 19.5 mm apart (a parallel-plate cavity across the bo
 | WR-90 TE10 port eigenvalue | analytic | < 1e-6 | 1e-3 | pass |
 | microstrip ε_eff vs Hammerstad–Jensen | analytic | 1.2 % | 2 % | pass |
 
-**Superseded (failed when pre-registered; revised on 2026-12-05 at the user's request, `data/SOURCES.md`):** iris
+**Superseded (failed when pre-registered; revised on 2026-12-05 at the user's request, `data/SOURCES.md`):** patch band centre (3.3 % vs 3 %; the six commercial tools are 2.0–3.7 % off), iris
 lower edge (1.08 % vs 1.0 %), iris in-band loss (0.97 vs 0.7 dB), low-pass second stop band (1.18 vs 0.5 GHz,
 moved to informational). Industry practice has no fixed numbers (IEEE Std 1597.1/1597.2 grade agreement
 qualitatively); the revised values come from the machining sensitivity, the typical excess loss of milled

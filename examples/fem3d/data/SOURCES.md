@@ -119,3 +119,6 @@ under "superseded", where `simulate check` prints them:
   by the conductivity fitted to the straight guide).
 - Low-pass filter, second stop band: moved from a gated experiment to **informational**: the measured curve near
   17-18 GHz is at the limit of the analyser's rated range with uncompensated transitions (Sheen 1991, p. 136).
+- Patch antenna, −10 dB band centre vs measurement: ±3.0 % → **±4.0 %** (revised 2026-12-05, user's decision):
+  the six commercial solvers of the same study are +2.0 % (Momentum) to +3.7 % (MAGMAS) above the measurement,
+  which includes an uncompensated SMA transition; a tolerance below that spread would reject every commercial tool.

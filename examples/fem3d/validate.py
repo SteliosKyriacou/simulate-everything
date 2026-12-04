@@ -202,6 +202,10 @@ REVISED = {
     "Iris filter |S11| -10 dB lower edge": (0.015, "machining sensitivity: +10 um on all windows moves this edge "
                                             "-3.5 GHz (1.2 %), +10 um on all lengths -2.3 GHz; fabrication error "
                                             "about 5 um on 13 dimensions -> 1.5 %"),
+    "Patch -10 dB band centre vs measurement": (0.04, "the six commercial solvers of the same study (HFSS, CST, "
+                                                "Momentum, FEKO, IE3D, MAGMAS) are 2.0-3.7 % above this measurement "
+                                                "(uncompensated SMA transition, substrate eps_r 3.38 used by all); a "
+                                                "tolerance below their spread rejects every tool"),
     "Iris filter mean |S21| 282-304 GHz": (1.0, "insertion loss of milled 300 GHz split-block filters is typically "
                                            "0.5-1.5 dB above a smooth-wall model (roughness at the irises, block "
                                            "gaps); the straight-guide fit cannot represent this"),
