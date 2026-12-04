@@ -130,10 +130,14 @@ def check(d: Path, lean: bool = True, tests: bool = True, grads: bool = True, va
                 rep["steps"]["gradients"] = {"ok": False, "error": repr(e)}
                 say(f"  FAIL: {e!r}")
 
-    rep["ok"] = bool(rep["steps"]) and all(s.get("ok") for s in rep["steps"].values())
+    # a partial run (--no-lean, --no-tests, --no-grads, --no-validation) never counts as verified
+    rep["skipped"] = [n for n, on in (("lean", lean), ("tests", tests), ("gradients", grads),
+                                      ("validation", validation)) if not on]
+    rep["ok"] = bool(rep["steps"]) and all(s.get("ok") for s in rep["steps"].values()) and not rep["skipped"]
     rep["n_theorems"] = rep["steps"].get("lean", {}).get("n_theorems", 0)
     (d / "VERIFICATION.json").write_text(json.dumps(rep, indent=1, default=str))
-    say(f"{'VERIFIED' if rep['ok'] else 'NOT VERIFIED'} -> {d / 'VERIFICATION.json'}")
+    partial = f" (partial check, skipped: {', '.join(rep['skipped'])})" if rep["skipped"] else ""
+    say(f"{'VERIFIED' if rep['ok'] else 'NOT VERIFIED'}{partial} -> {d / 'VERIFICATION.json'}")
 
     if register:
         knowledge.register({
@@ -141,6 +145,7 @@ def check(d: Path, lean: bool = True, tests: bool = True, grads: bool = True, va
             "domain": meta.get("domain", ""), "tags": meta.get("tags", []), "outputs": meta.get("outputs", []),
             "params": meta.get("params", []), "gradient_method": meta.get("gradient_method", ""),
             "verification": {"ok": rep["ok"], "date": rep["date"], "n_theorems": rep["n_theorems"],
+                             **({"skipped": rep["skipped"]} if rep["skipped"] else {}),
                              **{k: v.get("ok") for k, v in rep["steps"].items()}}})
         new = knowledge.ingest(d / "LEARNINGS.md", meta["name"], meta.get("tags", []))
         if new:

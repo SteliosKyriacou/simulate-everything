@@ -97,6 +97,11 @@ class MeshConfig:
     u_cluster: float = 0.5 # extra LE/TE clustering of the surface nodes
     v_cluster: float = 0.6 # spanwise clustering toward the tip
     cap_len: float = 0.03  # spanwise length of the tip cap (thickness factor 1 - eta^2: rounded, finite end slope)
+    le_cluster: float = 0.0  # extra clustering at the LE only (0 = off: the u_cluster formula alone); see le_clustered
+    le_width: float = 0.04   # width (in s) of that LE clustering
+    slit_relax: int = 3      # with le_cluster: slit stations over which the sheet returns to the unclustered nodes
+    cap_shape: str = "revolved"   # tip cap: the tip section turned about its chord line; "parabolic" = the old cap (see wall_rings)
+    cap_r0: float = 1e-3     # revolved cap: minimum spanwise radius (m), keeps the LE/TE cap cells non-degenerate
 
     @property
     def nk(self):
@@ -123,6 +128,18 @@ def baseline_params(cfg: MeshConfig):
     return {"cp": cp, "weights": np.ones((NU_SEC, cfg.nv))}
 
 
+def le_clustered(s, c, a, w, n=400001):
+    """Surface parameter u(s) with du/ds proportional to (1 - c cos 4 pi s)(1 - a exp(-((s - 1/2)/w)^2)): the
+    u_cluster distribution (LE and TE) times a Gaussian dip at the LE (s = 1/2), normalised so u(0) = 0,
+    u(1) = 1. Symmetric (u(1 - s) = 1 - u(s)), so upper and lower surfaces mirror. 0 <= a < 1. The surface
+    parameters u_i are fixed numbers (not design-dependent), so this quadrature does not enter the gradients."""
+    t = np.linspace(0.0, 1.0, n)
+    f = (1 - c * np.cos(4 * np.pi * t)) * (1 - a * np.exp(-((t - 0.5) / w) ** 2))
+    U = np.concatenate([[0.0], np.cumsum(0.5 * (f[1:] + f[:-1]) * np.diff(t))])
+    U /= U[-1]
+    return 0.5 * (np.interp(s, t, U) + 1 - np.interp(1 - s, t, U))
+
+
 def _geom_dist(n, d1, total=1.0):
     """n intervals, first d1, geometric, summing to total. Returns n+1 points in [0, total]."""
     lo, hi = 1.0 + 1e-12, 3.0
@@ -144,6 +161,8 @@ class WingMesh:
         # surface parameter u_i: symmetric (u_{ni-i} = 1 - u_i), clustered at LE (0.5) and TE (0, 1)
         s = np.arange(ni) / ni
         u = s - cfg.u_cluster / (4 * np.pi) * np.sin(4 * np.pi * s)
+        if cfg.le_cluster > 0:
+            u = le_clustered(s, cfg.u_cluster, cfg.le_cluster, cfg.le_width)
         self.tu = section_fit()[1]
         Nu = bspline_basis(self.tu, P_U, u)                       # (ni, NU_SEC + 1)
         Nu[:, 0] += Nu[:, NU_SEC]                                 # row 24 == row 0 (closed TE)
@@ -155,6 +174,18 @@ class WingMesh:
         Mv = bspline_basis(self.tv, 3, v)
         self.Nu = torch.tensor(Nu, dtype=DT, device=device)
         self.Mv = torch.tensor(Mv, dtype=DT, device=device)
+        self.slit_relax = None
+        if cfg.le_cluster > 0:
+            # beyond the tip, return the chord sheet of the slit to the unclustered distribution over its first
+            # `slit_relax` stations: LE-clustered slit cells (zero-thickness sheet, wall-resolving j spacing,
+            # chordwise width ~1e-4 c, spanwise length ~0.1 m) stalled the Newton solve (NOTES.md, fine_le)
+            u0 = s - cfg.u_cluster / (4 * np.pi) * np.sin(4 * np.pi * s)
+            N0 = bspline_basis(self.tu, P_U, u0)
+            N0[:, 0] += N0[:, NU_SEC]
+            self.Nu_plain = torch.tensor(N0[:, :NU_SEC], dtype=DT, device=device)
+            self.Mv_tip = torch.tensor(bspline_basis(self.tv, 3, np.array([1.0])), dtype=DT, device=device)
+            b = np.clip(np.arange(1, cfg.nslit + 1) / cfg.slit_relax, 0, 1)
+            self.slit_relax = torch.tensor(b * b * (3 - 2 * b), dtype=DT, device=device)   # (nslit,), 0 -> 1
         self.u, self.v = u, v
         self.mirror_node = torch.tensor([(ni - i) % ni for i in range(ni)], device=device)
         self.mirror_cell = torch.tensor([ni - 1 - i for i in range(ni)], device=device)
@@ -174,6 +205,10 @@ class WingMesh:
         eta = np.arange(1, cfg.ncap + 1) / cfg.ncap                # spanwise position in the cap
         cth = 1.0 - eta ** 2                                      # thickness factor (parabolic collapse)
         cth[-1] = 0.0                                             # exact collapse: slit pairs coincide
+        if cfg.cap_shape == "revolved":
+            th = 0.5 * np.pi * eta
+            cth, eta = np.cos(th), np.sin(th)
+            cth[-1], eta[-1] = 0.0, 1.0
         self.cap_cos = torch.tensor(cth, dtype=DT, device=device)
         self.cap_sin = torch.tensor(eta, dtype=DT, device=device)
         th = eta
@@ -212,19 +247,36 @@ class WingMesh:
         tip = Sw[:, -1]
         mid = 0.5 * (tip + tip[self.mirror_node])                  # chord sheet of the tip (exact pairs)
         cap = mid[:, None] + self.cap_cos[None, :, None] * (tip - mid)[:, None]
-        cap = cap + torch.stack([torch.zeros_like(self.cap_sin), cfg.cap_len * self.cap_sin,
-                                 torch.zeros_like(self.cap_sin)], -1)[None]
-        y_end = mid[:, 1] + cfg.cap_len                            # (ni,)
+        if cfg.cap_shape == "revolved":
+            # the half-thickness h_i turned about the chord sheet: (y, z) = (R_i sin t, h_i cos t), R_i =
+            # sqrt(h_i^2 + r0^2). The parabolic cap (fixed span cap_len, thickness collapsing as 1 - eta^2) twists
+            # every wall quad near the LE/TE: corners off-plane by up to 4e-4 m, so the first cell centres sat
+            # 1e-5..4e-4 m from the wall (y+ 30..600) despite the 1.4e-6 m node spacing (NOTES.md, "tip cap")
+            R = torch.sqrt(((tip - mid) ** 2).sum(-1) + cfg.cap_r0 ** 2)        # (ni,), smooth at h = 0
+            cap = cap + torch.stack([torch.zeros_like(cap[..., 0]), R[:, None] * self.cap_sin[None, :],
+                                     torch.zeros_like(cap[..., 0])], -1)
+            y_end = mid[:, 1] + R
+        else:
+            cap = cap + torch.stack([torch.zeros_like(self.cap_sin), cfg.cap_len * self.cap_sin,
+                                     torch.zeros_like(self.cap_sin)], -1)[None]
+            y_end = mid[:, 1] + cfg.cap_len                        # (ni,)
         scale = (cfg.y_far - y_end) / (cfg.y_far - (SEMISPAN + cfg.cap_len))
         off = self.slit_off[None, :] * scale[:, None]              # (ni, nslit)
-        slit = mid[:, None] + torch.stack([torch.zeros_like(off), (y_end - mid[:, 1])[:, None] + off,
-                                           torch.zeros_like(off)], -1)
+        sheet = mid[:, None].expand(-1, cfg.nslit, -1)
+        if self.slit_relax is not None:
+            P, w = self.control_net(cp, weights)
+            tip0 = nurbs_surface(self.Nu_plain, self.Mv_tip, P, w)[:, 0]
+            mid0 = 0.5 * (tip0 + tip0[self.mirror_node])          # same sheet, unclustered nodes
+            sheet = mid[:, None] + self.slit_relax[None, :, None] * (mid0 - mid)[:, None]
+        slit = sheet + torch.stack([torch.zeros_like(off), (y_end - mid[:, 1])[:, None] + off,
+                                    torch.zeros_like(off)], -1)
         rings = torch.cat([Sw, cap, slit], 1)
         # in-plane (x-z) normals from the wing rings; tip normals reused beyond the tip
         t = torch.roll(Sw, -1, 0) - torch.roll(Sw, 1, 0)
         n = torch.stack([t[..., 2], torch.zeros_like(t[..., 0]), -t[..., 0]], -1)
         n = n / torch.linalg.vector_norm(n, dim=-1, keepdim=True)
-        n = torch.cat([n, n[:, -1:].expand(-1, cfg.ncap + cfg.nslit, -1)], 1)
+        nt = n[:, -1:].expand(-1, cfg.ncap + cfg.nslit, -1)
+        n = torch.cat([n, nt], 1)
         return rings, n
 
     def nodes(self, cp, weights):

@@ -499,6 +499,14 @@ class NewtonOptions:
     reject_factor: float = 20.0
     line_search: int = 4          # backtracking halvings when the step does not reduce the residual
     turb_max_log: float = 2.3     # |delta log k|, |delta log omega| <= 2.3 per step (factor 10), per cell
+    k_floor_rel: float = 1e-12    # Newton steps never take k below k_floor_rel * k_inf (~1e-20). Without it, k in a
+    #                               tip-cap wall cell fell to 7e-38: the log-k Jacobian column (~k dR/dk) vanished,
+    #                               the float32 line solve of the preconditioner returned NaN (NOTES.md, "tip cap").
+    #                               Inactive at a converged state (wall-cell k >= 1e-12 here).
+    w_floor_rel: float = 1e-6     # same for omega (same value as the positivity floor applied on entry). Without it,
+    #                               omega in a slit cell just ahead of the tip-extension LE line fell to 1e-31 on the
+    #                               fine_le grid and the solve stalled at res 1e-3 (CFL at cfl_min). Converged states
+    #                               have omega >= 1.4e-2 omega_inf.
     clip_until: float = 1e-3      # ... only while the residual is above this (afterwards: line search only)
     cfl_min: float = 0.05
     verbose: bool = True
@@ -608,6 +616,9 @@ def newton_solve(rans, G, Q0, opt: NewtonOptions | None = None, callback=None):
         dl = dx[..., 5:7].clamp(-lim, lim)
         nclip = int((dl != dx[..., 5:7]).sum())
         dx = torch.cat([dx[..., :5], dl], -1)
+        lmin = torch.tensor([math.log(opt.k_floor_rel * rans.flow.k_inf()), math.log(opt.w_floor_rel * rans.flow.w_inf())],
+                            dtype=dx.dtype, device=dx.device)
+        dx = torch.cat([dx[..., :5], torch.maximum(dx[..., 5:7], lmin - x[..., 5:7])], -1)
         tr = time.time()
         best = None
         a_try = alpha
@@ -634,7 +645,17 @@ def newton_solve(rans, G, Q0, opt: NewtonOptions | None = None, callback=None):
         if (not math.isfinite(resn) or resn > opt.reject_factor * res) and rejected < 60:
             cfl = max(cfl * 0.25, opt.cfl_min)
             rejected += 1
-            P.set_cfl(cfl, P.lam)
+            bad = ~torch.isfinite(dx).all(-1)
+            if bool(bad.any()):
+                # a non-finite Newton update comes from the linear solve, not the step length: rebuild the
+                # preconditioner at the reduced CFL (set_cfl alone keeps the broken factors and repeats the NaN)
+                P = None
+                if opt.verbose:
+                    idx = bad.nonzero()[0].tolist()
+                    print(f"  newton {it:3d}  non-finite update in {int(bad.sum())} cells (first {idx}): "
+                          f"rebuilding the preconditioner", flush=True)
+            else:
+                P.set_cfl(cfl, P.lam)
             if opt.verbose:
                 print(f"  newton {it:3d}  rejected (res {resn:.2e}, alpha {alpha:.2f})  CFL -> {cfl:.3g}", flush=True)
             continue

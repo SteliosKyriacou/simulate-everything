@@ -88,7 +88,7 @@ simulate list                        # every solver built so far
 | `simulate [PROMPT] [-b claude\|agy] [-c] [--model M] [--effort E]` | **default:** open the agent in the current folder, ask it anything; gate + learnings on exit |
 | `simulate new NAME [--prompt T] [--backend claude\|agy] [--model M] [--effort E] [--headless] [--dir D]` | create `./sims/NAME`, write the brief + references, run the agent, then the gate |
 | `simulate resume NAME\|DIR [--prompt T]` | continue a solver (new outputs, gradients, fixes, studies) |
-| `simulate check DIR [--no-lean --no-tests --no-validation --no-grads --grad-tol 1e-5 --config check]` | verification gate (Lean + axiom audit, PROOF.md, Lean↔solver differential test, tests, benchmark validation, Taylor test) → `VERIFICATION.json`; updates registry and learnings |
+| `simulate check DIR [--no-lean --no-tests --no-validation --no-grads --grad-tol 1e-5 --config check]` | verification gate (Lean + axiom audit, PROOF.md, Lean↔solver differential test, tests, benchmark validation, Taylor test) → `VERIFICATION.json`; updates registry and learnings. A run with any `--no-*` flag is partial and never reports VERIFIED |
 | `simulate run DIR [--set k=JSON ...] [--config NAME] [--cfg JSON]` | `simulate()` through the contract |
 | `simulate grad DIR --of OUT[,OUT] [--wrt P[,P]] ...` | `gradients()` through the contract |
 | `simulate lean FILE.lean` | compile one proof file against Mathlib + Simulate and audit its axioms |

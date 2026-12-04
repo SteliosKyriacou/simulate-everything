@@ -8,10 +8,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 34,
-   "max_abs_diff": 0.26207780344177006,
-   "error": 0.076,
+   "max_abs_diff": 0.25558002544165576,
+   "error": 0.0752,
    "tolerance": 0.08,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.0894
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.2"
   },
   {
@@ -22,10 +25,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 34,
-   "max_abs_diff": 0.24024924817518245,
-   "error": 0.0656,
+   "max_abs_diff": 0.24058236496350371,
+   "error": 0.0644,
    "tolerance": 0.08,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.0847
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.44"
   },
   {
@@ -36,10 +42,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 34,
-   "max_abs_diff": 0.26885286694448585,
-   "error": 0.0545,
+   "max_abs_diff": 0.26296992275636255,
+   "error": 0.0542,
    "tolerance": 0.08,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.0887
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.65"
   },
   {
@@ -50,10 +59,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 34,
-   "max_abs_diff": 0.34008665544384187,
-   "error": 0.0679,
+   "max_abs_diff": 0.33993328952242363,
+   "error": 0.0693,
    "tolerance": 0.08,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.0979
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.8"
   },
   {
@@ -64,10 +76,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 45,
-   "max_abs_diff": 0.6244320875912409,
-   "error": 0.1041,
+   "max_abs_diff": 0.6232974233576642,
+   "error": 0.1027,
    "tolerance": 0.08,
    "ok": false,
+   "error_on_other_grids": {
+    "coarse": 0.1467
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.9"
   },
   {
@@ -78,10 +93,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 45,
-   "max_abs_diff": 0.20010804206905664,
-   "error": 0.0559,
+   "max_abs_diff": 0.18061768430656935,
+   "error": 0.0373,
    "tolerance": 0.12,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.0866
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.96"
   },
   {
@@ -92,10 +110,13 @@
    "computed_file": "results/default_cp_stations.csv",
    "metric": "RMS of Cp(computed) - Cp(measured) over the station's pressure taps",
    "n_taps": 45,
-   "max_abs_diff": 0.30290800552127317,
-   "error": 0.1056,
+   "max_abs_diff": 0.2574616820825649,
+   "error": 0.0802,
    "tolerance": 0.12,
    "ok": true,
+   "error_on_other_grids": {
+    "coarse": 0.1165
+   },
    "note": "default grid (0.97M cells), computed station eta = 0.99"
   },
   {
@@ -105,13 +126,17 @@
    "data": "data/m6_reference_coeffs.json",
    "computed_file": "results/default_coefficients.json",
    "measured": 0.271085,
-   "computed": 0.285617,
+   "computed": 0.278101,
    "metric": "relative difference",
-   "error": 0.0536,
-   "signed_error": 0.0536,
-   "tolerance": 0.0648,
+   "error": 0.0259,
+   "signed_error": 0.0259,
+   "tolerance": 0.0614,
    "ok": true,
-   "note": "TMR value x 1.0057 (reference area 0.7575 -> 0.7532 m^2); tolerance = GCI of the default grid 0.0048 (coarse CL = 0.28453, p = 1) + 0.05 (SA vs SST) + 0.01 (geometry)"
+   "computed_by_grid": {
+    "coarse": 0.278421,
+    "default": 0.278101
+   },
+   "note": "default grid (0.97M cells); TMR value x 1.0057 (reference area 0.7575 -> 0.7532 m^2); tolerance = GCI of the default grid 0.0014 (coarse CL = 0.27842, default 0.27810, p = 1) + 0.05 (SA vs SST) + 0.01 (geometry)"
   },
   {
    "name": "ONERA M6 CD vs TMR SA-neg (FUN3D-FV, 60.8M points)",
@@ -120,13 +145,17 @@
    "data": "data/m6_reference_coeffs.json",
    "computed_file": "results/default_coefficients.json",
    "measured": 0.017044,
-   "computed": 0.019563,
+   "computed": 0.018956,
    "metric": "relative difference",
-   "error": 0.1478,
-   "signed_error": 0.1478,
-   "tolerance": 0.3097,
+   "error": 0.1122,
+   "signed_error": 0.1122,
+   "tolerance": 0.314,
    "ok": true,
-   "note": "TMR value x 1.0057 (reference area 0.7575 -> 0.7532 m^2); tolerance = GCI of the default grid 0.2497 (coarse CD = 0.02347, p = 1) + 0.05 (SA vs SST) + 0.01 (geometry)"
+   "computed_by_grid": {
+    "coarse": 0.022807,
+    "default": 0.018956
+   },
+   "note": "default grid (0.97M cells); TMR value x 1.0057 (reference area 0.7575 -> 0.7532 m^2); tolerance = GCI of the default grid 0.2540 (coarse CD = 0.02281, default 0.01896, p = 1) + 0.05 (SA vs SST) + 0.01 (geometry)"
   },
   {
    "name": "TMR flat plate Cf(x = 0.97), 28672 cells",
@@ -156,5 +185,6 @@
    "ok": true
   }
  ],
- "summary": "10/11 cases within tolerance; outside: ONERA M6 Cp, station 5 (eta = 0.90)"
+ "grid": "default",
+ "summary": "default grid (0.97M cells): 10/11 cases within tolerance; outside: ONERA M6 Cp, station 5 (eta = 0.90)"
 }

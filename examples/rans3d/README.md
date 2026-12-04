@@ -1,8 +1,9 @@
 # rans3d: GPU RANS-SST solver with exact discrete-adjoint gradients
 
 > **Status: NOT VERIFIED. Validation passes 10 of 11 cases; every other gate step passes.** The one miss is
-> the measured Cp at η = 0.90 on the ONERA M6 (RMS error 0.104 against a pre-registered 0.08), and 80 % of it
-> comes from a single leading-edge pressure tap. The tolerance stays as it was set. See
+> the measured Cp at η = 0.90 on the ONERA M6 (RMS error 0.103 against a pre-registered 0.08), and 82 % of it
+> comes from a single leading-edge pressure tap. A grid with 3× finer leading-edge spacing did not remove it.
+> The tolerance stays as it was set. See
 > [What it would take to pass](#what-it-would-take-to-pass).
 
 A steady, compressible **3-D RANS** solver with the **Menter SST-2003 k-ω** model on structured hexahedral
@@ -30,7 +31,7 @@ simulate check examples/rans3d          # Lean + PROOF.md + differential test + 
 cd examples/rans3d
 python run_case.py check                # 9k cells, M 0.5 (first cell 3 mm): ~2 min
 python run_case.py coarse               # 121k cells, M6 conditions: ~13 min
-python run_case.py default              # 0.97M cells, y+ ~ 1: ~2.7 h on an RTX 4070 Ti (12 GB)
+python run_case.py default              # 0.97M cells, y+ ~ 1: ~7 h on an RTX 4070 Ti (12 GB)
 python run_grad.py coarse 2             # adjoint gradients + tangent and FD checks along 2 random directions
 python postprocess.py coarse --csv      # compact Cp / coefficient data from results/coarse_solution.pt
 python validate.py                      # compare cached results with data/ -> results/VALIDATION.json
@@ -54,11 +55,11 @@ and `results/REPORT.md`.
 
 | case | data | error | tolerance | |
 |---|---|---|---|---|
-| Cp, η = 0.20 / 0.44 / 0.65 / 0.80 | AGARD AR-138 test 2308 (measured) | RMS ΔCp 0.076 / 0.066 / 0.054 / 0.068 | 0.08 | pass |
-| Cp, η = 0.90 | AGARD AR-138 (measured) | RMS ΔCp 0.104 | 0.08 | **outside** |
-| Cp, η = 0.96 / 0.99 | AGARD AR-138 (measured) | RMS ΔCp 0.056 / 0.106 | 0.12 | pass |
-| CL = 0.2856 | NASA TMR, SA-neg, FUN3D 60.8M points: 0.2711 | +5.4 % | 6.5 % | pass |
-| CD = 0.01956 | NASA TMR, SA-neg, FUN3D 60.8M points: 0.01704 | +14.8 % | 31 % | pass |
+| Cp, η = 0.20 / 0.44 / 0.65 / 0.80 | AGARD AR-138 test 2308 (measured) | RMS ΔCp 0.075 / 0.064 / 0.054 / 0.069 | 0.08 | pass |
+| Cp, η = 0.90 | AGARD AR-138 (measured) | RMS ΔCp 0.103 | 0.08 | **outside** |
+| Cp, η = 0.96 / 0.99 | AGARD AR-138 (measured) | RMS ΔCp 0.037 / 0.080 | 0.12 | pass |
+| CL = 0.2781 | NASA TMR, SA-neg, FUN3D 60.8M points: 0.2711 | +2.6 % | 6.1 % | pass |
+| CD = 0.01896 | NASA TMR, SA-neg, FUN3D 60.8M points: 0.01704 | +11.2 % | 31 % | pass |
 | flat plate Cf(x = 0.97) | NASA TMR SST, CFL3D 545×385 | −1.6 % | 3 % | pass |
 | flat plate Cf(x), 0.1 ≤ x ≤ 2 | NASA TMR SST, CFL3D 545×385 | 1.8 % RMS | 5 % | pass |
 
@@ -72,15 +73,24 @@ TMR uses a pressure outlet there; with the new subsonic pressure-outlet boundary
 
 ### What it would take to pass
 At η = 0.90 the upper-surface tap at x/c = 0.00184 measures Cp = −0.18; the solver gives +0.44 there. Without
-that tap the station's RMS error would be 0.047. The tap reads the same as the station's next tap
+that tap the station's RMS error would be 0.044. The tap reads the same as the station's next tap
 (x/c = 0.0063), while the neighbouring stations measure +0.30 (η = 0.80) and +0.23 (η = 0.96) at nearly the same
-chord position, close to what the solver computes there (+0.40, +0.42). Both public copies of the data agree, and
+chord position, close to what the solver computes there (+0.41, +0.41). Both public copies of the data agree, and
 the comparison itself was audited (chord from the wall nodes, station position, Cp normalisation,
-interpolation; `results/REPORT.md`). The next steps, in order:
-1. **Resolve the leading edge.** The default grid has 2 cells in the first 0.3 % of chord at this station. A
-   grid with more points per section and stronger LE clustering (or a C-H topology) would show whether the
-   computed Cp at x/c = 0.0018 stays near +0.4 or moves toward the measurement. It would also sharpen the
-   outboard shock (taps at x/c 0.30–0.34 have errors of about 0.15).
+interpolation; `results/REPORT.md`). What has been tried:
+* **The tip cap.** The old parabolic cap had warped wall cells with y+ of 30–600. It was replaced by the tip section
+  revolved about its chord line (cap y+ median 0.6). Stations 6 and 7 and CL improved; η = 0.90 moved only from
+  0.104 to 0.103.
+* **The leading edge.** A 1.07M-cell grid (`fine_le`) moves the first upper wall node from x/c 1.25e-3 to 4.2e-4
+  (2 node intervals instead of 1 below 0.3 % chord). It does not converge: the residual stalls at ~1e-3, held by
+  a few cells at the leading edge of the zero-thickness slit beyond the tip (`NOTES.md`). Its surface solution is
+  nevertheless almost settled, and there the tap moves only from +0.44 to +0.37 (measured −0.18). The station RMS
+  becomes 0.091, still outside, while η = 0.20 rises to 0.080. It is not used for validation.
+
+The next steps:
+1. **A converging leading-edge grid.** A C-H topology (or a slit that does not inherit the wing's LE clustering)
+   would remove the stall, and would also sharpen the outboard shock (taps at x/c 0.30–0.34 have errors of
+   about 0.1). The `fine_le` result suggests it would not by itself bring the tap within reach.
 2. **Check the tap against the original record.** The AGARD AR-138 tables (scanned pages at NPARC) and other
    runs of the same model at nearby conditions would show whether tap 45 of section 5 behaves like its
    neighbours. Only documented evidence of a faulty tap would justify a superseded case; the tolerance is not
@@ -90,14 +100,14 @@ interpolation; `results/REPORT.md`). The next steps, in order:
 
 | check | result |
 |---|---|
-| Lean proof (`proofs/RANS3D.lean`, explained in `proofs/PROOF.md`) | 87 theorems, no sorry/axiom: NURBS and Cox–de Boor, hexahedral GCL, Roe consistency and conservation, viscous dissipation, smooth switches, SST bounds, CL/CD/CM, adjoint gradient |
+| Lean proof (`proofs/RANS3D.lean`, explained in `proofs/PROOF.md`) | 87 theorems and 6 helper lemmas (96 audited declarations), no sorry/axiom: NURBS and Cox–de Boor, hexahedral GCL, Roe consistency and conservation, viscous dissipation, smooth switches, SST bounds, CL/CD/CM, adjoint gradient |
 | Lean ↔ solver differential test (`difftest.py`) | 14 functions, 4,181 cases on the solver's own functions; all agree to ≤ 4.1e-16 (scaled), 21,816 of 24,133 outputs bit-identical |
 | the differential test has teeth | 8 planted transcription bugs all caught (`tests/test_difftest_mutations.py`) |
 | MMS (full RANS + SST) | truncation order 2.1–2.6 (mean flow), 1.0 (k, ω) |
 | free stream, GCL, conservation | residual of uniform flow ≤ 1e-12 × area; Σ R = boundary fluxes to 1e-12 |
-| Newton convergence | residual 1.9e-12 (coarse), 9.7e-11 (default) |
+| Newton convergence | residual 1.6e-11 (coarse), 9.8e-11 (default) |
 | gate (`simulate check`, last run) | Lean, PROOF.md, differential test, 27 tests, Taylor test: pass. Validation: 10 of 11 cases (η = 0.90 Cp outside) |
-| adjoint gradients | adjoint = tangent (forward mode) to 1e-10; Taylor test (`simulate check`, all 480 parameters, check grid): min relative error vs central FD 1.6e-6 (CL), 5.9e-7 (CD), falling like h² |
+| adjoint gradients | adjoint = tangent (forward mode) to 1e-10; Taylor test (`simulate check`, all 480 parameters, check grid): min relative error vs central FD 4.9e-6 (CL), 1.5e-6 (CD); with the revolved tip cap the errors fall like h² down to h = 3e-3, plateau near 1e-3 to 5e-4 between h = 1e-3 and 1e-4, then drop |
 
 ## Files
 
@@ -115,8 +125,9 @@ interpolation; `results/REPORT.md`). The next steps, in order:
 
 - The default 0.97M-cell grid is not grid-converged for drag, and it under-resolves the leading edge and the
   outboard shock.
-- The O-H topology has no wake cut. The tip is a modelled 30 mm parabolic cap, and the wing mesh has skewed
-  cells at the swept LE and the sharp TE.
+- The O-H topology has no wake cut. The tip is modelled as the tip section revolved about its chord line, and
+  the wing mesh has skewed cells at the swept LE and the sharp TE. Strong LE clustering stalls the solver in the
+  slit beyond the tip.
 - k and ω are convected at first order, and max/min/|·| are smoothed (≤ 0.5 % model change). There is no
   transition model, and the flow is assumed steady.
 - Boundaries: free-stream far field (ghost state, no characteristic treatment), symmetry, wall, slit, subsonic

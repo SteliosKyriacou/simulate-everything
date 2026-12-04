@@ -25,6 +25,13 @@ CONFIGS = {
     "coarse": {"mesh": dict(ni=84, nj=40, nkw=24, ncap=2, nslit=10, d_wall=2.8e-6), "flow": {}, "levels": 2},
     # ~0.97M cells, y+ ~ 1, M6 test conditions (M 0.8395, alpha 3.06 deg, Re_MAC 11.72e6)
     "default": {"mesh": {}, "flow": {}, "levels": 3},
+    # ~1.07M cells, validation grid: default wall-normal (80, y+ ~ 1) and wing-span (48 + 4 cap) resolution,
+    # 196 instead of 168 points around the section with extra LE clustering on the wing (first upper node at x/c
+    # 4.2e-4 instead of 1.25e-3 with le_cluster 0.35; 2 instead of 1 intervals in the first 0.3 % chord), relaxed back to the plain
+    # distribution over the first 3 slit stations beyond the tip, and 16 instead of 20 slit cells so that it fits in
+    # 12 GB. Two sequencing levels (196 / 4 = 49 is odd). It does NOT converge (residual stalls at ~1e-3 in the
+    # slit beyond the tip) and is not used for validation. See NOTES.md, "Validation grid fine_le".
+    "fine_le": {"mesh": dict(ni=196, nslit=16, le_cluster=0.35, le_width=0.05), "flow": {}, "levels": 2},
 }
 _cache: dict = {}
 

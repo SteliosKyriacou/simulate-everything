@@ -33,8 +33,8 @@ gradients. Agreed with the user: compressible RANS with Menter SST k-ω, ONERA M
   0.5625); spanwise rows at the Greville abscissae, so the linear planform is reproduced exactly.
 * Design parameters: `cp` (24, 5, 3) and `weights` (24, 5). Root-row y is forced to 0 (symmetry plane);
   its gradient is therefore exactly 0.
-* O-H mesh (`mesh.WingMesh`): k-stations on the wing, a short tip cap (30 mm, thickness factor 1 − η²,
-  i.e. a rounded tip of finite end slope; real M6 tip is a half body of revolution of ~22 mm), then a
+* O-H mesh (`mesh.WingMesh`): k-stations on the wing, a tip cap (`cap_shape = "revolved"`: the tip section
+  revolved about its chord line, radius = local half-thickness, as on the M6 model; see "Tip cap" below), then a
   zero-thickness slit to the side far field (y = 20 m). j-lines leave the wall along the **in-plane** (x-z)
   normal and blend into straight lines to a cylinder of radius 20 m (~25 c_root). Wall spacing: geometric
   from d_wall (1.4e-6 m: y+ ≈ 1 on the default 168 × 80 × 72 grid, 0.97M cells).
@@ -49,6 +49,79 @@ gradients. Agreed with the user: compressible RANS with Menter SST k-ω, ONERA M
   triangle switches: along the Taylor-test direction 706 of the 8,960 check-grid cells switch within
   |h| ≤ 1e-4, so finite differences could not converge (see "Gradient verification" below). For large design
   changes (optimisation) re-anchor it with `wall_assignment(params=...)` between steps.
+
+## Tip cap
+* The first cap (`cap_shape = "parabolic"`, 30 mm, thickness factor 1 − η²) put the wall rings at fixed y and
+  shrank the section toward the chord line. Its wall quads are warped: the first-cell height measured along the
+  in-plane (x-z) j-lines is not the distance to the cap surface, which faces +y. y+ on the cap was 30–600 on the
+  default grid (wing: 0.7). Diagnosed by y+ from the wall shear, first-cell ρ, Sutherland μ and 2 × the
+  cell-centre wall distance.
+* The revolved cap rotates each section point about the chord line by θ = π/2 · η (radius = local
+  half-thickness, √(r² + r0²) with `cap_r0` = 1 mm so the LE/TE cap cells are not degenerate). Cap y+ median 0.57,
+  p95 6.3; up to 82 in a few cells where the cap meets the TE (first cell up to 6e-5 m there). The default grid
+  still passes 10/11; η = 0.90 moved only 0.104 → 0.103, η = 0.96 0.056 → 0.037, η = 0.99 0.106 → 0.080,
+  CL 0.2856 → 0.2781 (TMR SA 0.2711).
+* Turning the cap j-lines toward the cap normal (tilt 0.5 × the revolution angle, blended out over 3 slit rings)
+  gave 8,248 negative-volume cells in the slit; dropped.
+* Cost: the default solve needs 275 instead of 107 finest-level Newton steps (7.4 h instead of 2.7 h); most steps
+  hit the 120-iteration GMRES cap, so CFL stays near 1e3.
+
+## Validation grid `fine_le`
+* Why: on the default grid the station-5 (η = 0.90) miss is dominated by one upper-surface tap at x/c = 0.00184,
+  which lies between the first two upper wall nodes (x/c 0.00125 and 0.00438 at every station; 1 node interval
+  in the first 0.3 % chord). `fine_le` tests whether that is under-resolution.
+* What changes (`sim.CONFIGS["fine_le"]`, 196 × 80 × 68 = 1,066,240 cells): ni 168 → 196 points around the
+  section, plus an LE-only clustering on the wing (`MeshConfig.le_cluster`, `le_width = 0.05`,
+  `mesh.le_clustered`): du/ds ∝ (1 − 0.5 cos 4πs)(1 − c exp(−((s − ½)/0.05)²)), c = le_cluster, symmetric.
+  Upper-surface wall nodes from the LE: c = 0.5: x/c 0, 2.6e-4, 1.01e-3, 2.22e-3, 3.88e-3 (3 intervals below
+  0.3 % chord instead of 1; the tap at 0.00184 between 0.00101 and 0.00222); c = 0.35 (the config now in
+  `sim.py`): 0, 4.2e-4, 1.60e-3, 3.42e-3, 5.74e-3 (2 intervals; tap between 0.00160 and 0.00342). Default:
+  0.00125 and 0.00438 around the tap. Figures below for c = 0.5. The largest
+  chordwise interval is 0.0159 c (default 0.0181), the TE interval 0.0053 c (default 0.0060).
+* Beyond the tip the chord sheet of the slit returns to the unclustered node distribution over its first 3
+  stations (`MeshConfig.slit_relax`, smoothstep; mirror pairs still coincide exactly). `le_cluster = 0` (all other
+  configs) runs the old code unchanged.
+* What does not change: wall-normal (nj = 80, first cell 1.4e-6 m), spanwise on the wing (nkw = 48, ncap = 4),
+  far field, the NURBS and its parameters. The mesh is still the same differentiable function of (cp, weights).
+* What had to give: 16 instead of 20 slit cells beyond the tip (geometric ratio 1.58 instead of 1.42), and two
+  grid-sequencing levels instead of three (196 / 4 is odd). Memory is the limit. Measured peak of one Newton step
+  (preconditioner build + 30 GMRES iterations + line search): default 968k cells 9.64 GB allocated / 9.97 GB
+  reserved; 1,075,200 cells 10.73 / 11.36 GB; 1,111,040 cells 11.14 / 11.45 GB (12 GB card, 0.7 GB used by other
+  processes). About 10 KB per cell, so ~1.1M cells is the ceiling: 224 × 80 × 72 (1.29M) cannot fit, and a uniform
+  2× refinement (7.7M cells) is far out of reach on this card.
+* Attempt 1, abandoned: 224 × 80 × 60 (le_cluster 0.6, 8 slit cells, three sequencing levels). With 8 slit cells
+  `_geom_dist` needs a ratio of 2.9 on the finest level and hits its cap of 3 on the sequencing levels (the last
+  slit cell then absorbs the rest: 15 mm, 45 mm, 135 mm, 18.6 m on level 1). Level 1 stalled at residual 3.3e-4,
+  then every step gave a non-finite residual, even at CFL 0.05.
+* Attempt 2, abandoned: 196 × 80 × 68 with le_cluster 0.7 (first node x/c 1.0e-4) and no slit relaxation.
+  Sequencing level 1 (98 × 40 × 34) sat at CFL 0.05 with residual ~3e-3 for 340 steps; the finest level reached
+  2.3e-3 in 30 steps (GMRES at its 120-iteration cap from CFL 40 on) and fell to CFL 0.05 as well. Diagnosis on
+  level 1 (90 Newton steps from free stream, largest |R·D| cells): with clustering the stall sits in the slit at
+  the LE (cells i = 47..51, k = 2-3 slit stations beyond the cap, ω equation, |R·D| up to 0.78, volumes ~1e-11 m³:
+  chordwise ~1e-4 c, wall-resolving j spacing on a sheet that is not a wall, spanwise ~0.1 m); the same grid
+  without clustering reached 3.5e-4 and falling, its largest residuals on the wing. Relaxing the slit sheet to the
+  plain distribution halved the stall residual (1.4e-3) but the slit LE still dominated (|R·D| 0.41); with
+  le_cluster 0.5 plus the relaxation the slit LE dropped below the wing shock cells and the residual fell
+  monotonically (1.8e-3 after 90 steps). The LE clustering is therefore limited by the slit, not by the wing.
+* Attempts 3–6 (196 × 80 × 68, slit relaxation, 2 levels; first upper node x/c 4.2e-4 with le_cluster 0.35,
+  2.6e-4 with 0.5):
+  - le_cluster 0.5, parabolic cap: stalled; a resume with pure pseudo-transient settings diverged.
+  - le_cluster 0.35, parabolic cap: 400 steps, stalled at 4.8e-4 (CFL 0.05).
+  - le_cluster 0.35, revolved cap, k floor: 400 steps, stalled at 1.09e-3 (CFL 0.05, α = 1/16 every step).
+    88 % of the squared scaled residual sits in ~12 cells of the slit ahead of the tip-extension LE line
+    (i = 97/98, x = 0.691, y = 1.35–1.8 and a j = 18 line out to y = 17), ω equation. In cell (98, 1, 57) ω had
+    fallen to 1.3e-31 and GMRES asked for Δ log ω = −3e29.
+  - the same, resumed with the ω floor (`NewtonOptions.w_floor_rel`): still 1.10e-3; the floored cell asks for
+    Δ log ω ≈ −1700 every step. Its ω equation has no root at ω > 0 in this state. The cell volumes there match
+    the default grid (which converges), so it is not a broken cell; what differs is the LE clustering carried
+    into the slit (relaxed over only 3 stations).
+* The stalled attempt-6 state is nearly settled on the wing, so its surface Cp is informative (not used for
+  validation): station RMS 0.080 / 0.066 / 0.049 / 0.058 / **0.091** / 0.051 / 0.097 (η 0.20 … 0.99). The
+  station-5 tap at x/c 0.00184 moves only from +0.44 to +0.37 (measured −0.18): LE resolution is not what
+  separates the computation from that tap.
+* So `fine_le` is not a member of the coarse/default family (those differ by 2× in every direction): it refines
+  the chordwise direction (1.17× overall, about 4× in x/c at the first node). The CL/CD tolerances of
+  `validate.py` therefore stay the pre-registered GCI of the coarse → default pair.
 
 ## Discretisation (`rans.py`)
 * Cell-centred FV; Roe flux (smooth entropy fix: 5 % c for acoustic waves, 0.1 % c for the contact/shear
@@ -92,6 +165,11 @@ gradients. Agreed with the user: compressible RANS with Menter SST k-ω, ONERA M
 * Initial state: free stream with k = 1e-4 U∞² (μ_t/μ of a few units) and ω = max(ω∞, 6ν/(β₁d²)): the boundary
   layers start turbulent. From free-stream k the iteration first settles on a quasi-laminar state and then
   transitions near the LE, which looks like a divergence.
+* Floors on the turbulence unknowns: a Newton step never takes k below 1e-12 k∞ or ω below 1e-6 ω∞
+  (`k_floor_rel`, `w_floor_rel`). On the default grid with the revolved cap, k in a cap wall cell went to
+  7e-38 at finest-level step 24: the log-k Jacobian column (~k ∂R/∂k) vanished, the fp32 block-line solve of the
+  preconditioner returned NaN, and every retry (also with a rebuilt preconditioner) did the same. Converged
+  states have k ≥ 8e-5 k∞ and ω ≥ 1.4e-2 ω∞, so the floors are inactive there.
 * Grid sequencing (coarse levels = every other node; injection).
 * Memory at 0.97M cells (RTX 4070 Ti, 12 GB): preconditioner 3.5 GB (fp32 blocks), residual JVP ~5 GB,
   GMRES peak 9.7 GB; run with PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True.

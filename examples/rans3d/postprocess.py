@@ -173,21 +173,42 @@ def export_cp(s, G, Q, dat, tag):
             xc = (x - xn.min()) / (xn.max() - xn.min())
             for i in range(ni):
                 w.writerow([st, e, i, "upper" if i < ni // 2 else "lower", f"{xc[i]:.6f}", f"{c[i]:.6f}"])
-    cfg = dat["cfg"]
     m = s.cfg.mesh
-    json.dump({"tag": tag, "cells": int(G["vol"].numel()), "mesh": [m.ni, m.nj, m.nk],
-               "flow": {"mach": s.cfg.flow.mach, "alpha_deg": s.cfg.flow.alpha_deg,
-                        "re_per_length": s.cfg.flow.re_per_length},
-               "coefficients": dat["out"]}, open(f"results/{tag}_coefficients.json", "w"), indent=1)
+    out = {"tag": tag, "cells": int(G["vol"].numel()), "mesh": [m.ni, m.nj, m.nk],
+           "flow": {"mach": s.cfg.flow.mach, "alpha_deg": s.cfg.flow.alpha_deg,
+                    "re_per_length": s.cfg.flow.re_per_length},
+           "coefficients": dat["out"]}
+    info = solve_info(dat, tag)
+    if info:
+        out["solve"] = info
+    json.dump(out, open(f"results/{tag}_coefficients.json", "w"), indent=1)
+
+
+def solve_info(dat, tag):
+    """Convergence of the stored solve: from the solution file (run_case.py stores it), else from the RESULT line
+    of results/<tag>.log (solutions written before run_case.py stored it)."""
+    if "info" in dat:
+        return dat["info"]
+    try:
+        line = [l for l in open(f"results/{tag}.log") if l.startswith(f"RESULT {tag} ")][-1].split()
+    except (OSError, IndexError):
+        return None
+    return {"converged": line[line.index("converged") + 1] == "True",
+            "newton_iterations": int(line[line.index("iters") + 1]), "seconds": float(line[line.index("time") + 1])}
 
 
 def fig_cp_validation():
-    """Cp at the 7 stations: default and coarse grids (cached CSVs) vs AGARD AR-138 test 2308."""
+    """Cp at the 7 stations: coarse, default and fine_le grids (cached CSVs) vs AGARD AR-138 test 2308; the RMS
+    in each title is the one of the validation grid (results/VALIDATION.json)."""
     import csv
+    import os
     exp = list(csv.DictReader(open("data/m6_exp_cp.csv")))
-    val = {c["name"]: c for c in json.load(open("results/VALIDATION.json"))["cases"]}
+    vj = json.load(open("results/VALIDATION.json"))
+    val = {c["name"]: c for c in vj["cases"]}
     grids = [("coarse", "coarse grid (0.12M cells)", "#f47230", (0, (4, 2)), 1.2),
-             ("default", "default grid (0.97M cells)", "#257de0", "-", 2.0)]
+             ("default", "default grid (0.97M cells)", "#257de0", "-", 1.6),
+             ("fine_le", "fine_le grid (1.08M cells, LE-clustered)", "#1a1a1a", "-", 1.1)]
+    grids = [g for g in grids if os.path.exists(f"results/{g[0]}_cp_stations.csv")]
     data = {t: list(csv.DictReader(open(f"results/{t}_cp_stations.csv"))) for t, *_ in grids}
     fig, axs = plt.subplots(2, 4, figsize=(15, 7), constrained_layout=True, sharey=True)
     for st, ax in enumerate(axs.flat[:7], 1):
@@ -202,7 +223,7 @@ def fig_cp_validation():
                 mec="#333333", mew=1.0, label="experiment (AGARD AR-138)")
         eta = float(e[0]["eta_corrected"])
         name = next(k for k in val if k.startswith(f"ONERA M6 Cp, station {st} "))
-        ax.set_title(f"η = {eta:.2f}   RMS ΔCp = {val[name]['error']:.3f}", fontsize=10)
+        ax.set_title(f"η = {eta:.2f}   RMS ΔCp = {val[name]['error']:.3f} ({vj.get('grid', 'default')})", fontsize=10)
         ax.set_xlabel("x/c")
         ax.grid(alpha=0.25, lw=0.5)
         for sp in ("top", "right"):
