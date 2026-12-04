@@ -1,0 +1,12 @@
+{
+ "order": 2,
+ "tets": 48609,
+ "unknowns": 338106,
+ "h_max_um": 55.0,
+ "fillet_um": 75.0,
+ "meshed_length_mm": 4.257999999999999,
+ "analytic_feed_each_side_mm": 8.871,
+ "sigma_eff_S_per_m": 5424247.389600863,
+ "Rs_at_fit_ohm": 0.46122163751297,
+ "note": "ports at the meshed feed ends; the remaining straight guide of the 22 mm block is applied as TE10 attenuation exp(-alpha_c L) per side (reflections of a lossy uniform guide are negligible)"
+}

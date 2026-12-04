@@ -1,0 +1,4 @@
+quantity,freq_GHz,uncertainty_GHz,figure,note
+S21_minus10dB_falling,5.96,0.05,Fig. 3.34,"measured dash-dot curve; FD-TD (solid) crosses at 6.14"
+S21_minus10dB_rising,9.59,0.05,Fig. 3.34,"measured and FD-TD curves coincide here"
+S21_minus10dB_second,17.43,0.05,Fig. 3.34,"interpolated between the dot at -9.7 dB and the next dash; analyser rated to 18 GHz"

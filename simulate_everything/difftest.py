@@ -105,7 +105,9 @@ def run(d: Path, meta: dict, rtol: float = 1e-12, timeout_s: int = 1800) -> dict
     lean_in = "\n".join(f"{fn} {' '.join(a)}" for fn, a, _ in cases) + "\n"
     q = subprocess.run([lake(), "env", "lean", "--run", str(srv)], cwd=LEAN_DIR, input=lean_in,
                        capture_output=True, text=True, timeout=timeout_s)
-    outs = [l for l in q.stdout.splitlines() if l.strip() or True]
+    # keep only result lines (bit patterns, or ERROR): compiler messages such as linter warnings may precede them
+    outs = [l for l in q.stdout.splitlines()
+            if l.startswith("ERROR") or (l.strip() == "" or all(t.isdigit() for t in l.split()))]
     if q.returncode != 0 or len(outs) < len(cases):
         res["error"] = f"Lean server failed ({q.returncode}): {(q.stderr or q.stdout)[-800:]}"
         return res

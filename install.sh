@@ -48,7 +48,7 @@ if ! "$VPY" -c 'import torch' 2>/dev/null; then
   fi
 fi
 say "installing simulate (editable) from $REPO"
-"$VPY" -m pip install -q -e "$REPO[dev]"
+"$VPY" -m pip install -q -e "$REPO[dev,fem]"
 
 # ---- Lean 4 + Mathlib (proof checking)
 if [[ $LEAN == 1 ]]; then

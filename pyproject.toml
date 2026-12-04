@@ -14,6 +14,7 @@ dependencies = ["numpy>=1.22", "scipy>=1.8", "matplotlib>=3.5", "torch>=2.0", "p
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
+fem = ["gmsh>=4.11", "pypardiso>=0.4"]      # examples/fem3d: meshing and the MKL library for PARDISO
 
 [project.scripts]
 simulate = "simulate_everything.cli:main"

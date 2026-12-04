@@ -1,0 +1,20 @@
+name: fem3d
+description: >-
+  General 3-D frequency-domain full-wave Maxwell solver (HFSS / Cadence Clarity class): finite elements with
+  first-order Nedelec (Whitney) edge elements on unstructured tetrahedral meshes (gmsh), anisotropic complex
+  materials, PEC (solid and zero-thickness sheets), impedance / first-order absorbing boundaries and uniaxial PML,
+  lumped ports and modal wave ports (2-D vector eigenmode solve on the port face, analytic rectangular-waveguide
+  modes), S-parameters vs frequency, complex-symmetric sparse direct solve (MKL PARDISO). Gradients of any
+  S-parameter output w.r.t. geometry (the coordinates of the structure's defining planes, by mesh morphing) and
+  materials by the exact discrete adjoint (one factorisation serves the forward and adjoint solves).
+domain: electromagnetics
+tags: [electromagnetics, maxwell, fem, finite-element, nedelec, whitney, edge-element, frequency-domain, full-wave,
+       tetrahedral, gmsh, s-parameters, wave-port, eigenmode, lumped-port, pml, absorbing-boundary, waveguide,
+       microstrip, patch-antenna, filter, rf, microwave, pardiso, adjoint, discrete-adjoint, shape-optimization, 3d]
+outputs: [S11_dB, S21_dB, S11_re, S11_im, S21_re, S21_im]
+params: [knots, eps]
+gradient_method: exact discrete adjoint (complex-symmetric FEM matrix; the adjoint solve reuses the PARDISO factorisation), through mesh morphing of the knot planes
+check_outputs: [S11_dB, S21_dB]
+check_wrt: [knots, eps]
+difftest: python difftest.py
+validation: python validate.py

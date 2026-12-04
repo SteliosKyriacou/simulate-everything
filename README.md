@@ -48,7 +48,7 @@ simulate grad path/to/solver --of CL,CD --wrt shape    # gradients of any solver
 
 ## Examples
 
-Each folder's README covers the results, how to run it, and the limits. Two examples are published
+Each folder's README covers the results, how to run it, and the limits. Some examples are published
 **not verified** on purpose: the gate reports what failed, and the tolerances set beforehand are kept.
 
 | solver | example application | validated against (measured data) | gradients | gate |
@@ -57,6 +57,7 @@ Each folder's README covers the results, how to run it, and the limits. Two exam
 | [`md`](examples/md) — Lennard-Jones molecular dynamics | liquid argon at 85 K | neutron-scattering S(Q) (Yarnell 1973), self-diffusion, NIST data: 9/9 cases | trajectory adjoint + fluctuation formula w.r.t. ε, σ | ✅ VERIFIED |
 | [`fdtd`](examples/fdtd) — 3-D Maxwell FDTD, GPU | topology-optimised capacitor; Sheen 1990 microstrip filter | measured filter S-parameters: 7/11 cases | discrete adjoint + reciprocity w.r.t. 16,000 cell densities | ⚠️ NOT VERIFIED: an honest miss, with the audit and a plan |
 | [`rans3d`](examples/rans3d) — 3-D compressible RANS-SST, GPU | ONERA M6 transonic wing, NURBS shape | AGARD AR-138 wind-tunnel pressures, NASA TMR: 10/11 cases | discrete adjoint w.r.t. 480 NURBS parameters | ⚠️ NOT VERIFIED: 1 pressure station misses; audit and plan included |
+| [`fem3d`](examples/fem3d) — 3-D frequency-domain FEM (Nédélec, orders 1–2), wave/lumped ports, PML | patch antenna, 300 GHz waveguide filter, microstrip filter | measured S-parameters (Vandenbosch 2011, Lin & Cheng 2022, Sheen 1990) and six commercial solvers (HFSS, CST, Momentum …): 13/14 cases | discrete adjoint w.r.t. shape knots and permittivity | ⚠️ NOT VERIFIED: patch band centre +3.3 % vs ±3 % (commercial tools +2.0 … +3.7 %) |
 
 | | |
 |---|---|
