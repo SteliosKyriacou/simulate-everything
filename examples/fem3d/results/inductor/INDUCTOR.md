@@ -5,20 +5,20 @@ discrete adjoint of the fem3d FEM solver, starting from a **random density field
 
 **Short answer.**
 
-| design (all at 1 GHz) | copper | L, FEM order 1 | L, FEM order 2 | L, FEM half voxel | L, FDTD | Q (FEM) | self-resonance |
-|---|---|---|---|---|---|---|---|
-| **topology-optimised, random start** | 104 voxels (1.2 %) | **4.36 nH** | **4.61 nH** | **4.59 nH** | **4.29 nH** | 667 | 14.1 GHz |
-| perimeter loop, 2 × 2 voxel wire | 400 voxels (4.4 %) | 4.30 nH | 4.44 nH | 4.45 nH | 4.28 nH | 1286 | 13.0 GHz |
-| perimeter loop, 1 × 1 voxel wire (same copper) | 104 voxels (1.2 %) | **5.64 nH** | **5.92 nH** | **5.89 nH** | **5.56 nH** | 827 | 11.8 GHz |
+| design (all at 1 GHz) | copper | L, order 1 | L, order 2 | L, order 1, half voxel | Q | self-resonance |
+|---|---|---|---|---|---|---|
+| **topology-optimised, random start** | 104 voxels (1.2 %) | **4.36 nH** | **4.61 nH** | **4.59 nH** | 667 | 14.1 GHz |
+| perimeter loop, 2 × 2 voxel wire | 400 voxels (4.4 %) | 4.30 nH | 4.44 nH | 4.45 nH | 1286 | 13.0 GHz |
+| perimeter loop, 1 × 1 voxel wire (same copper) | 104 voxels (1.2 %) | **5.64 nH** | **5.92 nH** | **5.89 nH** | 827 | 11.8 GHz |
 
-- The optimised design matches or slightly beats the 2 × 2-wire perimeter loop (+0.3 % in FDTD to +3.7 % in
-  second-order FEM) **with a quarter of the copper**.
+- The optimised design matches or slightly beats the 2 × 2-wire perimeter loop (+1.3 % at order 1, +3.7 % at
+  order 2, +3.1 % on half-size voxels) **with a quarter of the copper**.
 - It does **not** beat the obvious design at equal copper. A perimeter loop made from the same 1-voxel wire has
-  **29 % more inductance** (the optimised design reaches 77–78 % of it in every solver and discretisation).
+  **29 % more inductance** (the optimised design reaches 77–78 % of it at every discretisation).
   The optimiser found a local optimum: a single turn that encloses less area than the box allows.
 - Every number is from the binary (copper/air) design: thresholded, made face-connected, floating metal removed.
-- Two independent solvers (FEM, and the FDTD solver of `examples/fdtd`) and three discretisations agree to
-  1–7 %, and the ranking of the three designs is the same in all of them.
+- All numbers are from the fem3d FEM solver, the one used in the optimisation. The three discretisations
+  (Nédélec order 1 and 2, and order 1 on voxels split in 8) agree to 6 %, and rank the three designs the same.
 
 The runs that got here failed in instructive ways, recorded in §4.
 
@@ -80,15 +80,10 @@ The steps of the run:
 | check | result |
 |---|---|
 | adjoint gradient vs central finite differences | agreement to 1e-7 (the finite-difference noise floor), `tests/test_inductor.py` |
-| FEM vs FDTD on a hand-made hairpin | 2.270 vs 2.263 nH (0.3 %) |
-| FEM vs FDTD, final designs | optimised 4.36 / 4.29 nH (1.7 %); 2 × 2 loop 4.30 / 4.28 nH (0.7 %); 1 × 1 loop 5.64 / 5.56 nH (1.5 %) |
 | discretisation (order 1 → order 2 → half voxel) | optimised 4.36 → 4.61 → 4.59 nH; references move the same way (+3 to +5 %) |
 | frequency | 100 MHz → 1 GHz: 4.347 → 4.358 nH; self-resonance 14.1 GHz |
 | binarisation | binary design (ρ > 0.5 → copper) 4.49 nH, blueprint 4.50 nH |
 | connectivity | see below: 18 voxels added, 242 floating voxels removed → 4.36 nH |
-
-The FDTD rows use 1 × 1 voxel ports, the only kind the FDTD solver has, with a short copper via above each port.
-FEM is run on that same geometry for the comparison, so these FEM numbers differ slightly from the main table.
 
 **Corner contacts, and what was done about them.** In an edge-element FEM, two metal voxels that touch only
 along an edge or at a corner share edges whose tangential field is zero. They sit at the same potential, so the
@@ -99,8 +94,9 @@ The thresholded design used such contacts at 18 places, including where the loop
 from 4.49 to 4.355 nH (−3 %). Then 242 voxels of floating metal (pieces touching neither terminal, among them a
 block near the centre) are removed, which changes L by +0.003 nH.
 
-**Q** is indicative only. The skin depth of copper at 1 GHz (2 µm) is 50 times smaller than a voxel, so both
-solvers underestimate the conductor loss. They disagree on R by 2×, while agreeing on L to 2 %.
+**Q** is indicative only. The skin depth of copper at 1 GHz (2 µm) is 50 times smaller than a voxel, so the
+current spreads over a whole voxel layer and the conductor loss is not resolved; L is not affected (the field
+inside the copper is negligible either way).
 
 ![frequency sweep](inductor_sweep.png)
 
@@ -151,9 +147,6 @@ limit, would likely move it outward.
 Multi-turn coils, which would beat any single turn, need a crossover in 3-D. None of the runs found one from a
 random start.
 
-The fdtd capacitor (`examples/fdtd/results/REPORT.md` §4) showed the same pattern: the topology-optimised
-capacitor was beaten by an equal-volume comb.
-
 ## 6. Reproduce
 
 ```bash
@@ -162,7 +155,6 @@ python optimize_inductor.py --out results/inductor/opt_gentle --iters 440 --move
     --robust 0.05 --beta "0:1,150:1.25,170:1.5,190:2,210:2.5,230:3,250:4,270:5,290:6,310:8,330:10,350:12,370:16,390:20,410:26,425:32"
 python render_inductor.py results/inductor/opt_gentle --live      # GIF, one frame per iteration, while it runs
 python analyze_inductor.py results/inductor/opt_gentle            # binary design, bridging, sweep, order 2, half voxel, references
-python crosscheck_fdtd.py results/inductor/opt_gentle/rho_binary.npy --out results/inductor/opt_gentle/crosscheck_binary.json
 python make_inductor_figures.py results/inductor/opt_gentle
 ```
 
@@ -170,12 +162,11 @@ Files in `results/inductor/`:
 - `opt_gentle/`, the final run:
   - `x_final.npy` (design variables) and `rho_binary.npy` (the verified copper design)
   - `history.npz` (density at every iteration) and `optimisation.gif`
-  - `analysis.json`, `reference_1x1.json` and `crosscheck_*.json`
+  - `analysis.json` and `reference_1x1.json`
 - the other runs: `config.json`, `metrics.npz` (per-iteration L, β, volume), `final_frame.png` and their logs.
 
 Code:
 - `inductor.py`: geometry, parameterisation, network quantities
 - `optimize_inductor.py`: the optimiser driver
 - `analyze_inductor.py`: binarisation, bridging, convergence checks, references
-- `crosscheck_fdtd.py`: FEM vs FDTD
 - `render_inductor.py` and `make_inductor_figures.py`: GIF and figures
