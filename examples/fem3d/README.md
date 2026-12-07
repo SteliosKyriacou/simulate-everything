@@ -72,6 +72,17 @@ of every S-parameter with respect to geometry and materials, open source.
 
 Field plots: `results/patch_fields.png`, `results/lowpass_fields.png`, `results/iris_fields.png`.
 
+## Showcase: inductor topology optimisation (`results/inductor/INDUCTOR.md`)
+
+Two-port inductor with both terminals on the same side, optimised from a random density field with the exact
+discrete adjoint: 9,000 voxels, 230k unknowns, 440 MMA iterations (`inductor.py`, `optimize_inductor.py`; GIF
+with every iteration: `results/inductor/opt_gentle/optimisation.gif`). The copper design reaches 4.36 nH at 1 GHz
+(FDTD cross-check 4.29 nH). It matches a 2 × 2-wire perimeter loop with a quarter of the copper, but a perimeter
+loop made of the same 1-voxel wire gives 5.64 nH, so the optimiser stopped in a local optimum. The write-up covers
+six formulations and why five of them failed.
+
+![inductor](results/inductor/inductor_design.png)
+
 ## Run it
 
 ```bash

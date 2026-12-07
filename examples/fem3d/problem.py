@@ -60,6 +60,8 @@ class Problem:
     pml: object = None                            # callable(centroids (T,3) np) -> stretch s (T,3) complex or None
     pec_tags: tuple = ()                          # region tags that are solid PEC (their dofs are removed)
     order: int = 1
+    eps_tet: object = None                        # optional (T,) complex torch: eps_r per tetrahedron (overrides
+                                                  # the region table; used by topology optimisation)
 
     def __post_init__(self):
         m, o = self.mesh, self.order
@@ -85,6 +87,8 @@ class Problem:
         pos = torch.as_tensor(np.searchsorted(keys, tags))
         assert np.all(np.asarray(keys)[pos.numpy()] == tags), "a region tag has no material"
         eps = table_e[pos][:, None].expand(-1, 3)
+        if self.eps_tet is not None:
+            eps = _cx(self.eps_tet)[:, None].expand(-1, 3)
         mu = table_u[pos][:, None].expand(-1, 3)
         if self.pml is not None:
             xc = X[m.tets].mean(1).detach().numpy()
@@ -137,7 +141,7 @@ class Problem:
         eps, nu = self.tet_materials(X)
         vals, idx = [], []
         key = (X.data_ptr(), X._version, tuple(X.shape))
-        need_grad = X.requires_grad or eps.requires_grad or nu.requires_grad
+        need_grad = X.requires_grad or eps.requires_grad or nu.requires_grad or self.eps_tet is not None
         cache = getattr(self, "_elem", None)
         if need_grad or cache is None or cache[0] != key:
             Se, Me = fem.tet_matrices(m, X, eps, nu, o)            # frequency independent: cached across freqs

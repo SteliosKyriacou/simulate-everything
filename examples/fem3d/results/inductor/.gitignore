@@ -1,0 +1,8 @@
+# Exploratory runs keep config.json, metrics.npz (per-iteration L, beta, volume), x_*.npy, final_frame.png and
+# their logs; the final run (opt_gentle) also keeps its full density history and the per-iteration GIF.
+*/state.npz
+*.render.log
+opt*/history.npz
+!opt_gentle/history.npz
+opt*/optimisation.gif
+!opt_gentle/optimisation.gif

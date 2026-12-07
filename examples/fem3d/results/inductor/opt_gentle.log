@@ -1,0 +1,444 @@
+design (30, 30, 10) = 9000 voxels, 205884 tets, 230039 unknowns
+optimize_inductor.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  g, dg = float(vol) / a.vfrac - 1.0, gv.numpy().ravel() / a.vfrac
+it    0 beta   1.0 sf 4e+01 L    0.4454 nH copies [0.4877 0.4734] blue   0.4802 bin    0.550 Q      7.3 vol 0.4981 lam 1e+12 13.7s
+it    1 beta   1.0 sf 4e+01 L    0.5889 nH copies [0.6384 0.6122] blue      nan bin      nan Q      nan vol 0.3499 lam 1e+12 7.4s
+it    2 beta   1.0 sf 4e+01 L    0.6846 nH copies [0.7197 0.7189] blue      nan bin      nan Q      nan vol 0.2299 lam 0.0187 7.6s
+it    3 beta   1.0 sf 4e+01 L    0.8804 nH copies [0.9208 0.9098] blue      nan bin      nan Q      nan vol 0.2300 lam 0 7.6s
+it    4 beta   1.0 sf 4e+01 L    1.0112 nH copies [1.056  1.0375] blue      nan bin      nan Q      nan vol 0.2007 lam 0 7.4s
+it    5 beta   1.0 sf 4e+01 L    1.1419 nH copies [1.1871 1.1678] blue      nan bin      nan Q      nan vol 0.1670 lam 0 7.9s
+it    6 beta   1.0 sf 4e+01 L    1.3149 nH copies [1.3645 1.338 ] blue      nan bin      nan Q      nan vol 0.1370 lam 0 7.9s
+it    7 beta   1.0 sf 4e+01 L    1.4617 nH copies [1.5053 1.4888] blue      nan bin      nan Q      nan vol 0.1110 lam 0 7.5s
+it    8 beta   1.0 sf 4e+01 L    1.6067 nH copies [1.6515 1.633 ] blue      nan bin      nan Q      nan vol 0.0933 lam 0 7.4s
+it    9 beta   1.0 sf 4e+01 L    1.7538 nH copies [1.7986 1.78  ] blue      nan bin      nan Q      nan vol 0.0805 lam 0 7.6s
+it   10 beta   1.0 sf 4e+01 L    1.8742 nH copies [1.9159 1.9027] blue   1.9098 bin    1.873 Q      4.9 vol 0.0724 lam 0 13.3s
+it   11 beta   1.0 sf 4e+01 L    1.9350 nH copies [1.9711 1.9683] blue      nan bin      nan Q      nan vol 0.0694 lam 0 7.7s
+it   12 beta   1.0 sf 4e+01 L    1.9876 nH copies [2.0272 2.0177] blue      nan bin      nan Q      nan vol 0.0700 lam 0 7.6s
+it   13 beta   1.0 sf 4e+01 L    2.0211 nH copies [2.0565 2.055 ] blue      nan bin      nan Q      nan vol 0.0723 lam 0 7.7s
+it   14 beta   1.0 sf 4e+01 L    2.0475 nH copies [2.0855 2.0791] blue      nan bin      nan Q      nan vol 0.0744 lam 0 7.5s
+it   15 beta   1.0 sf 4e+01 L    2.0674 nH copies [2.1027 2.1016] blue      nan bin      nan Q      nan vol 0.0766 lam 0 7.5s
+it   16 beta   1.0 sf 4e+01 L    2.0987 nH copies [2.1361 2.1308] blue      nan bin      nan Q      nan vol 0.0797 lam 0 7.5s
+it   17 beta   1.0 sf 4e+01 L    2.1348 nH copies [2.1721 2.167 ] blue      nan bin      nan Q      nan vol 0.0816 lam 0 7.7s
+it   18 beta   1.0 sf 4e+01 L    2.1717 nH copies [2.2097 2.2033] blue      nan bin      nan Q      nan vol 0.0845 lam 0 7.4s
+it   19 beta   1.0 sf 4e+01 L    2.1987 nH copies [2.2361 2.2308] blue      nan bin      nan Q      nan vol 0.0865 lam 0 7.4s
+it   20 beta   1.0 sf 4e+01 L    2.2196 nH copies [2.2568 2.2519] blue   2.2549 bin -913.183 Q      3.1 vol 0.0887 lam 0 13.4s
+it   21 beta   1.0 sf 4e+01 L    2.2532 nH copies [2.2902 2.2856] blue      nan bin      nan Q      nan vol 0.0915 lam 0 7.5s
+it   22 beta   1.0 sf 4e+01 L    2.3031 nH copies [2.3425 2.3334] blue      nan bin      nan Q      nan vol 0.0932 lam 0 7.7s
+it   23 beta   1.0 sf 4e+01 L    2.3496 nH copies [2.3874 2.3814] blue      nan bin      nan Q      nan vol 0.0949 lam 0 7.6s
+it   24 beta   1.0 sf 4e+01 L    2.3747 nH copies [2.4127 2.4062] blue      nan bin      nan Q      nan vol 0.0956 lam 0 7.5s
+it   25 beta   1.0 sf 4e+01 L    2.3907 nH copies [2.4266 2.4241] blue      nan bin      nan Q      nan vol 0.0968 lam 0 7.4s
+it   26 beta   1.0 sf 4e+01 L    2.4264 nH copies [2.4648 2.4575] blue      nan bin      nan Q      nan vol 0.0982 lam 0 7.4s
+it   27 beta   1.0 sf 4e+01 L    2.4555 nH copies [2.4914 2.4889] blue      nan bin      nan Q      nan vol 0.0985 lam 0 7.5s
+it   28 beta   1.0 sf 4e+01 L    2.4788 nH copies [2.5172 2.51  ] blue      nan bin      nan Q      nan vol 0.0997 lam 0 7.4s
+it   29 beta   1.0 sf 4e+01 L    2.4872 nH copies [2.5211 2.5225] blue      nan bin      nan Q      nan vol 0.0983 lam 0 7.5s
+it   30 beta   1.0 sf 4e+01 L    2.5026 nH copies [2.5426 2.5324] blue   2.5381 bin    2.443 Q      4.4 vol 0.1006 lam 0 13.7s
+it   31 beta   1.0 sf 4e+01 L    2.5182 nH copies [2.5512 2.5545] blue      nan bin      nan Q      nan vol 0.0996 lam 0 7.4s
+it   32 beta   1.0 sf 4e+01 L    2.5569 nH copies [2.5957 2.5878] blue      nan bin      nan Q      nan vol 0.1012 lam 0 7.6s
+it   33 beta   1.0 sf 4e+01 L    2.5710 nH copies [2.6066 2.6047] blue      nan bin      nan Q      nan vol 0.1001 lam 0 7.4s
+it   34 beta   1.0 sf 4e+01 L    2.5819 nH copies [2.6185 2.6146] blue      nan bin      nan Q      nan vol 0.1008 lam 0 7.7s
+it   35 beta   1.0 sf 4e+01 L    2.5942 nH copies [2.6301 2.6276] blue      nan bin      nan Q      nan vol 0.1003 lam 0 7.4s
+it   36 beta   1.0 sf 4e+01 L    2.6066 nH copies [2.6426 2.64  ] blue      nan bin      nan Q      nan vol 0.1007 lam 0 7.9s
+it   37 beta   1.0 sf 4e+01 L    2.6306 nH copies [2.667  2.6635] blue      nan bin      nan Q      nan vol 0.1013 lam 0 7.4s
+it   38 beta   1.0 sf 4e+01 L    2.6547 nH copies [2.6925 2.6865] blue      nan bin      nan Q      nan vol 0.1024 lam 0 7.5s
+it   39 beta   1.0 sf 4e+01 L    2.6739 nH copies [2.7106 2.7065] blue      nan bin      nan Q      nan vol 0.1025 lam 0 7.4s
+it   40 beta   1.0 sf 4e+01 L    2.6902 nH copies [2.7277 2.7223] blue   2.7256 bin    2.637 Q      3.1 vol 0.1031 lam 0 13.6s
+it   41 beta   1.0 sf 4e+01 L    2.7174 nH copies [2.7541 2.75  ] blue      nan bin      nan Q      nan vol 0.1023 lam 0 7.3s
+it   42 beta   1.0 sf 4e+01 L    2.7553 nH copies [2.7937 2.7865] blue      nan bin      nan Q      nan vol 0.1042 lam 0 7.8s
+it   43 beta   1.0 sf 4e+01 L    2.7828 nH copies [2.8202 2.8149] blue      nan bin      nan Q      nan vol 0.1024 lam 0 7.4s
+it   44 beta   1.0 sf 4e+01 L    2.8170 nH copies [2.8566 2.8471] blue      nan bin      nan Q      nan vol 0.1041 lam 0 7.6s
+it   45 beta   1.0 sf 4e+01 L    2.8445 nH copies [2.8814 2.8771] blue      nan bin      nan Q      nan vol 0.1023 lam 0 7.7s
+it   46 beta   1.0 sf 4e+01 L    2.8705 nH copies [2.9097 2.9009] blue      nan bin      nan Q      nan vol 0.1041 lam 0 7.6s
+it   47 beta   1.0 sf 4e+01 L    2.8814 nH copies [2.9153 2.9167] blue      nan bin      nan Q      nan vol 0.1028 lam 0 7.5s
+it   48 beta   1.0 sf 4e+01 L    2.9096 nH copies [2.9503 2.939 ] blue      nan bin      nan Q      nan vol 0.1054 lam 0 7.4s
+it   49 beta   1.0 sf 4e+01 L    2.9258 nH copies [2.9595 2.9615] blue      nan bin      nan Q      nan vol 0.1039 lam 0 7.6s
+it   50 beta   1.0 sf 4e+01 L    2.9586 nH copies [3.0001 2.9873] blue   2.9946 bin    2.914 Q      3.8 vol 0.1067 lam 0 13.3s
+it   51 beta   1.0 sf 4e+01 L    2.9720 nH copies [3.0047 3.0087] blue      nan bin      nan Q      nan vol 0.1042 lam 0 7.7s
+it   52 beta   1.0 sf 4e+01 L    2.9935 nH copies [3.0337 3.0233] blue      nan bin      nan Q      nan vol 0.1063 lam 0 7.5s
+it   53 beta   1.0 sf 4e+01 L    3.0141 nH copies [3.0481 3.0494] blue      nan bin      nan Q      nan vol 0.1052 lam 0 7.6s
+it   54 beta   1.0 sf 4e+01 L    3.0582 nH copies [3.0987 3.0877] blue      nan bin      nan Q      nan vol 0.1063 lam 0 7.5s
+it   55 beta   1.0 sf 4e+01 L    3.0905 nH copies [3.1272 3.1232] blue      nan bin      nan Q      nan vol 0.1047 lam 0 7.7s
+it   56 beta   1.0 sf 4e+01 L    3.1164 nH copies [3.1573 3.1455] blue      nan bin      nan Q      nan vol 0.1063 lam 0 7.6s
+it   57 beta   1.0 sf 4e+01 L    3.1285 nH copies [3.1643 3.1619] blue      nan bin      nan Q      nan vol 0.1044 lam 0 7.5s
+it   58 beta   1.0 sf 4e+01 L    3.1441 nH copies [3.1834 3.1745] blue      nan bin      nan Q      nan vol 0.1062 lam 0 7.7s
+it   59 beta   1.0 sf 4e+01 L    3.1585 nH copies [3.1957 3.1908] blue      nan bin      nan Q      nan vol 0.1050 lam 0 7.6s
+it   60 beta   1.0 sf 4e+01 L    3.1835 nH copies [3.222  3.2146] blue   3.2193 bin    3.134 Q      2.9 vol 0.1061 lam 0 13.4s
+it   61 beta   1.0 sf 4e+01 L    3.2114 nH copies [3.249  3.2433] blue      nan bin      nan Q      nan vol 0.1051 lam 0 7.3s
+it   62 beta   1.0 sf 4e+01 L    3.2298 nH copies [3.2689 3.2604] blue      nan bin      nan Q      nan vol 0.1071 lam 0 7.5s
+it   63 beta   1.0 sf 4e+01 L    3.2388 nH copies [3.2759 3.2712] blue      nan bin      nan Q      nan vol 0.1059 lam 0 7.6s
+it   64 beta   1.0 sf 4e+01 L    3.2579 nH copies [3.2959 3.2894] blue      nan bin      nan Q      nan vol 0.1080 lam 0 7.6s
+it   65 beta   1.0 sf 4e+01 L    3.2865 nH copies [3.3236 3.3189] blue      nan bin      nan Q      nan vol 0.1064 lam 0 7.6s
+it   66 beta   1.0 sf 4e+01 L    3.3056 nH copies [3.3434 3.3373] blue      nan bin      nan Q      nan vol 0.1084 lam 0 7.7s
+it   67 beta   1.0 sf 4e+01 L    3.3177 nH copies [3.3545 3.3504] blue      nan bin      nan Q      nan vol 0.1081 lam 0 7.4s
+it   68 beta   1.0 sf 4e+01 L    3.3322 nH copies [3.3705 3.3634] blue      nan bin      nan Q      nan vol 0.1094 lam 0 7.4s
+it   69 beta   1.0 sf 4e+01 L    3.3512 nH copies [3.388  3.3838] blue      nan bin      nan Q      nan vol 0.1085 lam 0 7.7s
+it   70 beta   1.0 sf 4e+01 L    3.3779 nH copies [3.4167 3.4087] blue   3.4139 bin    3.311 Q      3.0 vol 0.1099 lam 0 13.5s
+it   71 beta   1.0 sf 4e+01 L    3.3921 nH copies [3.4283 3.4253] blue      nan bin      nan Q      nan vol 0.1078 lam 0 7.7s
+it   72 beta   1.0 sf 4e+01 L    3.4032 nH copies [3.4416 3.4345] blue      nan bin      nan Q      nan vol 0.1094 lam 0 7.4s
+it   73 beta   1.0 sf 4e+01 L    3.4224 nH copies [3.4595 3.4548] blue      nan bin      nan Q      nan vol 0.1079 lam 0 7.6s
+it   74 beta   1.0 sf 4e+01 L    3.4521 nH copies [3.4914 3.4826] blue      nan bin      nan Q      nan vol 0.1090 lam 0 7.5s
+it   75 beta   1.0 sf 4e+01 L    3.4700 nH copies [3.5062 3.5032] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.7s
+it   76 beta   1.0 sf 4e+01 L    3.4800 nH copies [3.5189 3.5108] blue      nan bin      nan Q      nan vol 0.1090 lam 0 7.3s
+it   77 beta   1.0 sf 4e+01 L    3.4858 nH copies [3.5201 3.5207] blue      nan bin      nan Q      nan vol 0.1070 lam 0 7.7s
+it   78 beta   1.0 sf 4e+01 L    3.5116 nH copies [3.5518 3.5413] blue      nan bin      nan Q      nan vol 0.1090 lam 0 7.3s
+it   79 beta   1.0 sf 4e+01 L    3.5346 nH copies [3.5713 3.5672] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.5s
+it   80 beta   1.0 sf 4e+01 L    3.5620 nH copies [3.6032 3.5908] blue   3.5983 bin    3.482 Q      3.2 vol 0.1087 lam 0 13.5s
+it   81 beta   1.0 sf 4e+01 L    3.5801 nH copies [3.6156 3.6139] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.5s
+it   82 beta   1.0 sf 4e+01 L    3.6109 nH copies [3.6521 3.6398] blue      nan bin      nan Q      nan vol 0.1088 lam 0 7.4s
+it   83 beta   1.0 sf 4e+01 L    3.6274 nH copies [3.663  3.6612] blue      nan bin      nan Q      nan vol 0.1077 lam 0 7.5s
+it   84 beta   1.0 sf 4e+01 L    3.6465 nH copies [3.6872 3.6758] blue      nan bin      nan Q      nan vol 0.1089 lam 0 7.5s
+it   85 beta   1.0 sf 4e+01 L    3.6456 nH copies [3.6792 3.6814] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.5s
+it   86 beta   1.0 sf 4e+01 L    3.6604 nH copies [3.7012 3.6896] blue      nan bin      nan Q      nan vol 0.1084 lam 0 7.4s
+it   87 beta   1.0 sf 4e+01 L    3.6660 nH copies [3.7004 3.7008] blue      nan bin      nan Q      nan vol 0.1077 lam 0 7.6s
+it   88 beta   1.0 sf 4e+01 L    3.6766 nH copies [3.7172 3.706 ] blue      nan bin      nan Q      nan vol 0.1079 lam 0 7.5s
+it   89 beta   1.0 sf 4e+01 L    3.6772 nH copies [3.711  3.7128] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.5s
+it   90 beta   1.0 sf 4e+01 L    3.6854 nH copies [3.7262 3.7146] blue   3.7218 bin    3.589 Q      3.1 vol 0.1078 lam 0 13.7s
+it   91 beta   1.0 sf 4e+01 L    3.6854 nH copies [3.7199 3.7203] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.3s
+it   92 beta   1.0 sf 4e+01 L    3.6969 nH copies [3.7359 3.7276] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.6s
+it   93 beta   1.0 sf 4e+01 L    3.7005 nH copies [3.7364 3.7339] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.5s
+it   94 beta   1.0 sf 4e+01 L    3.7061 nH copies [3.7439 3.7377] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.5s
+it   95 beta   1.0 sf 4e+01 L    3.7090 nH copies [3.7454 3.7419] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.5s
+it   96 beta   1.0 sf 4e+01 L    3.7152 nH copies [3.7535 3.7464] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.7s
+it   97 beta   1.0 sf 4e+01 L    3.7203 nH copies [3.7564 3.7535] blue      nan bin      nan Q      nan vol 0.1072 lam 0 7.6s
+it   98 beta   1.0 sf 4e+01 L    3.7242 nH copies [3.7623 3.7557] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.5s
+it   99 beta   1.0 sf 4e+01 L    3.7262 nH copies [3.7623 3.7595] blue      nan bin      nan Q      nan vol 0.1070 lam 0 7.6s
+it  100 beta   1.0 sf 4e+01 L    3.7285 nH copies [3.7663 3.7602] blue   3.7646 bin    3.623 Q      2.9 vol 0.1074 lam 0 13.5s
+it  101 beta   1.0 sf 4e+01 L    3.7283 nH copies [3.7634 3.7625] blue      nan bin      nan Q      nan vol 0.1070 lam 0 7.6s
+it  102 beta   1.0 sf 4e+01 L    3.7366 nH copies [3.7752 3.7676] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.6s
+it  103 beta   1.0 sf 4e+01 L    3.7474 nH copies [3.7844 3.7798] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.4s
+it  104 beta   1.0 sf 4e+01 L    3.7641 nH copies [3.8031 3.7948] blue      nan bin      nan Q      nan vol 0.1074 lam 0 7.4s
+it  105 beta   1.0 sf 4e+01 L    3.7781 nH copies [3.8163 3.8093] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.4s
+it  106 beta   1.0 sf 4e+01 L    3.7853 nH copies [3.8243 3.816 ] blue      nan bin      nan Q      nan vol 0.1073 lam 0 7.4s
+it  107 beta   1.0 sf 4e+01 L    3.7866 nH copies [3.8232 3.8195] blue      nan bin      nan Q      nan vol 0.1070 lam 0 7.5s
+it  108 beta   1.0 sf 4e+01 L    3.7931 nH copies [3.8319 3.824 ] blue      nan bin      nan Q      nan vol 0.1074 lam 0 7.8s
+it  109 beta   1.0 sf 4e+01 L    3.7929 nH copies [3.8286 3.8266] blue      nan bin      nan Q      nan vol 0.1068 lam 0 7.4s
+it  110 beta   1.0 sf 4e+01 L    3.8004 nH copies [3.8391 3.8312] blue   3.8366 bin    3.679 Q      2.9 vol 0.1076 lam 0 13.2s
+it  111 beta   1.0 sf 4e+01 L    3.8054 nH copies [3.8418 3.8383] blue      nan bin      nan Q      nan vol 0.1072 lam 0 7.6s
+it  112 beta   1.0 sf 4e+01 L    3.8175 nH copies [3.8565 3.8482] blue      nan bin      nan Q      nan vol 0.1078 lam 0 7.6s
+it  113 beta   1.0 sf 4e+01 L    3.8303 nH copies [3.8672 3.8628] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.6s
+it  114 beta   1.0 sf 4e+01 L    3.8457 nH copies [3.8848 3.8763] blue      nan bin      nan Q      nan vol 0.1077 lam 0 7.4s
+it  115 beta   1.0 sf 4e+01 L    3.8579 nH copies [3.8947 3.8904] blue      nan bin      nan Q      nan vol 0.1074 lam 0 7.7s
+it  116 beta   1.0 sf 4e+01 L    3.8734 nH copies [3.9123 3.9041] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.4s
+it  117 beta   1.0 sf 4e+01 L    3.8809 nH copies [3.9177 3.9135] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.3s
+it  118 beta   1.0 sf 4e+01 L    3.8864 nH copies [3.924  3.9182] blue      nan bin      nan Q      nan vol 0.1078 lam 0 7.5s
+it  119 beta   1.0 sf 4e+01 L    3.8891 nH copies [3.9257 3.9219] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.6s
+it  120 beta   1.0 sf 4e+01 L    3.8945 nH copies [3.9315 3.9269] blue   3.9307 bin    3.779 Q      2.8 vol 0.1078 lam 0 13.5s
+it  121 beta   1.0 sf 4e+01 L    3.8999 nH copies [3.9368 3.9325] blue      nan bin      nan Q      nan vol 0.1086 lam 0 7.4s
+it  122 beta   1.0 sf 4e+01 L    3.9042 nH copies [3.942 3.936] blue      nan bin      nan Q      nan vol 0.1080 lam 0 7.6s
+it  123 beta   1.0 sf 4e+01 L    3.9048 nH copies [3.9408 3.9381] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.6s
+it  124 beta   1.0 sf 4e+01 L    3.9078 nH copies [3.946 3.939] blue      nan bin      nan Q      nan vol 0.1081 lam 0 7.6s
+it  125 beta   1.0 sf 4e+01 L    3.9064 nH copies [3.9421 3.9401] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.5s
+it  126 beta   1.0 sf 4e+01 L    3.9107 nH copies [3.9495 3.9415] blue      nan bin      nan Q      nan vol 0.1085 lam 0 7.7s
+it  127 beta   1.0 sf 4e+01 L    3.9131 nH copies [3.9489 3.9465] blue      nan bin      nan Q      nan vol 0.1076 lam 0 7.5s
+it  128 beta   1.0 sf 4e+01 L    3.9206 nH copies [3.9599 3.9509] blue      nan bin      nan Q      nan vol 0.1084 lam 0 7.6s
+it  129 beta   1.0 sf 4e+01 L    3.9273 nH copies [3.964 3.96 ] blue      nan bin      nan Q      nan vol 0.1078 lam 0 7.7s
+it  130 beta   1.0 sf 4e+01 L    3.9332 nH copies [3.9721 3.9639] blue   3.9695 bin    3.810 Q      2.8 vol 0.1083 lam 0 13.3s
+it  131 beta   1.0 sf 4e+01 L    3.9389 nH copies [3.9766 3.9707] blue      nan bin      nan Q      nan vol 0.1080 lam 0 7.6s
+it  132 beta   1.0 sf 4e+01 L    3.9440 nH copies [3.9819 3.9756] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.4s
+it  133 beta   1.0 sf 4e+01 L    3.9489 nH copies [3.9862 3.9811] blue      nan bin      nan Q      nan vol 0.1080 lam 0 7.7s
+it  134 beta   1.0 sf 4e+01 L    3.9546 nH copies [3.9924 3.9862] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.7s
+it  135 beta   1.0 sf 4e+01 L    3.9637 nH copies [4.0015 3.9954] blue      nan bin      nan Q      nan vol 0.1081 lam 0 7.6s
+it  136 beta   1.0 sf 4e+01 L    3.9780 nH copies [4.0161 4.0094] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.7s
+it  137 beta   1.0 sf 4e+01 L    3.9943 nH copies [4.0319 4.0262] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.6s
+it  138 beta   1.0 sf 4e+01 L    4.0050 nH copies [4.0429 4.0367] blue      nan bin      nan Q      nan vol 0.1084 lam 0 7.5s
+it  139 beta   1.0 sf 4e+01 L    4.0113 nH copies [4.0471 4.0448] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.4s
+it  140 beta   1.0 sf 4e+01 L    4.0205 nH copies [4.0596 4.0511] blue   4.0570 bin    3.894 Q      2.9 vol 0.1087 lam 0 13.4s
+it  141 beta   1.0 sf 4e+01 L    4.0277 nH copies [4.0629 4.0618] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.5s
+it  142 beta   1.0 sf 4e+01 L    4.0494 nH copies [4.0883 4.0802] blue      nan bin      nan Q      nan vol 0.1086 lam 0 7.7s
+it  143 beta   1.0 sf 4e+01 L    4.0674 nH copies [4.1044 4.0999] blue      nan bin      nan Q      nan vol 0.1087 lam 0 7.5s
+it  144 beta   1.0 sf 4e+01 L    4.0859 nH copies [4.1257 4.1158] blue      nan bin      nan Q      nan vol 0.1087 lam 0 7.6s
+it  145 beta   1.0 sf 4e+01 L    4.1027 nH copies [4.1398 4.135 ] blue      nan bin      nan Q      nan vol 0.1086 lam 0 7.6s
+it  146 beta   1.0 sf 4e+01 L    4.1289 nH copies [4.1679 4.1595] blue      nan bin      nan Q      nan vol 0.1088 lam 0 7.8s
+it  147 beta   1.0 sf 4e+01 L    4.1515 nH copies [4.1903 4.1824] blue      nan bin      nan Q      nan vol 0.1083 lam 0 7.4s
+it  148 beta   1.0 sf 4e+01 L    4.1678 nH copies [4.2052 4.1999] blue      nan bin      nan Q      nan vol 0.1075 lam 0 7.5s
+it  149 beta   1.0 sf 4e+01 L    4.1797 nH copies [4.2182 4.2107] blue      nan bin      nan Q      nan vol 0.1082 lam 0 7.6s
+it  150 beta   1.2 sf 4e+01 L    4.2000 nH copies [4.2379 4.2316] blue   4.2387 bin    4.084 Q      2.6 vol 0.1044 lam 0 13.4s
+it  151 beta   1.2 sf 4e+01 L    4.2096 nH copies [4.249  4.2399] blue      nan bin      nan Q      nan vol 0.1048 lam 0 7.6s
+it  152 beta   1.2 sf 4e+01 L    4.2182 nH copies [4.2532 4.2525] blue      nan bin      nan Q      nan vol 0.1039 lam 0 7.4s
+it  153 beta   1.2 sf 4e+01 L    4.2282 nH copies [4.27   4.2567] blue      nan bin      nan Q      nan vol 0.1045 lam 0 7.7s
+it  154 beta   1.2 sf 4e+01 L    4.2345 nH copies [4.2671 4.2713] blue      nan bin      nan Q      nan vol 0.1029 lam 0 7.4s
+it  155 beta   1.2 sf 4e+01 L    4.2427 nH copies [4.286 4.27 ] blue      nan bin      nan Q      nan vol 0.1049 lam 0 7.7s
+it  156 beta   1.2 sf 4e+01 L    4.2424 nH copies [4.2734 4.2811] blue      nan bin      nan Q      nan vol 0.1025 lam 0 7.7s
+it  157 beta   1.2 sf 4e+01 L    4.2499 nH copies [4.2939 4.2767] blue      nan bin      nan Q      nan vol 0.1048 lam 0 7.4s
+it  158 beta   1.2 sf 4e+01 L    4.2429 nH copies [4.2731 4.2825] blue      nan bin      nan Q      nan vol 0.1029 lam 0 7.4s
+it  159 beta   1.2 sf 4e+01 L    4.2538 nH copies [4.2965 4.2815] blue      nan bin      nan Q      nan vol 0.1052 lam 0 7.7s
+it  160 beta   1.2 sf 4e+01 L    4.2528 nH copies [4.286  4.2889] blue   4.2917 bin -388.276 Q      2.4 vol 0.1035 lam 0 13.4s
+it  161 beta   1.2 sf 4e+01 L    4.2614 nH copies [4.3027 4.2903] blue      nan bin      nan Q      nan vol 0.1050 lam 0 7.7s
+it  162 beta   1.2 sf 4e+01 L    4.2629 nH copies [4.2986 4.2964] blue      nan bin      nan Q      nan vol 0.1043 lam 0 7.3s
+it  163 beta   1.2 sf 4e+01 L    4.2695 nH copies [4.3098 4.2991] blue      nan bin      nan Q      nan vol 0.1051 lam 0 7.4s
+it  164 beta   1.2 sf 4e+01 L    4.2729 nH copies [4.31   4.3052] blue      nan bin      nan Q      nan vol 0.1049 lam 0 7.8s
+it  165 beta   1.2 sf 4e+01 L    4.2775 nH copies [4.3179 4.307 ] blue      nan bin      nan Q      nan vol 0.1055 lam 0 7.6s
+it  166 beta   1.2 sf 4e+01 L    4.2789 nH copies [4.3159 4.3114] blue      nan bin      nan Q      nan vol 0.1053 lam 0 7.6s
+it  167 beta   1.2 sf 4e+01 L    4.2862 nH copies [4.3273 4.3152] blue      nan bin      nan Q      nan vol 0.1061 lam 0 7.7s
+it  168 beta   1.2 sf 4e+01 L    4.2906 nH copies [4.3282 4.3224] blue      nan bin      nan Q      nan vol 0.1057 lam 0 7.4s
+it  169 beta   1.2 sf 4e+01 L    4.2994 nH copies [4.3403 4.3286] blue      nan bin      nan Q      nan vol 0.1063 lam 0 7.4s
+it  170 beta   1.5 sf 4e+01 L    4.3205 nH copies [4.364  4.3476] blue   4.3634 bin    4.171 Q      2.9 vol 0.1030 lam 0 13.5s
+it  171 beta   1.5 sf 4e+01 L    4.3340 nH copies [4.3747 4.3633] blue      nan bin      nan Q      nan vol 0.1035 lam 0 7.4s
+it  172 beta   1.5 sf 4e+01 L    4.3470 nH copies [4.3899 4.3745] blue      nan bin      nan Q      nan vol 0.1039 lam 0 7.6s
+it  173 beta   1.5 sf 4e+01 L    4.3566 nH copies [4.3931 4.3894] blue      nan bin      nan Q      nan vol 0.1035 lam 0 7.6s
+it  174 beta   1.5 sf 4e+01 L    4.3670 nH copies [4.4126 4.3927] blue      nan bin      nan Q      nan vol 0.1049 lam 0 7.5s
+it  175 beta   1.5 sf 4e+01 L    4.3667 nH copies [4.3968 4.4065] blue      nan bin      nan Q      nan vol 0.1032 lam 0 7.4s
+it  176 beta   1.5 sf 4e+01 L    4.3812 nH copies [4.4284 4.4059] blue      nan bin      nan Q      nan vol 0.1059 lam 0 7.6s
+it  177 beta   1.5 sf 4e+01 L    4.3790 nH copies [4.408 4.42 ] blue      nan bin      nan Q      nan vol 0.1034 lam 0 7.4s
+it  178 beta   1.5 sf 4e+01 L    4.3956 nH copies [4.4427 4.4204] blue      nan bin      nan Q      nan vol 0.1061 lam 0 7.5s
+it  179 beta   1.5 sf 4e+01 L    4.3989 nH copies [4.4309 4.4364] blue      nan bin      nan Q      nan vol 0.1041 lam 0 7.5s
+it  180 beta   1.5 sf 4e+01 L    4.4154 nH copies [4.4648 4.4387] blue   4.4593 bin    4.238 Q      3.0 vol 0.1060 lam 0 13.5s
+it  181 beta   1.5 sf 4e+01 L    4.4240 nH copies [4.4592 4.4581] blue      nan bin      nan Q      nan vol 0.1048 lam 0 7.6s
+it  182 beta   1.5 sf 4e+01 L    4.4411 nH copies [4.4862 4.4672] blue      nan bin      nan Q      nan vol 0.1060 lam 0 7.3s
+it  183 beta   1.5 sf 4e+01 L    4.4381 nH copies [4.4713 4.4743] blue      nan bin      nan Q      nan vol 0.1050 lam 0 7.4s
+it  184 beta   1.5 sf 4e+01 L    4.4457 nH copies [4.4918 4.471 ] blue      nan bin      nan Q      nan vol 0.1062 lam 0 7.5s
+it  185 beta   1.5 sf 4e+01 L    4.4381 nH copies [4.4693 4.4765] blue      nan bin      nan Q      nan vol 0.1051 lam 0 7.4s
+it  186 beta   1.5 sf 4e+01 L    4.4474 nH copies [4.4929 4.4732] blue      nan bin      nan Q      nan vol 0.1064 lam 0 7.8s
+it  187 beta   1.5 sf 4e+01 L    4.4393 nH copies [4.4702 4.4779] blue      nan bin      nan Q      nan vol 0.1053 lam 0 7.6s
+it  188 beta   1.5 sf 4e+01 L    4.4493 nH copies [4.4939 4.4757] blue      nan bin      nan Q      nan vol 0.1065 lam 0 7.4s
+it  189 beta   1.5 sf 4e+01 L    4.4446 nH copies [4.4781 4.4804] blue      nan bin      nan Q      nan vol 0.1056 lam 0 7.5s
+it  190 beta   2.0 sf 4e+01 L    4.4641 nH copies [4.5206 4.4836] blue   4.5199 bin    4.304 Q      3.3 vol 0.0989 lam 0 13.6s
+it  191 beta   2.0 sf 4e+01 L    4.4428 nH copies [4.4608 4.5024] blue      nan bin      nan Q      nan vol 0.0975 lam 0 7.6s
+it  192 beta   2.0 sf 4e+01 L    4.4433 nH copies [4.52   4.4555] blue      nan bin      nan Q      nan vol 0.1043 lam 0 7.7s
+it  193 beta   2.0 sf 4e+01 L    4.4489 nH copies [4.4701 4.5021] blue      nan bin      nan Q      nan vol 0.0956 lam 0 7.6s
+it  194 beta   2.0 sf 4e+01 L    4.4537 nH copies [4.5186 4.4697] blue      nan bin      nan Q      nan vol 0.1043 lam 0 7.5s
+it  195 beta   2.0 sf 4e+01 L    4.4592 nH copies [4.4875 4.501 ] blue      nan bin      nan Q      nan vol 0.0975 lam 0 7.7s
+it  196 beta   2.0 sf 4e+01 L    4.4636 nH copies [4.5188 4.4837] blue      nan bin      nan Q      nan vol 0.1023 lam 0 7.4s
+it  197 beta   2.0 sf 4e+01 L    4.4690 nH copies [4.5053 4.5019] blue      nan bin      nan Q      nan vol 0.0996 lam 0 7.3s
+it  198 beta   2.0 sf 4e+01 L    4.4741 nH copies [4.5228 4.4978] blue      nan bin      nan Q      nan vol 0.1011 lam 0 7.6s
+it  199 beta   2.0 sf 4e+01 L    4.4787 nH copies [4.5196 4.5078] blue      nan bin      nan Q      nan vol 0.1005 lam 0 7.6s
+it  200 beta   2.0 sf 4e+01 L    4.4831 nH copies [4.5279 4.5093] blue   4.5380 bin    4.316 Q      3.0 vol 0.1009 lam 0 13.5s
+it  201 beta   2.0 sf 4e+01 L    4.4857 nH copies [4.5259 4.5154] blue      nan bin      nan Q      nan vol 0.1007 lam 0 7.5s
+it  202 beta   2.0 sf 4e+01 L    4.4881 nH copies [4.5339 4.5136] blue      nan bin      nan Q      nan vol 0.1010 lam 0 7.4s
+it  203 beta   2.0 sf 4e+01 L    4.4896 nH copies [4.5263 4.5223] blue      nan bin      nan Q      nan vol 0.1007 lam 0 7.7s
+it  204 beta   2.0 sf 4e+01 L    4.4927 nH copies [4.5385 4.5182] blue      nan bin      nan Q      nan vol 0.1013 lam 0 7.7s
+it  205 beta   2.0 sf 4e+01 L    4.4946 nH copies [4.5306 4.5279] blue      nan bin      nan Q      nan vol 0.1008 lam 0 7.5s
+it  206 beta   2.0 sf 4e+01 L    4.4979 nH copies [4.5426 4.5243] blue      nan bin      nan Q      nan vol 0.1014 lam 0 7.5s
+it  207 beta   2.0 sf 4e+01 L    4.5009 nH copies [4.5385 4.5327] blue      nan bin      nan Q      nan vol 0.1010 lam 0 7.5s
+it  208 beta   2.0 sf 4e+01 L    4.5040 nH copies [4.5505 4.529 ] blue      nan bin      nan Q      nan vol 0.1016 lam 0 7.3s
+it  209 beta   2.0 sf 4e+01 L    4.5079 nH copies [4.5431 4.5421] blue      nan bin      nan Q      nan vol 0.1011 lam 0 7.3s
+it  210 beta   2.5 sf 4e+01 L    4.5188 nH copies [4.5853 4.5341] blue   4.5952 bin    4.346 Q      3.4 vol 0.0937 lam 0 13.6s
+it  211 beta   2.5 sf 4e+01 L    4.5251 nH copies [4.5573 4.5623] blue      nan bin      nan Q      nan vol 0.0929 lam 0 7.3s
+it  212 beta   2.5 sf 4e+01 L    4.5283 nH copies [4.6088 4.5395] blue      nan bin      nan Q      nan vol 0.0963 lam 0 7.7s
+it  213 beta   2.5 sf 4e+01 L    4.5391 nH copies [4.5731 4.5746] blue      nan bin      nan Q      nan vol 0.0931 lam 0 7.5s
+it  214 beta   2.5 sf 4e+01 L    4.5451 nH copies [4.6165 4.5588] blue      nan bin      nan Q      nan vol 0.0964 lam 0 7.4s
+it  215 beta   2.5 sf 4e+01 L    4.5482 nH copies [4.582  4.5837] blue      nan bin      nan Q      nan vol 0.0941 lam 0 7.6s
+it  216 beta   2.5 sf 4e+01 L    4.5546 nH copies [4.6189 4.5707] blue      nan bin      nan Q      nan vol 0.0964 lam 0 7.4s
+it  217 beta   2.5 sf 4e+01 L    4.5593 nH copies [4.5948 4.5931] blue      nan bin      nan Q      nan vol 0.0953 lam 0 7.3s
+it  218 beta   2.5 sf 4e+01 L    4.5620 nH copies [4.6241 4.579 ] blue      nan bin      nan Q      nan vol 0.0969 lam 0 7.9s
+it  219 beta   2.5 sf 4e+01 L    4.5625 nH copies [4.5933 4.6013] blue      nan bin      nan Q      nan vol 0.0960 lam 0 7.5s
+it  220 beta   2.5 sf 4e+01 L    4.5647 nH copies [4.6271 4.5816] blue   4.6386 bin    4.411 Q      3.5 vol 0.0975 lam 0 13.2s
+it  221 beta   2.5 sf 4e+01 L    4.5644 nH copies [4.5945 4.6041] blue      nan bin      nan Q      nan vol 0.0964 lam 0 7.7s
+it  222 beta   2.5 sf 4e+01 L    4.5652 nH copies [4.6268 4.5824] blue      nan bin      nan Q      nan vol 0.0980 lam 0 7.4s
+it  223 beta   2.5 sf 4e+01 L    4.5659 nH copies [4.598  4.6034] blue      nan bin      nan Q      nan vol 0.0967 lam 0 7.6s
+it  224 beta   2.5 sf 4e+01 L    4.5679 nH copies [4.6269 4.5862] blue      nan bin      nan Q      nan vol 0.0980 lam 0 7.4s
+it  225 beta   2.5 sf 4e+01 L    4.5688 nH copies [4.6028 4.6042] blue      nan bin      nan Q      nan vol 0.0970 lam 0 7.4s
+it  226 beta   2.5 sf 4e+01 L    4.5706 nH copies [4.6295 4.5889] blue      nan bin      nan Q      nan vol 0.0981 lam 0 7.4s
+it  227 beta   2.5 sf 4e+01 L    4.5731 nH copies [4.6095 4.6061] blue      nan bin      nan Q      nan vol 0.0974 lam 0 7.7s
+it  228 beta   2.5 sf 4e+01 L    4.5741 nH copies [4.634 4.592] blue      nan bin      nan Q      nan vol 0.0982 lam 0 7.5s
+it  229 beta   2.5 sf 4e+01 L    4.5754 nH copies [4.6104 4.6098] blue      nan bin      nan Q      nan vol 0.0974 lam 0 7.4s
+it  230 beta   3.0 sf 4e+01 L    4.5684 nH copies [4.6484 4.5796] blue   4.6661 bin    4.410 Q      3.8 vol 0.0899 lam 0 13.4s
+it  231 beta   3.0 sf 4e+01 L    4.5736 nH copies [4.6137 4.6033] blue      nan bin      nan Q      nan vol 0.0891 lam 0 7.6s
+it  232 beta   3.0 sf 4e+01 L    4.5752 nH copies [4.6447 4.5896] blue      nan bin      nan Q      nan vol 0.0907 lam 0 7.5s
+it  233 beta   3.0 sf 4e+01 L    4.5773 nH copies [4.6123 4.6117] blue      nan bin      nan Q      nan vol 0.0895 lam 0 7.6s
+it  234 beta   3.0 sf 4e+01 L    4.5762 nH copies [4.6532 4.5883] blue      nan bin      nan Q      nan vol 0.0918 lam 0 7.3s
+it  235 beta   3.0 sf 4e+01 L    4.5844 nH copies [4.6238 4.6147] blue      nan bin      nan Q      nan vol 0.0900 lam 0 7.6s
+it  236 beta   3.0 sf 4e+01 L    4.5861 nH copies [4.6667 4.5973] blue      nan bin      nan Q      nan vol 0.0917 lam 0 7.6s
+it  237 beta   3.0 sf 4e+01 L    4.5939 nH copies [4.6399 4.6193] blue      nan bin      nan Q      nan vol 0.0903 lam 0 7.5s
+it  238 beta   3.0 sf 4e+01 L    4.5964 nH copies [4.6706 4.6093] blue      nan bin      nan Q      nan vol 0.0912 lam 0 7.8s
+it  239 beta   3.0 sf 4e+01 L    4.5994 nH copies [4.6357 4.6325] blue      nan bin      nan Q      nan vol 0.0895 lam 0 7.6s
+it  240 beta   3.0 sf 4e+01 L    4.6038 nH copies [4.6805 4.6159] blue   4.7038 bin    4.460 Q      3.7 vol 0.0908 lam 0 13.4s
+it  241 beta   3.0 sf 4e+01 L    4.6105 nH copies [4.646  4.6443] blue      nan bin      nan Q      nan vol 0.0892 lam 0 7.7s
+it  242 beta   3.0 sf 4e+01 L    4.6149 nH copies [4.6874 4.6282] blue      nan bin      nan Q      nan vol 0.0905 lam 0 7.4s
+it  243 beta   3.0 sf 4e+01 L    4.6169 nH copies [4.6466 4.6571] blue      nan bin      nan Q      nan vol 0.0891 lam 0 7.5s
+it  244 beta   3.0 sf 4e+01 L    4.6188 nH copies [4.6923 4.6319] blue      nan bin      nan Q      nan vol 0.0908 lam 0 7.8s
+it  245 beta   3.0 sf 4e+01 L    4.6245 nH copies [4.6551 4.6636] blue      nan bin      nan Q      nan vol 0.0897 lam 0 7.4s
+it  246 beta   3.0 sf 4e+01 L    4.6278 nH copies [4.6989 4.6417] blue      nan bin      nan Q      nan vol 0.0910 lam 0 7.4s
+it  247 beta   3.0 sf 4e+01 L    4.6290 nH copies [4.6586 4.6692] blue      nan bin      nan Q      nan vol 0.0902 lam 0 7.8s
+it  248 beta   3.0 sf 4e+01 L    4.6306 nH copies [4.7027 4.6441] blue      nan bin      nan Q      nan vol 0.0914 lam 0 7.4s
+it  249 beta   3.0 sf 4e+01 L    4.6326 nH copies [4.6641 4.6706] blue      nan bin      nan Q      nan vol 0.0906 lam 0 7.5s
+it  250 beta   4.0 sf 4e+01 L    4.5956 nH copies [4.7181 4.6002] blue   4.7305 bin    4.471 Q      4.9 vol 0.0767 lam 0 13.4s
+it  251 beta   4.0 sf 4e+01 L    4.6085 nH copies [4.6592 4.631 ] blue      nan bin      nan Q      nan vol 0.0759 lam 0 7.6s
+it  252 beta   4.0 sf 4e+01 L    4.6041 nH copies [4.712  4.6102] blue      nan bin      nan Q      nan vol 0.0786 lam 0 7.7s
+it  253 beta   4.0 sf 4e+01 L    4.6086 nH copies [4.6461 4.6406] blue      nan bin      nan Q      nan vol 0.0770 lam 0 7.4s
+it  254 beta   4.0 sf 4e+01 L    4.5968 nH copies [4.7179 4.6014] blue      nan bin      nan Q      nan vol 0.0811 lam 0 7.6s
+it  255 beta   4.0 sf 4e+01 L    4.6099 nH copies [4.6499 4.6396] blue      nan bin      nan Q      nan vol 0.0778 lam 0 7.8s
+it  256 beta   4.0 sf 4e+01 L    4.6034 nH copies [4.7149 4.609 ] blue      nan bin      nan Q      nan vol 0.0820 lam 0 7.4s
+it  257 beta   4.0 sf 4e+01 L    4.6108 nH copies [4.6494 4.6419] blue      nan bin      nan Q      nan vol 0.0793 lam 0 7.5s
+it  258 beta   4.0 sf 4e+01 L    4.6056 nH copies [4.7146 4.6115] blue      nan bin      nan Q      nan vol 0.0831 lam 0 7.8s
+it  259 beta   4.0 sf 4e+01 L    4.6116 nH copies [4.6497 4.643 ] blue      nan bin      nan Q      nan vol 0.0806 lam 0 7.5s
+it  260 beta   4.0 sf 4e+01 L    4.6087 nH copies [4.7139 4.6152] blue   4.7431 bin    4.491 Q      4.7 vol 0.0837 lam 0 13.5s
+it  261 beta   4.0 sf 4e+01 L    4.6127 nH copies [4.6511 4.6438] blue      nan bin      nan Q      nan vol 0.0815 lam 0 7.6s
+it  262 beta   4.0 sf 4e+01 L    4.6107 nH copies [4.7136 4.6176] blue      nan bin      nan Q      nan vol 0.0847 lam 0 7.4s
+it  263 beta   4.0 sf 4e+01 L    4.6134 nH copies [4.6518 4.6445] blue      nan bin      nan Q      nan vol 0.0824 lam 0 7.5s
+it  264 beta   4.0 sf 4e+01 L    4.6119 nH copies [4.7136 4.6189] blue      nan bin      nan Q      nan vol 0.0851 lam 0 7.8s
+it  265 beta   4.0 sf 4e+01 L    4.6141 nH copies [4.6528 4.645 ] blue      nan bin      nan Q      nan vol 0.0833 lam 0 7.4s
+it  266 beta   4.0 sf 4e+01 L    4.6128 nH copies [4.7138 4.6199] blue      nan bin      nan Q      nan vol 0.0855 lam 0 7.7s
+it  267 beta   4.0 sf 4e+01 L    4.6146 nH copies [4.6534 4.6455] blue      nan bin      nan Q      nan vol 0.0837 lam 0 7.9s
+it  268 beta   4.0 sf 4e+01 L    4.6135 nH copies [4.7141 4.6207] blue      nan bin      nan Q      nan vol 0.0858 lam 0 7.4s
+it  269 beta   4.0 sf 4e+01 L    4.6151 nH copies [4.6537 4.646 ] blue      nan bin      nan Q      nan vol 0.0843 lam 0 7.3s
+it  270 beta   5.0 sf 4e+01 L    4.5773 nH copies [4.7163 4.5806] blue   4.7228 bin    4.491 Q      6.3 vol 0.0727 lam 0 13.6s
+it  271 beta   5.0 sf 4e+01 L    4.5841 nH copies [4.6399 4.604 ] blue      nan bin      nan Q      nan vol 0.0721 lam 0 7.4s
+it  272 beta   5.0 sf 4e+01 L    4.5805 nH copies [4.7145 4.584 ] blue      nan bin      nan Q      nan vol 0.0736 lam 0 7.7s
+it  273 beta   5.0 sf 4e+01 L    4.5849 nH copies [4.6348 4.6079] blue      nan bin      nan Q      nan vol 0.0727 lam 0 7.5s
+it  274 beta   5.0 sf 4e+01 L    4.5797 nH copies [4.7166 4.583 ] blue      nan bin      nan Q      nan vol 0.0749 lam 0 7.4s
+it  275 beta   5.0 sf 4e+01 L    4.5855 nH copies [4.6359 4.6082] blue      nan bin      nan Q      nan vol 0.0735 lam 0 7.5s
+it  276 beta   5.0 sf 4e+01 L    4.5816 nH copies [4.7161 4.5851] blue      nan bin      nan Q      nan vol 0.0757 lam 0 7.5s
+it  277 beta   5.0 sf 4e+01 L    4.5860 nH copies [4.635  4.6094] blue      nan bin      nan Q      nan vol 0.0741 lam 0 7.6s
+it  278 beta   5.0 sf 4e+01 L    4.5819 nH copies [4.7165 4.5854] blue      nan bin      nan Q      nan vol 0.0761 lam 0 7.6s
+it  279 beta   5.0 sf 4e+01 L    4.5865 nH copies [4.6361 4.6097] blue      nan bin      nan Q      nan vol 0.0744 lam 0 7.7s
+it  280 beta   5.0 sf 4e+01 L    4.5834 nH copies [4.7158 4.587 ] blue   4.7271 bin    4.492 Q      6.3 vol 0.0762 lam 0 13.4s
+it  281 beta   5.0 sf 4e+01 L    4.5871 nH copies [4.6374 4.6099] blue      nan bin      nan Q      nan vol 0.0749 lam 0 7.6s
+it  282 beta   5.0 sf 4e+01 L    4.5839 nH copies [4.7158 4.5877] blue      nan bin      nan Q      nan vol 0.0764 lam 0 7.5s
+it  283 beta   5.0 sf 4e+01 L    4.5877 nH copies [4.6383 4.6102] blue      nan bin      nan Q      nan vol 0.0753 lam 0 7.3s
+it  284 beta   5.0 sf 4e+01 L    4.5844 nH copies [4.716  4.5881] blue      nan bin      nan Q      nan vol 0.0766 lam 0 7.7s
+it  285 beta   5.0 sf 4e+01 L    4.5881 nH copies [4.639  4.6105] blue      nan bin      nan Q      nan vol 0.0756 lam 0 7.5s
+it  286 beta   5.0 sf 4e+01 L    4.5848 nH copies [4.7162 4.5886] blue      nan bin      nan Q      nan vol 0.0767 lam 0 7.5s
+it  287 beta   5.0 sf 4e+01 L    4.5886 nH copies [4.6398 4.6108] blue      nan bin      nan Q      nan vol 0.0759 lam 0 7.8s
+it  288 beta   5.0 sf 4e+01 L    4.5852 nH copies [4.7165 4.589 ] blue      nan bin      nan Q      nan vol 0.0769 lam 0 7.5s
+it  289 beta   5.0 sf 4e+01 L    4.5891 nH copies [4.6406 4.6111] blue      nan bin      nan Q      nan vol 0.0761 lam 0 7.5s
+it  290 beta   6.0 sf 4e+01 L    4.5597 nH copies [4.7126 4.5621] blue   4.6914 bin    4.492 Q      8.2 vol 0.0661 lam 0 13.5s
+it  291 beta   6.0 sf 4e+01 L    4.5639 nH copies [4.6249 4.5814] blue      nan bin      nan Q      nan vol 0.0666 lam 0 7.6s
+it  292 beta   6.0 sf 4e+01 L    4.5622 nH copies [4.7114 4.5648] blue      nan bin      nan Q      nan vol 0.0667 lam 0 7.5s
+it  293 beta   6.0 sf 4e+01 L    4.5648 nH copies [4.6226 4.5837] blue      nan bin      nan Q      nan vol 0.0671 lam 0 7.8s
+it  294 beta   6.0 sf 4e+01 L    4.5620 nH copies [4.7129 4.5645] blue      nan bin      nan Q      nan vol 0.0670 lam 0 7.6s
+it  295 beta   6.0 sf 4e+01 L    4.5659 nH copies [4.6266 4.5835] blue      nan bin      nan Q      nan vol 0.0670 lam 0 7.3s
+it  296 beta   6.0 sf 4e+01 L    4.5630 nH copies [4.713  4.5655] blue      nan bin      nan Q      nan vol 0.0675 lam 0 7.8s
+it  297 beta   6.0 sf 4e+01 L    4.5668 nH copies [4.6285 4.584 ] blue      nan bin      nan Q      nan vol 0.0674 lam 0 7.6s
+it  298 beta   6.0 sf 4e+01 L    4.5638 nH copies [4.7129 4.5664] blue      nan bin      nan Q      nan vol 0.0680 lam 0 7.5s
+it  299 beta   6.0 sf 4e+01 L    4.5676 nH copies [4.6294 4.5847] blue      nan bin      nan Q      nan vol 0.0676 lam 0 7.9s
+it  300 beta   6.0 sf 4e+01 L    4.5646 nH copies [4.7129 4.5672] blue   4.6931 bin    4.494 Q      8.4 vol 0.0682 lam 0 13.4s
+it  301 beta   6.0 sf 4e+01 L    4.5683 nH copies [4.6308 4.5852] blue      nan bin      nan Q      nan vol 0.0677 lam 0 7.5s
+it  302 beta   6.0 sf 4e+01 L    4.5654 nH copies [4.7129 4.5681] blue      nan bin      nan Q      nan vol 0.0685 lam 0 7.6s
+it  303 beta   6.0 sf 4e+01 L    4.5691 nH copies [4.632  4.5858] blue      nan bin      nan Q      nan vol 0.0677 lam 0 7.4s
+it  304 beta   6.0 sf 4e+01 L    4.5661 nH copies [4.713  4.5688] blue      nan bin      nan Q      nan vol 0.0686 lam 0 7.6s
+it  305 beta   6.0 sf 4e+01 L    4.5698 nH copies [4.633  4.5865] blue      nan bin      nan Q      nan vol 0.0679 lam 0 7.7s
+it  306 beta   6.0 sf 4e+01 L    4.5669 nH copies [4.713  4.5696] blue      nan bin      nan Q      nan vol 0.0686 lam 0 7.5s
+it  307 beta   6.0 sf 4e+01 L    4.5706 nH copies [4.6338 4.5872] blue      nan bin      nan Q      nan vol 0.0680 lam 0 7.4s
+it  308 beta   6.0 sf 4e+01 L    4.5677 nH copies [4.713  4.5705] blue      nan bin      nan Q      nan vol 0.0687 lam 0 7.6s
+it  309 beta   6.0 sf 4e+01 L    4.5715 nH copies [4.6344 4.5882] blue      nan bin      nan Q      nan vol 0.0680 lam 0 7.5s
+it  310 beta   8.0 sf 4e+01 L    4.5406 nH copies [4.6997 4.5427] blue   4.6222 bin    4.494 Q     13.8 vol 0.0528 lam 0 13.5s
+it  311 beta   8.0 sf 4e+01 L    4.5441 nH copies [4.6464 4.551 ] blue      nan bin      nan Q      nan vol 0.0584 lam 0 7.4s
+it  312 beta   8.0 sf 4e+01 L    4.5560 nH copies [4.6842 4.56  ] blue      nan bin      nan Q      nan vol 0.0513 lam 0 7.6s
+it  313 beta   8.0 sf 4e+01 L    4.5456 nH copies [4.6051 4.5637] blue      nan bin      nan Q      nan vol 0.0587 lam 0 7.4s
+it  314 beta   8.0 sf 4e+01 L    4.5367 nH copies [4.7142 4.5381] blue      nan bin      nan Q      nan vol 0.0497 lam 0 7.7s
+it  315 beta   8.0 sf 4e+01 L    4.5556 nH copies [4.6299 4.5684] blue      nan bin      nan Q      nan vol 0.0572 lam 0 7.6s
+it  316 beta   8.0 sf 4e+01 L    4.5483 nH copies [4.7127 4.5502] blue      nan bin      nan Q      nan vol 0.0509 lam 0 7.5s
+it  317 beta   8.0 sf 4e+01 L    4.5616 nH copies [4.6403 4.5732] blue      nan bin      nan Q      nan vol 0.0553 lam 0 7.7s
+it  318 beta   8.0 sf 4e+01 L    4.5585 nH copies [4.7099 4.561 ] blue      nan bin      nan Q      nan vol 0.0528 lam 0 7.4s
+it  319 beta   8.0 sf 4e+01 L    4.5649 nH copies [4.6466 4.5758] blue      nan bin      nan Q      nan vol 0.0551 lam 0 7.6s
+it  320 beta   8.0 sf 4e+01 L    4.5644 nH copies [4.7094 4.5672] blue   4.6086 bin    4.495 Q     15.5 vol 0.0531 lam 0 13.3s
+it  321 beta   8.0 sf 4e+01 L    4.5669 nH copies [4.6468 4.5782] blue      nan bin      nan Q      nan vol 0.0552 lam 0 7.5s
+it  322 beta   8.0 sf 4e+01 L    4.5658 nH copies [4.7112 4.5686] blue      nan bin      nan Q      nan vol 0.0532 lam 0 7.7s
+it  323 beta   8.0 sf 4e+01 L    4.5692 nH copies [4.65   4.5803] blue      nan bin      nan Q      nan vol 0.0549 lam 0 7.6s
+it  324 beta   8.0 sf 4e+01 L    4.5688 nH copies [4.7105 4.5718] blue      nan bin      nan Q      nan vol 0.0533 lam 0 7.5s
+it  325 beta   8.0 sf 4e+01 L    4.5733 nH copies [4.6544 4.5842] blue      nan bin      nan Q      nan vol 0.0547 lam 0 7.6s
+it  326 beta   8.0 sf 4e+01 L    4.5706 nH copies [4.7117 4.5737] blue      nan bin      nan Q      nan vol 0.0531 lam 0 7.3s
+it  327 beta   8.0 sf 4e+01 L    4.5755 nH copies [4.6553 4.5869] blue      nan bin      nan Q      nan vol 0.0546 lam 0 7.5s
+it  328 beta   8.0 sf 4e+01 L    4.5739 nH copies [4.711  4.5772] blue      nan bin      nan Q      nan vol 0.0532 lam 0 7.8s
+it  329 beta   8.0 sf 4e+01 L    4.5776 nH copies [4.6579 4.5888] blue      nan bin      nan Q      nan vol 0.0551 lam 0 7.5s
+it  330 beta  10.0 sf 4e+01 L    4.5632 nH copies [4.7097 4.566 ] blue   4.5568 bin    4.495 Q     27.1 vol 0.0424 lam 0 13.8s
+it  331 beta  10.0 sf 4e+01 L    4.5607 nH copies [4.6781 4.5657] blue      nan bin      nan Q      nan vol 0.0544 lam 0 7.5s
+it  332 beta  10.0 sf 4e+01 L    4.5523 nH copies [4.6975 4.5551] blue      nan bin      nan Q      nan vol 0.0422 lam 0 7.5s
+it  333 beta  10.0 sf 4e+01 L    4.5629 nH copies [4.65   4.5726] blue      nan bin      nan Q      nan vol 0.0506 lam 0 7.5s
+it  334 beta  10.0 sf 4e+01 L    4.5597 nH copies [4.7122 4.5622] blue      nan bin      nan Q      nan vol 0.0430 lam 0 7.7s
+it  335 beta  10.0 sf 4e+01 L    4.5723 nH copies [4.663  4.5812] blue      nan bin      nan Q      nan vol 0.0487 lam 0 7.6s
+it  336 beta  10.0 sf 4e+01 L    4.5755 nH copies [4.7104 4.579 ] blue      nan bin      nan Q      nan vol 0.0434 lam 0 7.5s
+it  337 beta  10.0 sf 4e+01 L    4.5799 nH copies [4.6636 4.5903] blue      nan bin      nan Q      nan vol 0.0475 lam 0 7.7s
+it  338 beta  10.0 sf 4e+01 L    4.5860 nH copies [4.7112 4.5903] blue      nan bin      nan Q      nan vol 0.0442 lam 0 7.5s
+it  339 beta  10.0 sf 4e+01 L    4.5963 nH copies [4.6589 4.6131] blue      nan bin      nan Q      nan vol 0.0468 lam 0 7.5s
+it  340 beta  10.0 sf 4e+01 L    4.6092 nH copies [4.709  4.6165] blue   4.5766 bin    4.495 Q     22.7 vol 0.0444 lam 0 13.8s
+it  341 beta  10.0 sf 4e+01 L    4.6149 nH copies [4.6581 4.6422] blue      nan bin      nan Q      nan vol 0.0469 lam 0 7.3s
+it  342 beta  10.0 sf 4e+01 L    4.6562 nH copies [4.7099 4.6771] blue      nan bin      nan Q      nan vol 0.0441 lam 0 7.5s
+it  343 beta  10.0 sf 4e+01 L    4.6794 nH copies [4.7082 4.7206] blue      nan bin      nan Q      nan vol 0.0468 lam 0 7.7s
+it  344 beta  10.0 sf 4e+01 L    4.6889 nH copies [4.723  4.7241] blue      nan bin      nan Q      nan vol 0.0474 lam 0 7.4s
+it  345 beta  10.0 sf 4e+01 L    4.6908 nH copies [4.701  4.7754] blue      nan bin      nan Q      nan vol 0.0502 lam 0 7.5s
+it  346 beta  10.0 sf 4e+01 L    4.6921 nH copies [4.7238 4.73  ] blue      nan bin      nan Q      nan vol 0.0482 lam 0 7.8s
+it  347 beta  10.0 sf 4e+01 L    4.6947 nH copies [4.7049 4.7793] blue      nan bin      nan Q      nan vol 0.0505 lam 0 7.3s
+it  348 beta  10.0 sf 4e+01 L    4.6988 nH copies [4.7241 4.7448] blue      nan bin      nan Q      nan vol 0.0496 lam 0 7.4s
+it  349 beta  10.0 sf 4e+01 L    4.6978 nH copies [4.7082 4.7815] blue      nan bin      nan Q      nan vol 0.0515 lam 0 7.8s
+it  350 beta  12.0 sf 4e+01 L    4.6814 nH copies [4.7101 4.7229] blue   4.5320 bin    4.495 Q     40.2 vol 0.0431 lam 0 13.3s
+it  351 beta  12.0 sf 4e+01 L    4.7051 nH copies [4.72   4.7727] blue      nan bin      nan Q      nan vol 0.0490 lam 0 7.6s
+it  352 beta  12.0 sf 4e+01 L    4.7073 nH copies [4.7318 4.7548] blue      nan bin      nan Q      nan vol 0.0478 lam 0 7.6s
+it  353 beta  12.0 sf 4e+01 L    4.7061 nH copies [4.7169 4.7877] blue      nan bin      nan Q      nan vol 0.0513 lam 0 7.6s
+it  354 beta  12.0 sf 4e+01 L    4.7061 nH copies [4.7271 4.7597] blue      nan bin      nan Q      nan vol 0.0503 lam 0 7.4s
+it  355 beta  12.0 sf 4e+01 L    4.7074 nH copies [4.7174 4.7927] blue      nan bin      nan Q      nan vol 0.0522 lam 0 7.8s
+it  356 beta  12.0 sf 4e+01 L    4.7090 nH copies [4.7281 4.7663] blue      nan bin      nan Q      nan vol 0.0522 lam 0 7.4s
+it  357 beta  12.0 sf 4e+01 L    4.7090 nH copies [4.7184 4.7973] blue      nan bin      nan Q      nan vol 0.0527 lam 0 7.4s
+it  358 beta  12.0 sf 4e+01 L    4.7102 nH copies [4.7284 4.7698] blue      nan bin      nan Q      nan vol 0.0530 lam 0 7.8s
+it  359 beta  12.0 sf 4e+01 L    4.7101 nH copies [4.7187 4.8024] blue      nan bin      nan Q      nan vol 0.0536 lam 0 7.7s
+it  360 beta  12.0 sf 4e+01 L    4.7122 nH copies [4.7283 4.7768] blue   4.5379 bin    4.493 Q     31.3 vol 0.0531 lam 0 13.5s
+it  361 beta  12.0 sf 4e+01 L    4.7112 nH copies [4.7193 4.8064] blue      nan bin      nan Q      nan vol 0.0540 lam 0 7.8s
+it  362 beta  12.0 sf 4e+01 L    4.7135 nH copies [4.7287 4.7804] blue      nan bin      nan Q      nan vol 0.0533 lam 0 7.3s
+it  363 beta  12.0 sf 4e+01 L    4.7122 nH copies [4.7199 4.8097] blue      nan bin      nan Q      nan vol 0.0541 lam 0 7.6s
+it  364 beta  12.0 sf 4e+01 L    4.7141 nH copies [4.7289 4.782 ] blue      nan bin      nan Q      nan vol 0.0534 lam 0 7.9s
+it  365 beta  12.0 sf 4e+01 L    4.7130 nH copies [4.7205 4.8119] blue      nan bin      nan Q      nan vol 0.0538 lam 0 7.3s
+it  366 beta  12.0 sf 4e+01 L    4.7146 nH copies [4.7291 4.7834] blue      nan bin      nan Q      nan vol 0.0534 lam 0 7.4s
+it  367 beta  12.0 sf 4e+01 L    4.7136 nH copies [4.721  4.8134] blue      nan bin      nan Q      nan vol 0.0536 lam 0 7.8s
+it  368 beta  12.0 sf 4e+01 L    4.7152 nH copies [4.7293 4.7851] blue      nan bin      nan Q      nan vol 0.0532 lam 0 7.5s
+it  369 beta  12.0 sf 4e+01 L    4.7143 nH copies [4.7214 4.8151] blue      nan bin      nan Q      nan vol 0.0535 lam 0 7.6s
+it  370 beta  16.0 sf 4e+01 L    4.6748 nH copies [4.6937 4.7325] blue   4.5130 bin    4.493 Q     86.4 vol 0.0433 lam 0 13.5s
+it  371 beta  16.0 sf 4e+01 L    4.7120 nH copies [4.7239 4.7896] blue      nan bin      nan Q      nan vol 0.0514 lam 0 7.5s
+it  372 beta  16.0 sf 4e+01 L    4.7119 nH copies [4.7297 4.7722] blue      nan bin      nan Q      nan vol 0.0482 lam 0 7.6s
+it  373 beta  16.0 sf 4e+01 L    4.7071 nH copies [4.7144 4.8069] blue      nan bin      nan Q      nan vol 0.0510 lam 0 7.4s
+it  374 beta  16.0 sf 4e+01 L    4.7106 nH copies [4.726  4.7768] blue      nan bin      nan Q      nan vol 0.0487 lam 0 7.5s
+it  375 beta  16.0 sf 4e+01 L    4.7078 nH copies [4.7143 4.8129] blue      nan bin      nan Q      nan vol 0.0508 lam 0 7.8s
+it  376 beta  16.0 sf 4e+01 L    4.7095 nH copies [4.7228 4.782 ] blue      nan bin      nan Q      nan vol 0.0497 lam 0 7.5s
+it  377 beta  16.0 sf 4e+01 L    4.7093 nH copies [4.7152 4.8189] blue      nan bin      nan Q      nan vol 0.0510 lam 0 7.5s
+it  378 beta  16.0 sf 4e+01 L    4.7116 nH copies [4.7237 4.7885] blue      nan bin      nan Q      nan vol 0.0502 lam 0 7.4s
+it  379 beta  16.0 sf 4e+01 L    4.7098 nH copies [4.7155 4.8212] blue      nan bin      nan Q      nan vol 0.0506 lam 0 7.4s
+it  380 beta  16.0 sf 4e+01 L    4.7125 nH copies [4.7238 4.7925] blue   4.5148 bin    4.492 Q     65.6 vol 0.0507 lam 0 13.2s
+it  381 beta  16.0 sf 4e+01 L    4.7103 nH copies [4.7157 4.8243] blue      nan bin      nan Q      nan vol 0.0506 lam 0 7.9s
+it  382 beta  16.0 sf 4e+01 L    4.7132 nH copies [4.7239 4.7955] blue      nan bin      nan Q      nan vol 0.0503 lam 0 7.6s
+it  383 beta  16.0 sf 4e+01 L    4.7107 nH copies [4.7159 4.8267] blue      nan bin      nan Q      nan vol 0.0510 lam 0 7.3s
+it  384 beta  16.0 sf 4e+01 L    4.7138 nH copies [4.724  4.7985] blue      nan bin      nan Q      nan vol 0.0510 lam 0 7.8s
+it  385 beta  16.0 sf 4e+01 L    4.7112 nH copies [4.7161 4.8299] blue      nan bin      nan Q      nan vol 0.0506 lam 0 7.5s
+it  386 beta  16.0 sf 4e+01 L    4.7143 nH copies [4.7241 4.8009] blue      nan bin      nan Q      nan vol 0.0508 lam 0 7.6s
+it  387 beta  16.0 sf 4e+01 L    4.7115 nH copies [4.7162 4.8314] blue      nan bin      nan Q      nan vol 0.0506 lam 0 7.5s
+it  388 beta  16.0 sf 4e+01 L    4.7147 nH copies [4.7242 4.8027] blue      nan bin      nan Q      nan vol 0.0508 lam 0 7.6s
+it  389 beta  16.0 sf 4e+01 L    4.7118 nH copies [4.7164 4.8331] blue      nan bin      nan Q      nan vol 0.0505 lam 0 7.4s
+it  390 beta  20.0 sf 4e+01 L    4.6840 nH copies [4.6933 4.7725] blue   4.5083 bin    4.492 Q    136.2 vol 0.0449 lam 0 13.5s
+it  391 beta  20.0 sf 4e+01 L    4.7103 nH copies [4.7157 4.824 ] blue      nan bin      nan Q      nan vol 0.0505 lam 0 7.5s
+it  392 beta  20.0 sf 4e+01 L    4.6919 nH copies [4.6994 4.7906] blue      nan bin      nan Q      nan vol 0.0457 lam 0 7.7s
+it  393 beta  20.0 sf 4e+01 L    4.7093 nH copies [4.7142 4.8286] blue      nan bin      nan Q      nan vol 0.0481 lam 0 7.7s
+it  394 beta  20.0 sf 4e+01 L    4.6925 nH copies [4.6989 4.7989] blue      nan bin      nan Q      nan vol 0.0470 lam 0 7.5s
+it  395 beta  20.0 sf 4e+01 L    4.7110 nH copies [4.7152 4.8363] blue      nan bin      nan Q      nan vol 0.0474 lam 0 7.3s
+it  396 beta  20.0 sf 4e+01 L    4.6934 nH copies [4.6991 4.8046] blue      nan bin      nan Q      nan vol 0.0468 lam 0 7.6s
+it  397 beta  20.0 sf 4e+01 L    4.7117 nH copies [4.7155 4.8419] blue      nan bin      nan Q      nan vol 0.0472 lam 0 7.5s
+it  398 beta  20.0 sf 4e+01 L    4.6941 nH copies [4.6994 4.8087] blue      nan bin      nan Q      nan vol 0.0468 lam 0 7.3s
+it  399 beta  20.0 sf 4e+01 L    4.7122 nH copies [4.7158 4.8457] blue      nan bin      nan Q      nan vol 0.0480 lam 0 7.6s
+it  400 beta  20.0 sf 4e+01 L    4.6947 nH copies [4.6997 4.8121] blue   4.5062 bin    4.492 Q    121.2 vol 0.0470 lam 0 13.1s
+it  401 beta  20.0 sf 4e+01 L    4.7128 nH copies [4.7162 4.8491] blue      nan bin      nan Q      nan vol 0.0472 lam 0 7.7s
+it  402 beta  20.0 sf 4e+01 L    4.6951 nH copies [4.7    4.8134] blue      nan bin      nan Q      nan vol 0.0467 lam 0 7.5s
+it  403 beta  20.0 sf 4e+01 L    4.7131 nH copies [4.7161 4.8552] blue      nan bin      nan Q      nan vol 0.0470 lam 0 7.4s
+it  404 beta  20.0 sf 4e+01 L    4.6954 nH copies [4.7002 4.8151] blue      nan bin      nan Q      nan vol 0.0466 lam 0 7.5s
+it  405 beta  20.0 sf 4e+01 L    4.7134 nH copies [4.7163 4.8576] blue      nan bin      nan Q      nan vol 0.0469 lam 0 7.8s
+it  406 beta  20.0 sf 4e+01 L    4.6957 nH copies [4.7003 4.8173] blue      nan bin      nan Q      nan vol 0.0464 lam 0 7.4s
+it  407 beta  20.0 sf 4e+01 L    4.7136 nH copies [4.7164 4.859 ] blue      nan bin      nan Q      nan vol 0.0469 lam 0 7.5s
+it  408 beta  20.0 sf 4e+01 L    4.6959 nH copies [4.7004 4.8185] blue      nan bin      nan Q      nan vol 0.0462 lam 0 7.6s
+it  409 beta  20.0 sf 4e+01 L    4.7139 nH copies [4.7166 4.86  ] blue      nan bin      nan Q      nan vol 0.0465 lam 0 7.9s
+it  410 beta  26.0 sf 4e+01 L    4.6494 nH copies [4.6534 4.7778] blue   4.5008 bin    4.492 Q    243.0 vol 0.0410 lam 0 13.4s
+it  411 beta  26.0 sf 4e+01 L    4.7042 nH copies [4.7078 4.8381] blue      nan bin      nan Q      nan vol 0.0466 lam 0 7.9s
+it  412 beta  26.0 sf 4e+01 L    4.6863 nH copies [4.6913 4.8037] blue      nan bin      nan Q      nan vol 0.0408 lam 0 7.6s
+it  413 beta  26.0 sf 4e+01 L    4.6750 nH copies [4.6765 4.85  ] blue      nan bin      nan Q      nan vol 0.0439 lam 0 7.4s
+it  414 beta  26.0 sf 4e+01 L    4.6797 nH copies [4.6839 4.8057] blue      nan bin      nan Q      nan vol 0.0423 lam 0 7.7s
+it  415 beta  26.0 sf 4e+01 L    4.6901 nH copies [4.692  4.8537] blue      nan bin      nan Q      nan vol 0.0424 lam 0 7.6s
+it  416 beta  26.0 sf 4e+01 L    4.6810 nH copies [4.6849 4.8106] blue      nan bin      nan Q      nan vol 0.0417 lam 0 7.6s
+it  417 beta  26.0 sf 4e+01 L    4.6908 nH copies [4.6926 4.8568] blue      nan bin      nan Q      nan vol 0.0421 lam 0 7.6s
+it  418 beta  26.0 sf 4e+01 L    4.6812 nH copies [4.685  4.8129] blue      nan bin      nan Q      nan vol 0.0414 lam 0 7.6s
+it  419 beta  26.0 sf 4e+01 L    4.6912 nH copies [4.693 4.859] blue      nan bin      nan Q      nan vol 0.0419 lam 0 7.5s
+it  420 beta  26.0 sf 4e+01 L    4.6814 nH copies [4.685  4.8146] blue   4.4984 bin    4.492 Q    224.1 vol 0.0412 lam 0 13.7s
+it  421 beta  26.0 sf 4e+01 L    4.6917 nH copies [4.6934 4.8609] blue      nan bin      nan Q      nan vol 0.0415 lam 0 7.7s
+it  422 beta  26.0 sf 4e+01 L    4.6816 nH copies [4.6851 4.816 ] blue      nan bin      nan Q      nan vol 0.0411 lam 0 7.5s
+it  423 beta  26.0 sf 4e+01 L    4.6920 nH copies [4.6937 4.8624] blue      nan bin      nan Q      nan vol 0.0413 lam 0 7.4s
+it  424 beta  26.0 sf 4e+01 L    4.6817 nH copies [4.6852 4.8169] blue      nan bin      nan Q      nan vol 0.0409 lam 0 7.8s
+it  425 beta  32.0 sf 4e+01 L    4.6658 nH copies [4.6672 4.8433] blue      nan bin      nan Q      nan vol 0.0387 lam 0 7.5s
+it  426 beta  32.0 sf 4e+01 L    4.6492 nH copies [4.6518 4.7995] blue      nan bin      nan Q      nan vol 0.0393 lam 0 7.6s
+it  427 beta  32.0 sf 4e+01 L    4.6653 nH copies [4.6664 4.8549] blue      nan bin      nan Q      nan vol 0.0392 lam 0 7.8s
+it  428 beta  32.0 sf 4e+01 L    4.6489 nH copies [4.6511 4.8054] blue      nan bin      nan Q      nan vol 0.0388 lam 0 7.5s
+it  429 beta  32.0 sf 4e+01 L    4.6663 nH copies [4.6673 4.8586] blue      nan bin      nan Q      nan vol 0.0394 lam 0 7.6s
+it  430 beta  32.0 sf 4e+01 L    4.6492 nH copies [4.6513 4.8082] blue   4.4951 bin    4.492 Q    325.8 vol 0.0389 lam 0 13.6s
+it  431 beta  32.0 sf 4e+01 L    4.6664 nH copies [4.6674 4.8604] blue      nan bin      nan Q      nan vol 0.0390 lam 0 7.8s
+it  432 beta  32.0 sf 4e+01 L    4.6493 nH copies [4.6514 4.8099] blue      nan bin      nan Q      nan vol 0.0387 lam 0 7.4s
+it  433 beta  32.0 sf 4e+01 L    4.6665 nH copies [4.6675 4.8621] blue      nan bin      nan Q      nan vol 0.0387 lam 0 7.7s
+it  434 beta  32.0 sf 4e+01 L    4.6495 nH copies [4.6515 4.8113] blue      nan bin      nan Q      nan vol 0.0384 lam 0 7.6s
+it  435 beta  32.0 sf 4e+01 L    4.6665 nH copies [4.6675 4.863 ] blue      nan bin      nan Q      nan vol 0.0384 lam 0 7.4s
+it  436 beta  32.0 sf 4e+01 L    4.6496 nH copies [4.6516 4.8124] blue      nan bin      nan Q      nan vol 0.0381 lam 0 7.6s
+it  437 beta  32.0 sf 4e+01 L    4.6666 nH copies [4.6675 4.8645] blue      nan bin      nan Q      nan vol 0.0384 lam 0 7.5s
+it  438 beta  32.0 sf 4e+01 L    4.6497 nH copies [4.6516 4.8134] blue      nan bin      nan Q      nan vol 0.0381 lam 0 7.5s
+it  439 beta  32.0 sf 4e+01 L    4.6666 nH copies [4.6676 4.8655] blue   4.4955 bin    4.492 Q    259.8 vol 0.0380 lam 0 13.5s

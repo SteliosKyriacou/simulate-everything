@@ -1,0 +1,11 @@
+{
+ "f": 1000000000.0,
+ "L_nH": 4.301839613677611,
+ "R_ohm": 0.021019486723331156,
+ "Q": 1285.9141524374338,
+ "Lpi_nH": 4.246479244941464,
+ "unknowns": 230039,
+ "seconds": 9.46195387840271,
+ "metal_fraction": 0.044444444444444446,
+ "description": "conventional single-turn rectangular loop around the design-box perimeter, 2 x 2 voxel copper wire at the top of the box (analyze_inductor.reference_loop)"
+}
